@@ -11,13 +11,13 @@ Customized partial merge of multiple existing tweak mods with extras on top.
 | Build command | Camera | Vertical FoV | Distance |
 |---|---|---:|---:|
 | `.\build.ps1` | Responsive third person (default) | 63° | 17–20 m |
-| `.\build.ps1 -FirstPerson` | First person | 89° | 0.1 m |
+| `.\build.ps1 -FirstPerson` | First person | 72° | 0.1 m |
 
 Both commands write to `artifacts/mod` for [WarpedCoral.me3](WarpedCoral.me3). Run `.\build.ps1` again to restore all defaults. Add `-Test` to any build to verify all 16 combinations of camera, ammo, repair kits and boss health in a separate folder.
 
 **Responsive third person.** [Layer 40](patches/40-camera.csv) widens vertical FoV from 45° and moves the camera 7 m closer. [Layer 70](patches/70-responsive-camera.csv) tightens lateral, forward and backward tracking during normal movement, boosts and quick boosts. Each follow rate moves one third of the way from vanilla toward 0.95, rounded to two decimal places. For example, forward quick boost goes from 0.11 to 0.39 and lateral quick boost from 0.22 to 0.46. These layers cover eight standard `LockCamParam` rows and leave the other 90 untouched.
 
-**First person.** The [optional layer](patches/first-person/first-person.csv) overrides all 98 original camera profiles. It sets the camera target 14 m above the AC origin, disables shoulder framing and sets lateral, forward and backward follow rates to 0.95. The 89° vertical FoV gives about 120° horizontally at 16:9. This layer also disables camera fading across all 62 `ChrModelParam` entries, including NPCs. Movement, balance and graphics are identical in both modes.
+**First person.** The [optional layer](patches/first-person/first-person.csv) sets the camera target 12 m above the AC origin for all 98 profiles, including the offsets for looking up and down. The 72° vertical FoV gives about 105° horizontally at 16:9. The layer disables shoulder framing and sets lateral, forward and backward follow rates to 0.95. It also disables camera fading across all 62 `ChrModelParam` entries, including NPCs. Movement, balance and graphics are identical in both modes.
 
 ### Increased ammo (optional)
 
