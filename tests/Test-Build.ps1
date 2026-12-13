@@ -143,7 +143,8 @@ try {
 
     # Reference builds with increased ammo, reusable player kits and reduced boss health enabled.
     $thirdPerson = 'CA31C6F033B7D9015E263B2ACAEF723304D1409F325E577FF87F21EDD87DA9C5'
-    $firstPerson = 'F45DC9DF9AF1449973EAF223B7FEA5BB791EC947A52F3ECB657E908E37488785'
+    # Only LockCamParam distance (offset 0) and heights (12, 308, 312) changed to 0.5 m and 11 m.
+    $firstPerson = '42DE5887BDA465E1CBE982E752233871E69C5AB4200E8CEE991D1B0A3B9D202C'
     Invoke-CheckedBuild 'stock.bin' $thirdPerson
     Copy-Item -LiteralPath "$root/patches/99-first-person.csv" -Destination 'patches'
     Invoke-CheckedBuild $GamePath $firstPerson -Options '--first-person' -CheckGraphics:$hasGraphics
