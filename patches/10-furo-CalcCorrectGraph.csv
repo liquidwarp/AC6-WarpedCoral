@@ -1,0 +1,99 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+CalcCorrectGraph,260,1,stageMaxVal0,40000,set,200000,WEIGHT - Grounded Boost Speed
+CalcCorrectGraph,260,1,stageMaxVal1,62500,set,312500,WEIGHT - Grounded Boost Speed
+CalcCorrectGraph,260,1,stageMaxVal2,75000,set,375000,WEIGHT - Grounded Boost Speed
+CalcCorrectGraph,260,1,stageMaxVal3,80000,set,400000,WEIGHT - Grounded Boost Speed
+CalcCorrectGraph,260,1,stageMaxVal4,120000,set,600000,WEIGHT - Grounded Boost Speed
+CalcCorrectGraph,261,1,stageMaxVal0,40000,set,200000,WEIGHT - Aerial Boost Speed
+CalcCorrectGraph,261,1,stageMaxVal1,62500,set,312500,WEIGHT - Aerial Boost Speed
+CalcCorrectGraph,261,1,stageMaxVal2,75000,set,375000,WEIGHT - Aerial Boost Speed
+CalcCorrectGraph,261,1,stageMaxVal3,80000,set,400000,WEIGHT - Aerial Boost Speed
+CalcCorrectGraph,261,1,stageMaxVal4,120000,set,600000,WEIGHT - Aerial Boost Speed
+CalcCorrectGraph,262,1,stageMaxVal0,40000,set,200000,WEIGHT - Upwards Boost Max Speed (Boosting)
+CalcCorrectGraph,262,1,stageMaxVal1,62500,set,312500,WEIGHT - Upwards Boost Max Speed (Boosting)
+CalcCorrectGraph,262,1,stageMaxVal2,75000,set,375000,WEIGHT - Upwards Boost Max Speed (Boosting)
+CalcCorrectGraph,262,1,stageMaxVal3,80000,set,400000,WEIGHT - Upwards Boost Max Speed (Boosting)
+CalcCorrectGraph,262,1,stageMaxVal4,120000,set,600000,WEIGHT - Upwards Boost Max Speed (Boosting)
+CalcCorrectGraph,263,1,stageMaxVal0,40000,set,251000,WEIGHT - Quick Boost Speed
+CalcCorrectGraph,263,1,stageMaxVal1,62500,set,297500,WEIGHT - Quick Boost Speed
+CalcCorrectGraph,263,1,stageMaxVal2,75000,set,343500,WEIGHT - Quick Boost Speed
+CalcCorrectGraph,263,1,stageMaxVal3,80000,set,390000,WEIGHT - Quick Boost Speed
+CalcCorrectGraph,263,1,stageMaxVal4,120000,set,650000,WEIGHT - Quick Boost Speed
+CalcCorrectGraph,264,1,stageMaxVal0,40000,set,200000,WEIGHT - Quick Boost Initial Speed
+CalcCorrectGraph,264,1,stageMaxVal1,62500,set,312500,WEIGHT - Quick Boost Initial Speed
+CalcCorrectGraph,264,1,stageMaxVal2,75000,set,375000,WEIGHT - Quick Boost Initial Speed
+CalcCorrectGraph,264,1,stageMaxVal3,80000,set,400000,WEIGHT - Quick Boost Initial Speed
+CalcCorrectGraph,264,1,stageMaxVal4,120000,set,600000,WEIGHT - Quick Boost Initial Speed
+CalcCorrectGraph,265,1,stageMaxVal0,40000,set,200000,WEIGHT - Upwards Boost Max Speed (Not Boosting)
+CalcCorrectGraph,265,1,stageMaxVal1,62500,set,312500,WEIGHT - Upwards Boost Max Speed (Not Boosting)
+CalcCorrectGraph,265,1,stageMaxVal2,75000,set,375000,WEIGHT - Upwards Boost Max Speed (Not Boosting)
+CalcCorrectGraph,265,1,stageMaxVal3,80000,set,400000,WEIGHT - Upwards Boost Max Speed (Not Boosting)
+CalcCorrectGraph,265,1,stageMaxVal4,120000,set,600000,WEIGHT - Upwards Boost Max Speed (Not Boosting)
+CalcCorrectGraph,266,1,stageMaxVal0,40000,set,200000,WEIGHT - Assault Boost Initial Speed
+CalcCorrectGraph,266,1,stageMaxVal1,50000,set,250000,WEIGHT - Assault Boost Initial Speed
+CalcCorrectGraph,266,1,stageMaxVal2,75000,set,375000,WEIGHT - Assault Boost Initial Speed
+CalcCorrectGraph,266,1,stageMaxVal3,100000,set,500000,WEIGHT - Assault Boost Initial Speed
+CalcCorrectGraph,266,1,stageMaxVal4,150000,set,750000,WEIGHT - Assault Boost Initial Speed
+CalcCorrectGraph,267,1,stageMaxVal0,40000,set,200000,WEIGHT - Assault Boost Max Speed
+CalcCorrectGraph,267,1,stageMaxVal1,50000,set,250000,WEIGHT - Assault Boost Max Speed
+CalcCorrectGraph,267,1,stageMaxVal2,75000,set,375000,WEIGHT - Assault Boost Max Speed
+CalcCorrectGraph,267,1,stageMaxVal3,100000,set,500000,WEIGHT - Assault Boost Max Speed
+CalcCorrectGraph,267,1,stageMaxVal4,150000,set,750000,WEIGHT - Assault Boost Max Speed
+CalcCorrectGraph,268,1,stageMaxVal0,40000,set,200000,WEIGHT - Melee Boost Speed (Locked On)
+CalcCorrectGraph,268,1,stageMaxVal1,62500,set,312500,WEIGHT - Melee Boost Speed (Locked On)
+CalcCorrectGraph,268,1,stageMaxVal2,75000,set,375000,WEIGHT - Melee Boost Speed (Locked On)
+CalcCorrectGraph,268,1,stageMaxVal3,80000,set,400000,WEIGHT - Melee Boost Speed (Locked On)
+CalcCorrectGraph,268,1,stageMaxVal4,120000,set,600000,WEIGHT - Melee Boost Speed (Locked On)
+CalcCorrectGraph,269,1,stageMaxVal0,40000,set,200000,WEIGHT - Melee Boost Speed
+CalcCorrectGraph,269,1,stageMaxVal1,62500,set,312500,WEIGHT - Melee Boost Speed
+CalcCorrectGraph,269,1,stageMaxVal2,75000,set,375000,WEIGHT - Melee Boost Speed
+CalcCorrectGraph,269,1,stageMaxVal3,80000,set,400000,WEIGHT - Melee Boost Speed
+CalcCorrectGraph,269,1,stageMaxVal4,120000,set,600000,WEIGHT - Melee Boost Speed
+CalcCorrectGraph,274,1,stageMaxVal0,50000,set,250000,WEIGHT - Tank: Grounded Boost Max Speed
+CalcCorrectGraph,274,1,stageMaxVal1,75000,set,375000,WEIGHT - Tank: Grounded Boost Max Speed
+CalcCorrectGraph,274,1,stageMaxVal2,100000,set,500000,WEIGHT - Tank: Grounded Boost Max Speed
+CalcCorrectGraph,274,1,stageMaxVal3,120000,set,600000,WEIGHT - Tank: Grounded Boost Max Speed
+CalcCorrectGraph,274,1,stageMaxVal4,140000,set,700000,WEIGHT - Tank: Grounded Boost Max Speed
+CalcCorrectGraph,275,1,stageMaxVal0,50000,set,250000,WEIGHT - Tank: Inertia Change Ability
+CalcCorrectGraph,275,1,stageMaxVal1,75000,set,375000,WEIGHT - Tank: Inertia Change Ability
+CalcCorrectGraph,275,1,stageMaxVal2,100000,set,500000,WEIGHT - Tank: Inertia Change Ability
+CalcCorrectGraph,275,1,stageMaxVal3,120000,set,600000,WEIGHT - Tank: Inertia Change Ability
+CalcCorrectGraph,275,1,stageMaxVal4,140000,set,700000,WEIGHT - Tank: Inertia Change Ability
+CalcCorrectGraph,276,1,stageMaxVal0,50000,set,250000,WEIGHT - Tank: Drift Speed
+CalcCorrectGraph,276,1,stageMaxVal1,75000,set,375000,WEIGHT - Tank: Drift Speed
+CalcCorrectGraph,276,1,stageMaxVal2,100000,set,500000,WEIGHT - Tank: Drift Speed
+CalcCorrectGraph,276,1,stageMaxVal3,120000,set,600000,WEIGHT - Tank: Drift Speed
+CalcCorrectGraph,276,1,stageMaxVal4,140000,set,700000,WEIGHT - Tank: Drift Speed
+CalcCorrectGraph,277,1,stageMaxVal0,50000,set,250000,WEIGHT - Tank: Drift Traction
+CalcCorrectGraph,277,1,stageMaxVal1,75000,set,375000,WEIGHT - Tank: Drift Traction
+CalcCorrectGraph,277,1,stageMaxVal2,100000,set,500000,WEIGHT - Tank: Drift Traction
+CalcCorrectGraph,277,1,stageMaxVal3,120000,set,600000,WEIGHT - Tank: Drift Traction
+CalcCorrectGraph,277,1,stageMaxVal4,140000,set,700000,WEIGHT - Tank: Drift Traction
+CalcCorrectGraph,278,1,stageMaxVal0,40000,set,200000,WEIGHT - Accumulative Attitude Recovery Drain Time
+CalcCorrectGraph,278,1,stageMaxVal1,60000,set,300000,WEIGHT - Accumulative Attitude Recovery Drain Time
+CalcCorrectGraph,278,1,stageMaxVal2,80000,set,400000,WEIGHT - Accumulative Attitude Recovery Drain Time
+CalcCorrectGraph,278,1,stageMaxVal3,110000,set,550000,WEIGHT - Accumulative Attitude Recovery Drain Time
+CalcCorrectGraph,278,1,stageMaxVal4,140000,set,700000,WEIGHT - Accumulative Attitude Recovery Drain Time
+CalcCorrectGraph,280,1,stageMaxVal0,50000,set,250000,WEIGHT - Kick Damage Adjustment
+CalcCorrectGraph,280,1,stageMaxVal1,60000,set,300000,WEIGHT - Kick Damage Adjustment
+CalcCorrectGraph,280,1,stageMaxVal2,70000,set,350000,WEIGHT - Kick Damage Adjustment
+CalcCorrectGraph,280,1,stageMaxVal3,80000,set,400000,WEIGHT - Kick Damage Adjustment
+CalcCorrectGraph,280,1,stageMaxVal4,130000,set,650000,WEIGHT - Kick Damage Adjustment
+CalcCorrectGraph,282,1,stageMaxVal0,70000,set,350000,WEIGHT - Tetrapod: Hover Speed
+CalcCorrectGraph,282,1,stageMaxVal1,90000,set,450000,WEIGHT - Tetrapod: Hover Speed
+CalcCorrectGraph,282,1,stageMaxVal2,100000,set,500000,WEIGHT - Tetrapod: Hover Speed
+CalcCorrectGraph,282,1,stageMaxVal3,110000,set,550000,WEIGHT - Tetrapod: Hover Speed
+CalcCorrectGraph,282,1,stageMaxVal4,120000,set,600000,WEIGHT - Tetrapod: Hover Speed
+CalcCorrectGraph,320,1,stageMaxVal1,5000,set,200000,ARM LOAD - Quick Boost Recovery Time
+CalcCorrectGraph,320,1,stageMaxVal2,10000,set,500000,ARM LOAD - Quick Boost Recovery Time
+CalcCorrectGraph,320,1,stageMaxVal3,30000,set,1500000,ARM LOAD - Quick Boost Recovery Time
+CalcCorrectGraph,320,1,stageMaxVal4,50000,set,2500000,ARM LOAD - Quick Boost Recovery Time
+CalcCorrectGraph,321,1,stageMaxVal1,4000,set,200000,ARM LOAD - Quick Boost EN Cost
+CalcCorrectGraph,321,1,stageMaxVal2,10000,set,500000,ARM LOAD - Quick Boost EN Cost
+CalcCorrectGraph,321,1,stageMaxVal3,30000,set,1500000,ARM LOAD - Quick Boost EN Cost
+CalcCorrectGraph,321,1,stageMaxVal4,50000,set,2500000,ARM LOAD - Quick Boost EN Cost
+CalcCorrectGraph,322,1,stageMaxVal0,0,set,50000,ARM LOAD - Quick Boost Duration
+CalcCorrectGraph,322,1,stageMaxVal1,4000,set,200000,ARM LOAD - Quick Boost Duration
+CalcCorrectGraph,322,1,stageMaxVal2,10000,set,500000,ARM LOAD - Quick Boost Duration
+CalcCorrectGraph,322,1,stageMaxVal3,30000,set,1500000,ARM LOAD - Quick Boost Duration
+CalcCorrectGraph,322,1,stageMaxVal4,50000,set,2500000,ARM LOAD - Quick Boost Duration

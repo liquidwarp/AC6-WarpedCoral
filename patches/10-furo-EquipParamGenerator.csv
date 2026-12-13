@@ -1,0 +1,25 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+EquipParamGenerator,65000000,1,weight,3420,set,17100,AG-J-098 JOSO
+EquipParamGenerator,65010000,1,weight,3860,set,19300,DF-GN-02 LING-TAI
+EquipParamGenerator,65010100,1,weight,6320,set,31600,DF-GN-06 MING-TANG
+EquipParamGenerator,65010200,1,weight,3800,set,19000,VP-20S
+EquipParamGenerator,65010300,1,weight,5320,set,26600,VP-20C
+EquipParamGenerator,65010400,1,weight,5080,set,25400,AG-E-013 YABA
+EquipParamGenerator,65020000,1,weight,3590,set,17950,VE-20A
+EquipParamGenerator,65020100,1,weight,5860,set,29300,VE-20B
+EquipParamGenerator,65030000,1,weight,4330,set,21650,IA-C01G: AORTA
+EquipParamGenerator,65030100,1,weight,8950,set,44750,IB-C03G: NGI 000
+EquipParamGenerator,65040000,1,weight,10060,set,50300,DF-GN-08 SAN-TAI
+EquipParamGenerator,65040100,1,weight,11030,set,55150,VP-20D
+EquipParamGenerator,65040200,1,weight,7080,set,35400,AG-T-005 HOKUSHI
+EquipParamGenerator,65040300,1,weight,10130,set,50650,VE-20C
+EquipParamGenerator,65900000,1,weight,2500,set,12500,AG-J-098 JOSO (Escape Mission)
+EquipParamGenerator,65900100,1,weight,1,set,5,AG-J-098 JOSO [Inherited]
+EquipParamGenerator,65900200,1,weight,1,set,5,VP-20S [Inherited]
+EquipParamGenerator,65900300,1,weight,1,set,5,VP-20C [Inherited]
+EquipParamGenerator,65900400,1,weight,1,set,5,DF-GN-06 MING-TANG [Inherited]
+EquipParamGenerator,65900500,1,weight,1,set,5,DF-GN-06 MING-TANG [Inherited]
+EquipParamGenerator,65900600,1,weight,1,set,5,DF-GN-06 MING-TANG [Inherited]
+EquipParamGenerator,65901000,1,weight,1,set,5,AG-J-098 JOSO (Escape Mission)
+EquipParamGenerator,65901100,1,weight,1,set,5,AG-J-098 JOSO [Inherited]
+EquipParamGenerator,65902000,1,weight,9600,set,48000,IB-C03G: NGI 000 [NPC]

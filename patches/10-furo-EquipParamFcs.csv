@@ -1,0 +1,90 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+EquipParamFcs,70000000,1,predictionShoot_StartPredDist,390,set,1200,FCS-G1/P01
+EquipParamFcs,70000000,1,stageMaxVal1,120,set,390,FCS-G1/P01
+EquipParamFcs,70000000,1,stageMaxVal2,140,set,410,FCS-G1/P01
+EquipParamFcs,70000000,1,stageMaxVal3,250,set,790,FCS-G1/P01
+EquipParamFcs,70000000,1,stageMaxVal4,270,set,810,FCS-G1/P01
+EquipParamFcs,70000000,1,weight,80,set,400,FCS-G1/P01
+EquipParamFcs,70010000,1,predictionShoot_StartPredDist,390,set,1200,FCS-G2/P05
+EquipParamFcs,70010000,1,stageMaxVal1,120,set,390,FCS-G2/P05
+EquipParamFcs,70010000,1,stageMaxVal2,140,set,410,FCS-G2/P05
+EquipParamFcs,70010000,1,stageMaxVal3,250,set,790,FCS-G2/P05
+EquipParamFcs,70010000,1,stageMaxVal4,270,set,810,FCS-G2/P05
+EquipParamFcs,70010000,1,weight,100,set,500,FCS-G2/P05
+EquipParamFcs,70010100,1,missileLockTimeRate,0.72,set,0.5,FCS-G2/P10SLT
+EquipParamFcs,70010100,1,predictionShoot_StartPredDist,390,set,1200,FCS-G2/P10SLT
+EquipParamFcs,70010100,1,stageMaxGrowVal0,0.31,set,0.4,FCS-G2/P10SLT
+EquipParamFcs,70010100,1,stageMaxGrowVal1,0.31,set,0.4,FCS-G2/P10SLT
+EquipParamFcs,70010100,1,stageMaxVal1,120,set,390,FCS-G2/P10SLT
+EquipParamFcs,70010100,1,stageMaxVal2,140,set,410,FCS-G2/P10SLT
+EquipParamFcs,70010100,1,stageMaxVal3,250,set,790,FCS-G2/P10SLT
+EquipParamFcs,70010100,1,stageMaxVal4,270,set,810,FCS-G2/P10SLT
+EquipParamFcs,70010100,1,weight,120,set,600,FCS-G2/P10SLT
+EquipParamFcs,70010200,1,missileLockTimeRate,0.82,set,0.68,FCS-G2/P12SML
+EquipParamFcs,70010200,1,predictionShoot_StartPredDist,390,set,1200,FCS-G2/P12SML
+EquipParamFcs,70010200,1,stageMaxVal1,120,set,390,FCS-G2/P12SML
+EquipParamFcs,70010200,1,stageMaxVal2,140,set,410,FCS-G2/P12SML
+EquipParamFcs,70010200,1,stageMaxVal3,250,set,790,FCS-G2/P12SML
+EquipParamFcs,70010200,1,stageMaxVal4,270,set,810,FCS-G2/P12SML
+EquipParamFcs,70010200,1,weight,130,set,650,FCS-G2/P12SML
+EquipParamFcs,70010300,1,predictionShoot_StartPredDist,390,set,1200,FC-006 ABBOT
+EquipParamFcs,70010300,1,stageMaxGrowVal0,0.74,set,0.7,FC-006 ABBOT
+EquipParamFcs,70010300,1,stageMaxGrowVal1,0.74,set,0.7,FC-006 ABBOT
+EquipParamFcs,70010300,1,stageMaxGrowVal2,0.38,set,0.32,FC-006 ABBOT
+EquipParamFcs,70010300,1,stageMaxGrowVal3,0.38,set,0.32,FC-006 ABBOT
+EquipParamFcs,70010300,1,stageMaxVal1,120,set,390,FC-006 ABBOT
+EquipParamFcs,70010300,1,stageMaxVal2,140,set,410,FC-006 ABBOT
+EquipParamFcs,70010300,1,stageMaxVal3,250,set,790,FC-006 ABBOT
+EquipParamFcs,70010300,1,stageMaxVal4,270,set,810,FC-006 ABBOT
+EquipParamFcs,70010300,1,weight,90,set,450,FC-006 ABBOT
+EquipParamFcs,70010400,1,predictionShoot_StartPredDist,390,set,1200,FC-008 TALBOT
+EquipParamFcs,70010400,1,stageMaxGrowVal0,0.65,set,0.63,FC-008 TALBOT
+EquipParamFcs,70010400,1,stageMaxGrowVal1,0.65,set,0.63,FC-008 TALBOT
+EquipParamFcs,70010400,1,stageMaxGrowVal2,0.57,set,0.54,FC-008 TALBOT
+EquipParamFcs,70010400,1,stageMaxGrowVal3,0.57,set,0.54,FC-008 TALBOT
+EquipParamFcs,70010400,1,stageMaxGrowVal4,0.32,set,0.11,FC-008 TALBOT
+EquipParamFcs,70010400,1,stageMaxVal1,120,set,390,FC-008 TALBOT
+EquipParamFcs,70010400,1,stageMaxVal2,140,set,410,FC-008 TALBOT
+EquipParamFcs,70010400,1,stageMaxVal3,250,set,790,FC-008 TALBOT
+EquipParamFcs,70010400,1,stageMaxVal4,270,set,810,FC-008 TALBOT
+EquipParamFcs,70010400,1,weight,140,set,700,FC-008 TALBOT
+EquipParamFcs,70020000,1,consumeEN,320,set,364,VE-21A
+EquipParamFcs,70020000,1,predictionShoot_StartPredDist,390,set,1200,VE-21A
+EquipParamFcs,70020000,1,stageMaxGrowVal0,0.45,set,0.1,VE-21A
+EquipParamFcs,70020000,1,stageMaxGrowVal1,0.45,set,0.1,VE-21A
+EquipParamFcs,70020000,1,stageMaxGrowVal2,0.72,set,0.36,VE-21A
+EquipParamFcs,70020000,1,stageMaxGrowVal3,0.72,set,0.36,VE-21A
+EquipParamFcs,70020000,1,stageMaxVal1,120,set,390,VE-21A
+EquipParamFcs,70020000,1,stageMaxVal2,140,set,410,VE-21A
+EquipParamFcs,70020000,1,stageMaxVal3,250,set,790,VE-21A
+EquipParamFcs,70020000,1,stageMaxVal4,270,set,810,VE-21A
+EquipParamFcs,70020000,1,weight,85,set,425,VE-21A
+EquipParamFcs,70020100,1,predictionShoot_StartPredDist,390,set,1200,VE-21B
+EquipParamFcs,70020100,1,stageMaxGrowVal2,0.85,set,0.5,VE-21B
+EquipParamFcs,70020100,1,stageMaxGrowVal3,0.85,set,0.5,VE-21B
+EquipParamFcs,70020100,1,stageMaxGrowVal4,0.9,set,0.8,VE-21B
+EquipParamFcs,70020100,1,stageMaxVal1,120,set,390,VE-21B
+EquipParamFcs,70020100,1,stageMaxVal2,140,set,410,VE-21B
+EquipParamFcs,70020100,1,stageMaxVal3,250,set,790,VE-21B
+EquipParamFcs,70020100,1,stageMaxVal4,270,set,810,VE-21B
+EquipParamFcs,70020100,1,weight,160,set,800,VE-21B
+EquipParamFcs,70030000,1,missileLockTimeRate,1.55,set,1.15,IA-C01F: OCELLUS
+EquipParamFcs,70030000,1,predictionShoot_StartPredDist,390,set,1200,IA-C01F: OCELLUS
+EquipParamFcs,70030000,1,stageMaxGrowVal0,0.81,set,0.9,IA-C01F: OCELLUS
+EquipParamFcs,70030000,1,stageMaxGrowVal1,0.81,set,0.9,IA-C01F: OCELLUS
+EquipParamFcs,70030000,1,stageMaxVal1,120,set,390,IA-C01F: OCELLUS
+EquipParamFcs,70030000,1,stageMaxVal2,140,set,410,IA-C01F: OCELLUS
+EquipParamFcs,70030000,1,stageMaxVal3,250,set,790,IA-C01F: OCELLUS
+EquipParamFcs,70030000,1,stageMaxVal4,270,set,810,IA-C01F: OCELLUS
+EquipParamFcs,70030000,1,weight,130,set,650,IA-C01F: OCELLUS
+EquipParamFcs,70030100,1,predictionShoot_StartPredDist,390,set,1200,IB-C03F: WLT 001
+EquipParamFcs,70030100,1,stageMaxGrowVal0,0.58,set,0.5,IB-C03F: WLT 001
+EquipParamFcs,70030100,1,stageMaxGrowVal1,0.58,set,0.5,IB-C03F: WLT 001
+EquipParamFcs,70030100,1,stageMaxGrowVal2,0.77,set,0.72,IB-C03F: WLT 001
+EquipParamFcs,70030100,1,stageMaxGrowVal3,0.77,set,0.72,IB-C03F: WLT 001
+EquipParamFcs,70030100,1,stageMaxGrowVal4,0.54,set,0.48,IB-C03F: WLT 001
+EquipParamFcs,70030100,1,stageMaxVal1,120,set,390,IB-C03F: WLT 001
+EquipParamFcs,70030100,1,stageMaxVal2,140,set,410,IB-C03F: WLT 001
+EquipParamFcs,70030100,1,stageMaxVal3,250,set,790,IB-C03F: WLT 001
+EquipParamFcs,70030100,1,stageMaxVal4,270,set,810,IB-C03F: WLT 001
+EquipParamFcs,70030100,1,weight,150,set,750,IB-C03F: WLT 001

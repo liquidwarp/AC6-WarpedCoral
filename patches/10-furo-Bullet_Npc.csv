@@ -1,0 +1,530 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+Bullet_Npc,30000000,1,initVellocity,300,set,1300,BAWS Guard MT (Walker) Kinetic Gun
+Bullet_Npc,30000000,1,life,1.5,set,2,BAWS Guard MT (Walker) Kinetic Gun
+Bullet_Npc,30000000,1,maxVellocity,300,set,1300,BAWS Guard MT (Walker) Kinetic Gun
+Bullet_Npc,30000000,1,outRangeDist,125,set,1000,BAWS Guard MT (Walker) Kinetic Gun
+Bullet_Npc,30000000,1,perfSustainDist,50,set,400,BAWS Guard MT (Walker) Kinetic Gun
+Bullet_Npc,30000100,1,initVellocity,300,set,3300,BAWS Guard MT (Walker) Laser
+Bullet_Npc,30000100,1,life,1.5,set,2,BAWS Guard MT (Walker) Laser
+Bullet_Npc,30000100,1,maxVellocity,300,set,3300,BAWS Guard MT (Walker) Laser
+Bullet_Npc,30000100,1,outRangeDist,125,set,1000,BAWS Guard MT (Walker) Laser
+Bullet_Npc,30000100,1,perfSustainDist,50,set,400,BAWS Guard MT (Walker) Laser
+Bullet_Npc,30000400,1,lifeMoveDist,300,set,750,BAWS Guard MT (Walker)
+Bullet_Npc,30000400,1,maxVellocity,500,set,700,BAWS Guard MT (Walker)
+Bullet_Npc,30000600,1,maxVellocity,500,set,700,BAWS Guard MT (Walker)
+Bullet_Npc,30000900,1,initVellocity,500,set,1500,"BAWS Guard MT (Walker,Coyote) Standing Shot"
+Bullet_Npc,30000900,1,maxVellocity,1000,set,1500,"BAWS Guard MT (Walker,Coyote) Standing Shot"
+Bullet_Npc,30000900,1,perfSustainDist,180,set,400,"BAWS Guard MT (Walker,Coyote) Standing Shot"
+Bullet_Npc,30001000,1,initVellocity,500,set,1500,"BAWS Guard MT (Walker,Coyote) Jump Shot"
+Bullet_Npc,30001000,1,maxVellocity,1000,set,1500,"BAWS Guard MT (Walker,Coyote) Jump Shot"
+Bullet_Npc,30001000,1,perfSustainDist,180,set,400,"BAWS Guard MT (Walker,Coyote) Jump Shot"
+Bullet_Npc,30004000,1,initVellocity,400,set,1300,BAWS Guard MT (Walker)
+Bullet_Npc,30004000,1,life,1.5,set,2,BAWS Guard MT (Walker)
+Bullet_Npc,30004000,1,maxVellocity,300,set,1300,BAWS Guard MT (Walker)
+Bullet_Npc,30004000,1,outRangeDist,125,set,1000,BAWS Guard MT (Walker)
+Bullet_Npc,30004000,1,perfSustainDist,50,set,400,BAWS Guard MT (Walker)
+Bullet_Npc,30010900,1,initVellocity,500,set,1500,"Junker Coyotes ""Puncher"" MT (Walker)"
+Bullet_Npc,30010900,1,maxVellocity,1000,set,2100,"Junker Coyotes ""Puncher"" MT (Walker)"
+Bullet_Npc,30010900,1,perfSustainDist,180,set,500,"Junker Coyotes ""Puncher"" MT (Walker)"
+Bullet_Npc,30200000,1,initVellocity,300,set,1500,BAWS Bipedal MT MG
+Bullet_Npc,30200000,1,maxVellocity,300,set,1500,BAWS Bipedal MT MG
+Bullet_Npc,30200000,1,perfSustainDist,130,set,500,BAWS Bipedal MT MG
+Bullet_Npc,30200200,1,initVellocity,500,set,2100,BAWS Bipedal MT Rifle
+Bullet_Npc,30200200,1,maxVellocity,500,set,2100,BAWS Bipedal MT Rifle
+Bullet_Npc,30200200,1,perfSustainDist,180,set,500,BAWS Bipedal MT Rifle
+Bullet_Npc,30200300,1,initVellocity,500,set,1500,BAWS Bipedal MT
+Bullet_Npc,30200300,1,maxVellocity,500,set,1500,BAWS Bipedal MT
+Bullet_Npc,30200300,1,perfSustainDist,180,set,500,BAWS Bipedal MT
+Bullet_Npc,30200500,1,initVellocity,500,set,1500,BAWS Bipedal MT Shotgun
+Bullet_Npc,30200500,1,maxVellocity,500,set,1500,BAWS Bipedal MT Shotgun
+Bullet_Npc,30200500,1,perfSustainDist,100,set,300,BAWS Bipedal MT Shotgun
+Bullet_Npc,30200800,1,initVellocity,370,set,1370,BAWS Bipedal MT
+Bullet_Npc,30200800,1,maxVellocity,370,set,1370,BAWS Bipedal MT
+Bullet_Npc,30200800,1,perfSustainDist,130,set,350,BAWS Bipedal MT
+Bullet_Npc,30201000,1,initVellocity,30,set,800,BAWS Bipedal MT
+Bullet_Npc,30201000,1,maxVellocity,500,set,800,BAWS Bipedal MT
+Bullet_Npc,30201100,1,initVellocity,400,set,800,BAWS Bipedal MT
+Bullet_Npc,30201100,1,maxVellocity,500,set,800,BAWS Bipedal MT
+Bullet_Npc,30201200,1,hormingStopRange,25,set,10,BAWS Bipedal MT Missile
+Bullet_Npc,30201200,1,maxVellocity,200,set,320,BAWS Bipedal MT Missile
+Bullet_Npc,30201200,1,shotgunParamId,-1,set,30200500,BAWS Bipedal MT Missile
+Bullet_Npc,30500000,1,initVellocity,400,set,3400,PCA Subject Guard MT Laser
+Bullet_Npc,30500000,1,life,5,set,4,PCA Subject Guard MT Laser
+Bullet_Npc,30500000,1,maxVellocity,1000,set,4000,PCA Subject Guard MT Laser
+Bullet_Npc,30500000,1,outRangeDist,780,set,1600,PCA Subject Guard MT Laser
+Bullet_Npc,30500000,1,perfSustainDist,160,set,500,PCA Subject Guard MT Laser
+Bullet_Npc,30500001,1,initVellocity,400,set,3400,PCA Subject Guard MT Laser
+Bullet_Npc,30500001,1,life,5,set,4,PCA Subject Guard MT Laser
+Bullet_Npc,30500001,1,maxVellocity,1000,set,4000,PCA Subject Guard MT Laser
+Bullet_Npc,30500001,1,outRangeDist,780,set,1600,PCA Subject Guard MT Laser
+Bullet_Npc,30500001,1,perfSustainDist,160,set,500,PCA Subject Guard MT Laser
+Bullet_Npc,30500002,1,initVellocity,600,set,3600,PCA Subject Guard MT Laser
+Bullet_Npc,30500002,1,life,5,set,4,PCA Subject Guard MT Laser
+Bullet_Npc,30500002,1,maxVellocity,1000,set,4000,PCA Subject Guard MT Laser
+Bullet_Npc,30500002,1,outRangeDist,900,set,1600,PCA Subject Guard MT Laser
+Bullet_Npc,30500002,1,perfSustainDist,200,set,500,PCA Subject Guard MT Laser
+Bullet_Npc,30500004,1,initVellocity,400,set,4000,PCA Subject Guard MT Laser
+Bullet_Npc,30500004,1,life,5,set,4,PCA Subject Guard MT Laser
+Bullet_Npc,30500004,1,maxVellocity,1000,set,4000,PCA Subject Guard MT Laser
+Bullet_Npc,30500004,1,outRangeDist,780,set,1600,PCA Subject Guard MT Laser
+Bullet_Npc,30500004,1,perfSustainDist,160,set,500,PCA Subject Guard MT Laser
+Bullet_Npc,30500005,1,initVellocity,600,set,4000,PCA Subject Guard MT Laser
+Bullet_Npc,30500005,1,life,5,set,4,PCA Subject Guard MT Laser
+Bullet_Npc,30500005,1,maxVellocity,1000,set,4000,PCA Subject Guard MT Laser
+Bullet_Npc,30500005,1,outRangeDist,780,set,1600,PCA Subject Guard MT Laser
+Bullet_Npc,30500005,1,perfSustainDist,160,set,500,PCA Subject Guard MT Laser
+Bullet_Npc,30500200,1,initVellocity,250,set,1500,PCA Subject Guard MT SMG
+Bullet_Npc,30500200,1,maxVellocity,99999,set,1500,PCA Subject Guard MT SMG
+Bullet_Npc,30500200,1,perfSustainDist,130,set,400,PCA Subject Guard MT SMG
+Bullet_Npc,30500500,1,initVellocity,450,set,800,PCA Subject Guard MT Right GL
+Bullet_Npc,30500500,1,maxVellocity,700,set,800,PCA Subject Guard MT Right GL
+Bullet_Npc,30500600,1,initVellocity,1000,set,10,PCA Subject Guard MT
+Bullet_Npc,30500600,1,maxVellocity,1000,set,10,PCA Subject Guard MT
+Bullet_Npc,30500600,1,minVellocity,400,set,10,PCA Subject Guard MT
+Bullet_Npc,30501500,1,initVellocity,450,set,800,PCA Subject Guard MT Left GL
+Bullet_Npc,30501500,1,maxVellocity,700,set,800,PCA Subject Guard MT Left GL
+Bullet_Npc,31000100,1,initVellocity,250,set,3000,Xylem Flying MT Laser
+Bullet_Npc,31000100,1,outRangeDist,780,set,1170,Xylem Flying MT Laser
+Bullet_Npc,31000100,1,perfSustainDist,160,set,480,Xylem Flying MT Laser
+Bullet_Npc,31000500,1,initVellocity,300,set,3000,Xylem Flying MT
+Bullet_Npc,31000500,1,outRangeDist,420,set,630,Xylem Flying MT
+Bullet_Npc,31000500,1,perfSustainDist,100,set,300,Xylem Flying MT
+Bullet_Npc,31001000,1,initVellocity,300,set,1300,Xylem Flying MT Plasma Cannon
+Bullet_Npc,31001000,1,minVellocity,300,set,30,Xylem Flying MT Plasma Cannon
+Bullet_Npc,31001200,1,initVellocity,300,set,3000,Xylem Flying MT Laser
+Bullet_Npc,31001200,1,outRangeDist,420,set,630,Xylem Flying MT Laser
+Bullet_Npc,31001200,1,perfSustainDist,100,set,300,Xylem Flying MT Laser
+Bullet_Npc,31500001,1,initVellocity,350,set,900,JUGGERNAUT Top Cannon
+Bullet_Npc,31500001,1,maxVellocity,600,set,900,JUGGERNAUT Top Cannon
+Bullet_Npc,31500300,1,initVellocity,600,set,2100,JUGGERNAUT Right Side Cannon
+Bullet_Npc,31500300,1,maxVellocity,3000,set,2100,JUGGERNAUT Right Side Cannon
+Bullet_Npc,31500300,1,outRangeDist,630,set,945,JUGGERNAUT Right Side Cannon
+Bullet_Npc,31500300,1,perfSustainDist,300,set,900,JUGGERNAUT Right Side Cannon
+Bullet_Npc,31500400,1,initVellocity,600,set,2100,JUGGERNAUT Left Side Cannon
+Bullet_Npc,31500400,1,maxVellocity,3000,set,2100,JUGGERNAUT Left Side Cannon
+Bullet_Npc,31500400,1,outRangeDist,630,set,945,JUGGERNAUT Left Side Cannon
+Bullet_Npc,31500400,1,perfSustainDist,300,set,900,JUGGERNAUT Left Side Cannon
+Bullet_Npc,32001300,1,outRangeDist,750,set,1125,PCA SP EKDROMOI
+Bullet_Npc,32001300,1,perfSustainDist,130,set,390,PCA SP EKDROMOI
+Bullet_Npc,32001710,1,initVellocity,500,set,1500,PCA SP EKDROMOI Charged Plasma
+Bullet_Npc,32002100,1,initVellocity,600,set,1500,PCA SP EKDROMOI MG
+Bullet_Npc,32002100,1,maxVellocity,1000,set,1500,PCA SP EKDROMOI MG
+Bullet_Npc,32002100,1,outRangeDist,900,set,1350,PCA SP EKDROMOI MG
+Bullet_Npc,32002100,1,perfSustainDist,160,set,480,PCA SP EKDROMOI MG
+Bullet_Npc,32500000,1,initVellocity,600,set,2000,PCA LIGHT CAVALRY (LC) Rifle
+Bullet_Npc,32500000,1,maxVellocity,99999,set,2000,PCA LIGHT CAVALRY (LC) Rifle
+Bullet_Npc,32500000,1,outRangeDist,1020,set,1530,PCA LIGHT CAVALRY (LC) Rifle
+Bullet_Npc,32500000,1,perfSustainDist,200,set,600,PCA LIGHT CAVALRY (LC) Rifle
+Bullet_Npc,32500001,1,initVellocity,600,set,2000,PCA LIGHT CAVALRY (LC)
+Bullet_Npc,32500001,1,outRangeDist,1020,set,1530,PCA LIGHT CAVALRY (LC)
+Bullet_Npc,32500001,1,perfSustainDist,200,set,600,PCA LIGHT CAVALRY (LC)
+Bullet_Npc,32500300,1,initVellocity,250,set,1250,PCA LIGHT CAVALRY (LC) Canister Shot
+Bullet_Npc,32500300,1,maxVellocity,250,set,1250,PCA LIGHT CAVALRY (LC) Canister Shot
+Bullet_Npc,32500400,1,initVellocity,300,set,1250,PCA LIGHT CAVALRY (LC) Shotgun
+Bullet_Npc,32500400,1,maxVellocity,300,set,1250,PCA LIGHT CAVALRY (LC) Shotgun
+Bullet_Npc,32500600,1,initVellocity,400,set,2100,PCA LIGHT CAVALRY (LC) Burst Rifle
+Bullet_Npc,32500600,1,outRangeDist,900,set,1350,PCA LIGHT CAVALRY (LC) Burst Rifle
+Bullet_Npc,32500600,1,perfSustainDist,200,set,600,PCA LIGHT CAVALRY (LC) Burst Rifle
+Bullet_Npc,32500800,1,initVellocity,600,set,4000,PCA LIGHT CAVALRY (LC) Laser Rifle
+Bullet_Npc,32500800,1,outRangeDist,3000,set,4500,PCA LIGHT CAVALRY (LC) Laser Rifle
+Bullet_Npc,32500800,1,perfSustainDist,600,set,1800,PCA LIGHT CAVALRY (LC) Laser Rifle
+Bullet_Npc,32600000,1,initVellocity,750,set,3750,PCA HEAVY CAVALRY (HC) Laser Rifle
+Bullet_Npc,32600000,1,maxVellocity,700,set,3750,PCA HEAVY CAVALRY (HC) Laser Rifle
+Bullet_Npc,32600000,1,outRangeDist,780,set,1170,PCA HEAVY CAVALRY (HC) Laser Rifle
+Bullet_Npc,32600000,1,perfSustainDist,160,set,500,PCA HEAVY CAVALRY (HC) Laser Rifle
+Bullet_Npc,32600001,1,initVellocity,950,set,3950,PCA HEAVY CAVALRY (HC) Charged Laser Rifle
+Bullet_Npc,32600001,1,maxVellocity,1500,set,3950,PCA HEAVY CAVALRY (HC) Charged Laser Rifle
+Bullet_Npc,32600001,1,outRangeDist,900,set,1350,PCA HEAVY CAVALRY (HC) Charged Laser Rifle
+Bullet_Npc,32600001,1,perfSustainDist,200,set,600,PCA HEAVY CAVALRY (HC) Charged Laser Rifle
+Bullet_Npc,33001900,1,initVellocity,0,set,3000,Ghost MT
+Bullet_Npc,33001900,1,maxVellocity,5000,set,3000,Ghost MT
+Bullet_Npc,33002500,1,initVellocity,0,set,3000,Ghost MT
+Bullet_Npc,34000200,1,initVellocity,500,set,1500,BAWS Tetrapod MT
+Bullet_Npc,34000200,1,maxVellocity,1000,set,1500,BAWS Tetrapod MT
+Bullet_Npc,34000200,1,perfSustainDist,130,set,300,BAWS Tetrapod MT
+Bullet_Npc,34000400,1,initVellocity,400,set,900,BAWS Tetrapod MT Rockets
+Bullet_Npc,34000400,1,maxVellocity,400,set,900,BAWS Tetrapod MT Rockets
+Bullet_Npc,34000500,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34000500,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34000600,1,initVellocity,650,set,2000,BAWS Tetrapod MT Arm Gatlings
+Bullet_Npc,34000600,1,maxVellocity,800,set,2000,BAWS Tetrapod MT Arm Gatlings
+Bullet_Npc,34000600,1,perfSustainDist,150,set,400,BAWS Tetrapod MT Arm Gatlings
+Bullet_Npc,34000700,1,initVellocity,650,set,2000,BAWS Tetrapod MT
+Bullet_Npc,34000700,1,maxVellocity,1000,set,2000,BAWS Tetrapod MT
+Bullet_Npc,34000700,1,perfSustainDist,150,set,400,BAWS Tetrapod MT
+Bullet_Npc,34001500,1,initVellocity,500,set,1500,BAWS Tetrapod MT Shotgun
+Bullet_Npc,34001500,1,maxVellocity,500,set,1500,BAWS Tetrapod MT Shotgun
+Bullet_Npc,34001500,1,perfSustainDist,100,set,350,BAWS Tetrapod MT Shotgun
+Bullet_Npc,34001800,1,initVellocity,500,set,1500,BAWS Tetrapod MT MG
+Bullet_Npc,34001800,1,maxVellocity,1000,set,1500,BAWS Tetrapod MT MG
+Bullet_Npc,34001800,1,perfSustainDist,130,set,400,BAWS Tetrapod MT MG
+Bullet_Npc,34002300,1,initVellocity,400,set,900,BAWS Tetrapod MT Rocket
+Bullet_Npc,34002300,1,maxVellocity,400,set,900,BAWS Tetrapod MT Rocket
+Bullet_Npc,34002301,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002301,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002302,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002302,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002310,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002310,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002311,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002311,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002312,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002312,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002313,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002313,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002314,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002314,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002314,1,minVellocity,10,set,1,BAWS Tetrapod MT
+Bullet_Npc,34002315,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002315,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002316,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002316,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002317,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002317,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002318,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002318,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002320,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002320,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002321,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002321,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002321,1,minVellocity,10,set,1,BAWS Tetrapod MT
+Bullet_Npc,34002322,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002322,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002322,1,minVellocity,10,set,1,BAWS Tetrapod MT
+Bullet_Npc,34002323,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002323,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002324,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002324,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002325,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002325,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002326,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002326,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002327,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002327,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002328,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002328,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002329,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002329,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002330,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002330,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002331,1,initVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,34002331,1,maxVellocity,400,set,900,BAWS Tetrapod MT
+Bullet_Npc,35000000,1,initVellocity,450,set,1450,Institute MT Gun
+Bullet_Npc,35000000,1,maxVellocity,450,set,1450,Institute MT Gun
+Bullet_Npc,35000000,1,perfSustainDist,300,set,450,Institute MT Gun
+Bullet_Npc,35000100,1,initVellocity,320,set,720,Institute MT Grenade
+Bullet_Npc,35000100,1,maxVellocity,360,set,720,Institute MT Grenade
+Bullet_Npc,36000100,1,initVellocity,100,set,500,RaD Spider MT Rockets
+Bullet_Npc,36000513,1,homingAngle,30,set,90,RaD Spider MT Large Missile
+Bullet_Npc,36000513,1,hormingStopRange,30,set,90,RaD Spider MT Large Missile
+Bullet_Npc,36000600,1,homingAngle,150,set,360,RaD Spider MT Missiles
+Bullet_Npc,37000000,1,initVellocity,300,set,1500,PCA Drone MT
+Bullet_Npc,37000000,1,maxVellocity,500,set,1500,PCA Drone MT
+Bullet_Npc,37000000,1,outRangeDist,750,set,820,PCA Drone MT
+Bullet_Npc,37000000,1,perfSustainDist,130,set,450,PCA Drone MT
+Bullet_Npc,37000010,1,outRangeDist,750,set,820,PCA Drone MT
+Bullet_Npc,37000010,1,perfSustainDist,130,set,450,PCA Drone MT
+Bullet_Npc,40000000,1,initVellocity,450,set,2050,PCA SP CATAPHRACT Top Gatlings
+Bullet_Npc,40000000,1,maxVellocity,5000,set,2050,PCA SP CATAPHRACT Top Gatlings
+Bullet_Npc,40000000,1,outRangeDist,450,set,800,PCA SP CATAPHRACT Top Gatlings
+Bullet_Npc,40000000,1,perfSustainDist,200,set,450,PCA SP CATAPHRACT Top Gatlings
+Bullet_Npc,40000200,1,initVellocity,1000,set,3000,PCA SP CATAPHRACT Laser Shotgun
+Bullet_Npc,40000200,1,maxVellocity,1200,set,3000,PCA SP CATAPHRACT Laser Shotgun
+Bullet_Npc,40000310,1,initVellocity,1500,set,3000,PCA SP CATAPHRACT Charge Laser
+Bullet_Npc,40000310,1,maxVellocity,4000,set,3000,PCA SP CATAPHRACT Charge Laser
+Bullet_Npc,40000600,1,initVellocity,300,set,1300,PCA SP CATAPHRACT Bottom Gatling
+Bullet_Npc,40000600,1,maxVellocity,5000,set,1300,PCA SP CATAPHRACT Bottom Gatling
+Bullet_Npc,40000600,1,minVellocity,10,set,100,PCA SP CATAPHRACT Bottom Gatling
+Bullet_Npc,40000700,1,initVellocity,300,set,1300,PCA SP CATAPHRACT Bottom Gatling
+Bullet_Npc,40000700,1,maxVellocity,5000,set,1300,PCA SP CATAPHRACT Bottom Gatling
+Bullet_Npc,40000700,1,minVellocity,10,set,100,PCA SP CATAPHRACT Bottom Gatling
+Bullet_Npc,41000100,1,homingAngle,240,set,480,PCA SP BALTEUS - Core Missiles
+Bullet_Npc,41000100,1,hormingStopRange,80,set,40,PCA SP BALTEUS - Core Missiles
+Bullet_Npc,41000200,1,initVellocity,450,set,2000,PCA SP BALTEUS Gatling
+Bullet_Npc,41000200,1,maxVellocity,450,set,2000,PCA SP BALTEUS Gatling
+Bullet_Npc,41000210,1,initVellocity,450,set,2000,PCA SP BALTEUS Gatling
+Bullet_Npc,41000210,1,maxVellocity,450,set,2000,PCA SP BALTEUS Gatling
+Bullet_Npc,41000211,1,initVellocity,450,set,2000,PCA SP BALTEUS Gatling
+Bullet_Npc,41000211,1,maxVellocity,450,set,2000,PCA SP BALTEUS Gatling
+Bullet_Npc,41000212,1,initVellocity,450,set,2000,PCA SP BALTEUS Gatling
+Bullet_Npc,41000212,1,maxVellocity,450,set,2000,PCA SP BALTEUS Gatling
+Bullet_Npc,41000300,1,initVellocity,550,set,1550,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000300,1,lifeMoveDist,400,set,1400,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000300,1,maxVellocity,550,set,1550,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000310,1,initVellocity,550,set,1550,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000310,1,lifeMoveDist,400,set,1400,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000310,1,maxVellocity,550,set,1550,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000320,1,initVellocity,550,set,1550,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000320,1,lifeMoveDist,400,set,1400,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000320,1,maxVellocity,550,set,1550,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000330,1,initVellocity,550,set,1550,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000330,1,lifeMoveDist,400,set,1400,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000330,1,maxVellocity,550,set,1550,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000340,1,initVellocity,550,set,1550,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000340,1,lifeMoveDist,400,set,1400,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000340,1,maxVellocity,550,set,1550,PCA SP BALTEUS Shotgun
+Bullet_Npc,41000600,1,homingAngle,180,set,360,PCA SP BALTEUS
+Bullet_Npc,41000600,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41000610,1,homingAngle,180,set,360,PCA SP BALTEUS
+Bullet_Npc,41000610,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41000650,1,homingAngle,180,set,360,PCA SP BALTEUS
+Bullet_Npc,41000650,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41000660,1,homingAngle,180,set,360,PCA SP BALTEUS
+Bullet_Npc,41000660,1,hormingStopRange,70,set,35,PCA SP BALTEUS
+Bullet_Npc,41000690,1,homingAngle,180,set,360,PCA SP BALTEUS
+Bullet_Npc,41000690,1,hormingStopRange,20,set,10,PCA SP BALTEUS
+Bullet_Npc,41000700,1,homingAngle,180,set,360,PCA SP BALTEUS
+Bullet_Npc,41000700,1,hormingStopRange,50,set,25,PCA SP BALTEUS
+Bullet_Npc,41000710,1,homingAngle,180,set,360,PCA SP BALTEUS
+Bullet_Npc,41000710,1,hormingStopRange,50,set,25,PCA SP BALTEUS
+Bullet_Npc,41000750,1,homingAngle,180,set,360,PCA SP BALTEUS
+Bullet_Npc,41000750,1,hormingStopRange,55,set,27.5,PCA SP BALTEUS
+Bullet_Npc,41000760,1,homingAngle,180,set,360,PCA SP BALTEUS
+Bullet_Npc,41000760,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41000800,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41000810,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41000850,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41000860,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41000890,1,hormingStopRange,20,set,10,PCA SP BALTEUS
+Bullet_Npc,41000900,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41000910,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41000950,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41000960,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41000970,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41000990,1,hormingStopRange,20,set,10,PCA SP BALTEUS
+Bullet_Npc,41001000,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41001010,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41001050,1,hormingStopRange,50,set,25,PCA SP BALTEUS
+Bullet_Npc,41001060,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41001070,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41001090,1,hormingStopRange,20,set,10,PCA SP BALTEUS
+Bullet_Npc,41001100,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41001110,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41001150,1,hormingStopRange,62.5,set,31.25,PCA SP BALTEUS
+Bullet_Npc,41001160,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41001170,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41001190,1,hormingStopRange,20,set,10,PCA SP BALTEUS
+Bullet_Npc,41001200,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41001210,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41001250,1,hormingStopRange,50,set,25,PCA SP BALTEUS
+Bullet_Npc,41001260,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41001270,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41001290,1,hormingStopRange,20,set,10,PCA SP BALTEUS
+Bullet_Npc,41001300,1,initVellocity,420,set,720,PCA SP BALTEUS Cannon
+Bullet_Npc,41001300,1,maxVellocity,420,set,720,PCA SP BALTEUS Cannon
+Bullet_Npc,41002500,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002510,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002550,1,hormingStopRange,50,set,25,PCA SP BALTEUS
+Bullet_Npc,41002560,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002570,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002590,1,hormingStopRange,20,set,10,PCA SP BALTEUS
+Bullet_Npc,41002600,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002610,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002650,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41002660,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002670,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002690,1,hormingStopRange,20,set,10,PCA SP BALTEUS
+Bullet_Npc,41002700,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002710,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002750,1,hormingStopRange,50,set,25,PCA SP BALTEUS
+Bullet_Npc,41002760,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002770,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002790,1,hormingStopRange,20,set,10,PCA SP BALTEUS
+Bullet_Npc,41002800,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002810,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002850,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41002860,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002870,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002890,1,hormingStopRange,20,set,10,PCA SP BALTEUS
+Bullet_Npc,41002900,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41002910,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41002950,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41002960,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41002970,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41002990,1,hormingStopRange,20,set,10,PCA SP BALTEUS
+Bullet_Npc,41003000,1,hormingStopRange,50,set,25,PCA SP BALTEUS
+Bullet_Npc,41003010,1,hormingStopRange,50,set,25,PCA SP BALTEUS
+Bullet_Npc,41003050,1,hormingStopRange,55,set,27.5,PCA SP BALTEUS
+Bullet_Npc,41003060,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41003070,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41003090,1,hormingStopRange,20,set,10,PCA SP BALTEUS
+Bullet_Npc,41003100,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41003110,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41003150,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41003160,1,hormingStopRange,70,set,35,PCA SP BALTEUS
+Bullet_Npc,41003170,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41003190,1,hormingStopRange,20,set,10,PCA SP BALTEUS
+Bullet_Npc,41003250,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41003251,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41003252,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41003253,1,hormingStopRange,60,set,30,PCA SP BALTEUS
+Bullet_Npc,41004300,1,hormingStopRange,80,set,40,PCA SP BALTEUS
+Bullet_Npc,41004400,1,hormingStopRange,80,set,40,PCA SP BALTEUS
+Bullet_Npc,41004500,1,hormingStopRange,40,set,20,PCA SP BALTEUS
+Bullet_Npc,41006000,1,hormingStopRange,90,set,45,PCA SP BALTEUS
+Bullet_Npc,41006001,1,hormingStopRange,65,set,32.5,PCA SP BALTEUS
+Bullet_Npc,41500000,1,dist,300,set,750,TOYBOX MT Arm MG
+Bullet_Npc,41500000,1,initVellocity,300,set,1600,TOYBOX MT Arm MG
+Bullet_Npc,41500000,1,maxVellocity,600,set,1600,TOYBOX MT Arm MG
+Bullet_Npc,41500000,1,perfSustainDist,130,set,400,TOYBOX MT Arm MG
+Bullet_Npc,41500001,1,dist,300,set,750,TOYBOX MT
+Bullet_Npc,41500001,1,initVellocity,300,set,1600,TOYBOX MT
+Bullet_Npc,41500001,1,maxVellocity,600,set,1600,TOYBOX MT
+Bullet_Npc,41500001,1,perfSustainDist,130,set,400,TOYBOX MT
+Bullet_Npc,41500100,1,initVellocity,300,set,1600,TOYBOX MT
+Bullet_Npc,41500100,1,maxVellocity,600,set,1600,TOYBOX MT
+Bullet_Npc,41500100,1,perfSustainDist,130,set,400,TOYBOX MT
+Bullet_Npc,41500200,1,initVellocity,300,set,1300,TOYBOX MT
+Bullet_Npc,41500200,1,maxVellocity,600,set,1300,TOYBOX MT
+Bullet_Npc,41500200,1,perfSustainDist,130,set,400,TOYBOX MT
+Bullet_Npc,41500500,1,dist,300,set,900,TOYBOX MT Roll Shot
+Bullet_Npc,41500500,1,initVellocity,300,set,1300,TOYBOX MT Roll Shot
+Bullet_Npc,41500500,1,maxVellocity,800,set,1300,TOYBOX MT Roll Shot
+Bullet_Npc,41500500,1,perfSustainDist,160,set,500,TOYBOX MT Roll Shot
+Bullet_Npc,41500501,1,dist,300,set,900,TOYBOX MT
+Bullet_Npc,41500501,1,perfSustainDist,160,set,500,TOYBOX MT
+Bullet_Npc,41500701,1,maxVellocity,200,set,350,TOYBOX MT Chest Missile
+Bullet_Npc,42000000,1,initVellocity,200,set,3000,IB-07: SOL 644 / Ayre Coral Shot
+Bullet_Npc,42000000,1,maxVellocity,1000,set,3000,IB-07: SOL 644 / Ayre Coral Shot
+Bullet_Npc,42000000,1,perfSustainDist,180,set,0,IB-07: SOL 644 / Ayre Coral Shot
+Bullet_Npc,42000200,1,initVellocity,400,set,1400,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000200,1,maxVellocity,1000,set,1400,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000200,1,perfSustainDist,230,set,0,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000201,1,initVellocity,400,set,1400,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000201,1,maxVellocity,1000,set,1400,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000201,1,perfSustainDist,230,set,0,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000202,1,initVellocity,400,set,1400,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000202,1,maxVellocity,1000,set,1400,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000202,1,perfSustainDist,230,set,0,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000203,1,initVellocity,400,set,1400,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000203,1,maxVellocity,1000,set,1400,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000203,1,perfSustainDist,230,set,0,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000204,1,initVellocity,400,set,1400,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000204,1,maxVellocity,1000,set,1400,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42000204,1,perfSustainDist,230,set,0,IB-07: SOL 644 / Ayre Coral Charge Shot
+Bullet_Npc,42010000,1,initVellocity,650,set,3000,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010000,1,maxVellocity,1000,set,3000,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010000,1,perfSustainDist,130,set,250,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010200,1,initVellocity,1000,set,2000,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010200,1,perfSustainDist,250,set,400,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010700,2,dist,800,set,9999,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010700,2,homingAngle,360,set,0,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010700,2,initVellocity,0.1,set,800,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010700,2,life,4.2,set,3,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010700,2,lifeMoveDist,-1,set,45,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010700,2,maxVellocity,0,set,800,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010701,2,dist,800,set,9999,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010701,2,initVellocity,300,set,800,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010701,2,life,1,set,3,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010701,2,lifeMoveDist,-1,set,45,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010701,2,maxVellocity,600,set,800,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,42010701,2,minVellocity,10,set,0,ALLMIND (IB-07: SOL 644)
+Bullet_Npc,50000000,1,initVellocity,300,set,1300,Helicopter Drone
+Bullet_Npc,50000000,1,maxVellocity,900,set,1300,Helicopter Drone
+Bullet_Npc,50000000,1,outRangeDist,150,set,300,Helicopter Drone
+Bullet_Npc,50000000,1,perfSustainDist,100,set,200,Helicopter Drone
+Bullet_Npc,51200000,1,initVellocity,1000,set,3000,Quadcopter Drone
+Bullet_Npc,51200000,1,perfSustainDist,200,set,1500,Quadcopter Drone
+Bullet_Npc,51500100,1,initVellocity,300,set,1900,Helicopter
+Bullet_Npc,51500100,1,maxVellocity,900,set,1900,Helicopter
+Bullet_Npc,51500100,1,outRangeDist,100,set,400,Helicopter
+Bullet_Npc,51500100,1,perfSustainDist,50,set,150,Helicopter
+Bullet_Npc,51500200,1,initVellocity,300,set,1900,Helicopter
+Bullet_Npc,51500200,1,maxVellocity,900,set,1900,Helicopter
+Bullet_Npc,51500300,1,initVellocity,300,set,1300,Helicopter
+Bullet_Npc,51500300,1,maxVellocity,400,set,1400,Helicopter
+Bullet_Npc,52000100,1,initVellocity,300,set,1300,Artillery Vehicle
+Bullet_Npc,52000100,1,maxVellocity,300,set,1300,Artillery Vehicle
+Bullet_Npc,52000100,1,outRangeDist,100,set,400,Artillery Vehicle
+Bullet_Npc,52000100,1,perfSustainDist,50,set,200,Artillery Vehicle
+Bullet_Npc,53000000,1,initVellocity,600,set,3600,Suicide Squid Drone
+Bullet_Npc,53000000,1,maxVellocity,1000,set,3600,Suicide Squid Drone
+Bullet_Npc,53000900,1,initVellocity,100,set,3600,Suicide Squid Drone
+Bullet_Npc,53000900,1,maxVellocity,1600,set,3600,Suicide Squid Drone
+Bullet_Npc,60500110,1,initVellocity,500,set,1500,PCA Heavy Combat Helicopter
+Bullet_Npc,60500110,1,maxVellocity,600,set,1500,PCA Heavy Combat Helicopter
+Bullet_Npc,60500210,1,initVellocity,500,set,1500,PCA Heavy Combat Helicopter
+Bullet_Npc,60500210,1,maxVellocity,600,set,1500,PCA Heavy Combat Helicopter
+Bullet_Npc,60500500,1,homingAngle,3,set,120,PCA Heavy Combat Helicopter
+Bullet_Npc,60500510,1,homingAngle,5,set,120,PCA Heavy Combat Helicopter
+Bullet_Npc,60500520,1,homingAngle,5,set,120,PCA Heavy Combat Helicopter
+Bullet_Npc,60505001,1,initVellocity,350,set,600,PCA Heavy Combat Helicopter
+Bullet_Npc,60505001,1,maxVellocity,600,set,900,PCA Heavy Combat Helicopter
+Bullet_Npc,60505002,1,initVellocity,350,set,600,PCA Heavy Combat Helicopter
+Bullet_Npc,60505002,1,maxVellocity,600,set,900,PCA Heavy Combat Helicopter
+Bullet_Npc,60505003,1,initVellocity,350,set,600,PCA Heavy Combat Helicopter
+Bullet_Npc,60505003,1,maxVellocity,600,set,900,PCA Heavy Combat Helicopter
+Bullet_Npc,60505004,1,initVellocity,350,set,600,PCA Heavy Combat Helicopter
+Bullet_Npc,60505004,1,maxVellocity,600,set,900,PCA Heavy Combat Helicopter
+Bullet_Npc,60505005,1,initVellocity,350,set,600,PCA Heavy Combat Helicopter
+Bullet_Npc,60505005,1,maxVellocity,600,set,900,PCA Heavy Combat Helicopter
+Bullet_Npc,60505006,1,initVellocity,350,set,600,PCA Heavy Combat Helicopter
+Bullet_Npc,60505006,1,maxVellocity,600,set,900,PCA Heavy Combat Helicopter
+Bullet_Npc,60505007,1,initVellocity,350,set,600,PCA Heavy Combat Helicopter
+Bullet_Npc,60505007,1,maxVellocity,600,set,900,PCA Heavy Combat Helicopter
+Bullet_Npc,60505008,1,initVellocity,350,set,600,PCA Heavy Combat Helicopter
+Bullet_Npc,60505008,1,maxVellocity,600,set,900,PCA Heavy Combat Helicopter
+Bullet_Npc,61000000,1,initVellocity,600,set,2600,SEA SPIDER
+Bullet_Npc,61003300,1,initVellocity,600,set,1600,SEA SPIDER
+Bullet_Npc,61004100,1,initVellocity,600,set,1600,SEA SPIDER
+Bullet_Npc,61010000,1,initVellocity,400,set,1500,SEA SPIDER (Turret)
+Bullet_Npc,61010000,1,maxVellocity,500,set,1500,SEA SPIDER (Turret)
+Bullet_Npc,61010200,1,initVellocity,400,set,1500,SEA SPIDER (Turret)
+Bullet_Npc,61010200,1,maxVellocity,900,set,1500,SEA SPIDER (Turret)
+Bullet_Npc,61014200,1,initVellocity,400,set,1500,SEA SPIDER (Turret)
+Bullet_Npc,61014200,1,maxVellocity,900,set,1500,SEA SPIDER (Turret)
+Bullet_Npc,61014200,1,perfSustainDist,200,set,500,SEA SPIDER (Turret)
+Bullet_Npc,64000000,1,homingAngle,180,set,360,STRIDER
+Bullet_Npc,64000002,1,homingAngle,180,set,360,STRIDER
+Bullet_Npc,72300000,1,initVellocity,200,set,900,Artillery Shielded Cannon
+Bullet_Npc,72300000,1,minVellocity,10,set,300,Artillery Shielded Cannon
+Bullet_Npc,72400000,1,initVellocity,350,set,900,Artillery Cannon
+Bullet_Npc,72400000,1,minVellocity,10,set,300,Artillery Cannon
+Bullet_Npc,72700000,1,initVellocity,3000,set,2500,Artillery Rifle Cannon
+Bullet_Npc,72800100,1,initVellocity,1000,set,3000,Artillery Laser Cannon
+Bullet_Npc,72800100,1,maxVellocity,1000,set,3000,Artillery Laser Cannon
+Bullet_Npc,72900000,1,initVellocity,1800,set,4000,Artillery Heavy Laser Cannon
+Bullet_Npc,72900000,1,maxVellocity,4000,set,40000,Artillery Heavy Laser Cannon
+Bullet_Npc,72900000,1,minVellocity,500,set,5,Artillery Heavy Laser Cannon
+Bullet_Npc,74000200,1,initVellocity,1000,set,6000,PCA Heavy Warship Railgun
+Bullet_Npc,74000200,1,minVellocity,1000,set,6000,PCA Heavy Warship Railgun
+Bullet_Npc,74000210,1,initVellocity,750,set,6000,PCA Heavy Warship
+Bullet_Npc,74000210,1,minVellocity,750,set,6000,PCA Heavy Warship
+Bullet_Npc,74000220,1,initVellocity,750,set,6000,PCA Heavy Warship Railgun
+Bullet_Npc,74000220,1,minVellocity,750,set,6000,PCA Heavy Warship Railgun
+Bullet_Npc,74000230,1,initVellocity,750,set,6000,PCA Heavy Warship
+Bullet_Npc,74000230,1,minVellocity,750,set,6000,PCA Heavy Warship
+Bullet_Npc,74010000,1,initVellocity,500,set,1500,Mounted Cannon
+Bullet_Npc,74010000,1,maxVellocity,600,set,1500,Mounted Cannon
+Bullet_Npc,74011000,1,initVellocity,500,set,1500,Mounted Cannon
+Bullet_Npc,74011000,1,maxVellocity,600,set,1500,Mounted Cannon
+Bullet_Npc,74020000,1,initVellocity,300,set,1500,Mounted Turret
+Bullet_Npc,74020000,1,outRangeDist,750,set,1000,Mounted Turret
+Bullet_Npc,74020000,1,perfSustainDist,130,set,850,Mounted Turret
+Bullet_Npc,74021000,1,initVellocity,300,set,1500,Mounted Turret
+Bullet_Npc,74021000,1,outRangeDist,750,set,1000,Mounted Turret
+Bullet_Npc,74021000,1,perfSustainDist,130,set,850,Mounted Turret
+Bullet_Npc,74025000,1,initVellocity,300,set,1500,Mounted Turret
+Bullet_Npc,74025000,1,outRangeDist,750,set,1000,Mounted Turret
+Bullet_Npc,74025000,1,perfSustainDist,130,set,850,Mounted Turret
+Bullet_Npc,74030000,1,initVellocity,40,set,3000,Mounted Laser Turret
+Bullet_Npc,74030000,1,maxVellocity,400,set,3000,Mounted Laser Turret
+Bullet_Npc,74031000,1,initVellocity,150,set,3000,Mounted Laser Turret
+Bullet_Npc,74031000,1,maxVellocity,400,set,3000,Mounted Laser Turret
+Bullet_Npc,74100000,1,initVellocity,500,set,3500,PCA Warship Drone
+Bullet_Npc,74100000,1,maxVellocity,600,set,3600,PCA Warship Drone
+Bullet_Npc,74100000,1,outRangeDist,780,set,1300,PCA Warship Drone
+Bullet_Npc,74100000,1,perfSustainDist,160,set,240,PCA Warship Drone
+Bullet_Npc,81350000,1,initVellocity,600,set,3000,ENFORCER
+Bullet_Npc,81350000,1,maxVellocity,1000,set,3000,ENFORCER
+Bullet_Npc,81350100,1,initVellocity,400,set,900,ENFORCER
+Bullet_Npc,81350100,1,maxVellocity,400,set,900,ENFORCER
+Bullet_Npc,81350110,1,initVellocity,400,set,900,ENFORCER
+Bullet_Npc,81350110,1,maxVellocity,400,set,900,ENFORCER
+Bullet_Npc,81350120,1,initVellocity,400,set,900,ENFORCER
+Bullet_Npc,81350120,1,maxVellocity,400,set,900,ENFORCER
+Bullet_Npc,81350130,1,initVellocity,400,set,900,ENFORCER
+Bullet_Npc,81350130,1,maxVellocity,400,set,900,ENFORCER
+Bullet_Npc,81350140,1,initVellocity,400,set,900,ENFORCER
+Bullet_Npc,81350140,1,maxVellocity,600,set,900,ENFORCER
+Bullet_Npc,81351120,1,initVellocity,300,set,600,ENFORCER

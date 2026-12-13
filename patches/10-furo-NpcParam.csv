@@ -1,0 +1,1255 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+NpcParam,30000000,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30000000,1,hp,102,set,306,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30000099,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30000099,1,hp,102,set,306,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30000100,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Laser Gun)
+NpcParam,30000100,1,hp,102,set,306,BAWS Guard MT (Walker) (Laser Gun)
+NpcParam,30000199,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Laser Gun)
+NpcParam,30000199,1,hp,102,set,306,BAWS Guard MT (Walker) (Laser Gun)
+NpcParam,30000200,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Missiles)
+NpcParam,30000200,1,hp,102,set,306,BAWS Guard MT (Walker) (Missiles)
+NpcParam,30000201,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Missiles)
+NpcParam,30000201,1,hp,102,set,306,BAWS Guard MT (Walker) (Missiles)
+NpcParam,30000299,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Missiles)
+NpcParam,30000299,1,hp,102,set,306,BAWS Guard MT (Walker) (Missiles)
+NpcParam,30000900,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (All Weapons)
+NpcParam,30000900,1,hp,102,set,306,BAWS Guard MT (Walker) (All Weapons)
+NpcParam,30000902,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (All Weapons)
+NpcParam,30000902,1,hp,102,set,306,BAWS Guard MT (Walker) (All Weapons)
+NpcParam,30000903,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (All Weapons)
+NpcParam,30000903,1,hp,102,set,306,BAWS Guard MT (Walker) (All Weapons)
+NpcParam,30000904,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (All Weapons)
+NpcParam,30000904,1,hp,102,set,306,BAWS Guard MT (Walker) (All Weapons)
+NpcParam,30001001,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30001001,1,hp,102,set,306,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30001002,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30001002,1,hp,102,set,306,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30001003,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30001003,1,hp,102,set,306,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30001004,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30001004,1,hp,102,set,306,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30001100,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Laser Gun)
+NpcParam,30001100,1,hp,102,set,306,BAWS Guard MT (Walker) (Laser Gun)
+NpcParam,30004000,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30004000,1,hp,102,set,306,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30004001,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30004001,1,hp,102,set,306,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30004002,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30004002,1,hp,68,set,204,BAWS Guard MT (Walker) (Kinetic Gun)
+NpcParam,30004100,1,defeatScore,30,set,90,BAWS Guard MT (Walker) (Missiles)
+NpcParam,30004100,1,hp,102,set,306,BAWS Guard MT (Walker) (Missiles)
+NpcParam,30010000,1,defeatScore,100,set,300,"Junker Coyote ""Puncher"" MT (Walker) - Eliminate the Doser Faction"
+NpcParam,30010000,1,hp,459,set,1377,"Junker Coyote ""Puncher"" MT (Walker) - Eliminate the Doser Faction"
+NpcParam,30010950,1,defeatScore,100,set,300,"Junker Coyote ""Puncher"" MT (Walker)"
+NpcParam,30010950,1,hp,459,set,1377,"Junker Coyote ""Puncher"" MT (Walker)"
+NpcParam,30010951,1,defeatScore,100,set,300,"Junker Coyote ""Puncher"" MT (Walker)"
+NpcParam,30010951,1,hp,459,set,1377,"Junker Coyote ""Puncher"" MT (Walker)"
+NpcParam,30020000,1,defeatScore,100,set,300,"Junker Coyote ""Kicker"" MT (Walker) - Eliminate the Doser Faction"
+NpcParam,30020000,1,hp,504,set,1512,"Junker Coyote ""Kicker"" MT (Walker) - Eliminate the Doser Faction"
+NpcParam,30200000,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200000,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200001,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200001,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200090,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200090,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200099,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200099,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200100,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30200100,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30200101,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30200101,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30200199,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30200199,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30200200,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30200200,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30200201,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30200201,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30200202,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30200202,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30200299,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30200299,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30200300,1,defeatScore,100,set,300,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30200300,1,hp,470,set,1410,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30200301,1,defeatScore,100,set,300,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30200301,1,hp,470,set,1410,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30200399,1,defeatScore,100,set,300,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30200399,1,hp,470,set,1410,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30200400,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30200400,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30200401,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30200401,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30200499,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30200499,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30200500,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30200500,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30200501,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30200501,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30200503,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30200503,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30200599,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30200599,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30200600,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Shield)
+NpcParam,30200600,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Shield)
+NpcParam,30200601,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Shield)
+NpcParam,30200601,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Shield)
+NpcParam,30200699,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Shield)
+NpcParam,30200699,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Shield)
+NpcParam,30200700,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bazooka)
+NpcParam,30200700,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bazooka)
+NpcParam,30200799,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bazooka)
+NpcParam,30200799,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bazooka)
+NpcParam,30200800,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Shield)
+NpcParam,30200800,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Shield)
+NpcParam,30200801,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Shield)
+NpcParam,30200801,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Shield)
+NpcParam,30200810,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30200810,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30200811,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30200811,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30200820,1,defeatScore,100,set,300,BAWS Bipedal MT (Shield Only)
+NpcParam,30200820,1,hp,470,set,1410,BAWS Bipedal MT (Shield Only)
+NpcParam,30200821,1,defeatScore,100,set,300,BAWS Bipedal MT (Shield Only)
+NpcParam,30200821,1,hp,470,set,1410,BAWS Bipedal MT (Shield Only)
+NpcParam,30200830,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Camera)
+NpcParam,30200830,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Camera)
+NpcParam,30200831,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Camera)
+NpcParam,30200831,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Camera)
+NpcParam,30200900,1,defeatScore,100,set,300,BAWS Bipedal MT (All Weapons)
+NpcParam,30200900,1,hp,470,set,1410,BAWS Bipedal MT (All Weapons)
+NpcParam,30200902,1,defeatScore,100,set,300,BAWS Bipedal MT (All Weapons)
+NpcParam,30200902,1,hp,470,set,1410,BAWS Bipedal MT (All Weapons)
+NpcParam,30200903,1,defeatScore,100,set,300,BAWS Bipedal MT (All Weapons)
+NpcParam,30200903,1,hp,470,set,1410,BAWS Bipedal MT (All Weapons)
+NpcParam,30200904,1,defeatScore,100,set,300,BAWS Bipedal MT (All Weapons)
+NpcParam,30200904,1,hp,470,set,1410,BAWS Bipedal MT (All Weapons)
+NpcParam,30200915,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200915,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200950,1,defeatScore,100,set,300,BAWS Bipedal MT (All Weapons)
+NpcParam,30200950,1,hp,470,set,1410,BAWS Bipedal MT (All Weapons)
+NpcParam,30200951,1,defeatScore,100,set,300,BAWS Bipedal MT (All Weapons)
+NpcParam,30200951,1,hp,470,set,1410,BAWS Bipedal MT (All Weapons)
+NpcParam,30200991,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200991,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200992,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200992,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200993,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200993,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200994,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200994,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200995,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200995,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200996,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200996,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200998,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30200998,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201000,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201000,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201001,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201001,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201002,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201002,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201003,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201003,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201004,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201004,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201005,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201005,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201021,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201021,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201022,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201023,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201023,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201024,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201024,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201025,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201025,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201026,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201026,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201027,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201027,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201028,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201028,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bomb Launcher)
+NpcParam,30201100,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201100,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201103,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201103,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201104,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201104,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201105,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201105,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201107,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201107,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201108,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201108,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201109,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201109,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201111,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201111,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201112,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201112,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201113,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201113,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201114,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201114,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201115,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201115,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201120,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201120,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201121,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201121,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201122,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201122,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201123,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201123,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201124,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201124,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201125,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201125,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201126,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201126,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201127,1,defeatScore,100,set,300,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201127,1,hp,470,set,1410,BAWS Bipedal MT (Dual Machine Guns)
+NpcParam,30201200,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201200,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201201,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201201,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201202,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201202,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201203,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201204,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201205,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201206,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201206,1,hp,140,set,420,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201207,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201207,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201208,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201209,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201209,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201210,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201210,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201212,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201212,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Bazooka)
+NpcParam,30201301,1,defeatScore,100,set,300,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30201301,1,hp,470,set,1410,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30201303,1,defeatScore,100,set,300,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30201303,1,hp,470,set,1410,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30201304,1,defeatScore,100,set,300,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30201304,1,hp,470,set,1410,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30201305,1,defeatScore,100,set,300,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30201305,1,hp,470,set,1410,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30201311,1,defeatScore,100,set,300,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30201311,1,hp,470,set,1410,BAWS Bipedal MT (Shotgun + Shield)
+NpcParam,30201400,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles) - AC Test
+NpcParam,30201400,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles) - AC Test
+NpcParam,30201402,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201402,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201403,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201403,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201404,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201404,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201406,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201406,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201407,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201407,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201408,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201409,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201409,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201410,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201410,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201411,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201411,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201412,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201412,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201413,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201413,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201414,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201414,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201415,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201415,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201416,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201416,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201417,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201417,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201418,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201418,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201419,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201419,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201420,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201420,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201421,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201422,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201422,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201423,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201423,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201424,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201424,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201425,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201425,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201426,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201426,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201427,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201427,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201428,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201428,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201429,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201429,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201430,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201430,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Missiles)
+NpcParam,30201500,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201500,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201501,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201501,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201502,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201502,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201503,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201503,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201504,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201504,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201505,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201505,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201506,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201506,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201507,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201507,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201508,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201508,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201509,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201509,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201510,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201510,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201511,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201511,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201512,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201513,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201513,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201514,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201514,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201515,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201515,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201516,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201516,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201517,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201517,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201518,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201518,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201519,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201519,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30201600,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Shield)
+NpcParam,30201600,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Shield)
+NpcParam,30201602,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Shield)
+NpcParam,30201603,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Shield)
+NpcParam,30201603,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Shield)
+NpcParam,30201604,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Shield)
+NpcParam,30201604,1,hp,2016,set,6048,BAWS Bipedal MT (Rifle + Shield)
+NpcParam,30201700,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bazooka)
+NpcParam,30201700,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bazooka)
+NpcParam,30201701,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Bazooka)
+NpcParam,30201701,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Bazooka)
+NpcParam,30201800,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Shield)
+NpcParam,30201800,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Shield)
+NpcParam,30201801,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Shield)
+NpcParam,30201801,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Shield)
+NpcParam,30201802,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Shield)
+NpcParam,30201802,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Shield)
+NpcParam,30201803,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun + Shield)
+NpcParam,30201803,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Shield)
+NpcParam,30201810,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201810,1,hp,140,set,420,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201812,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201812,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201813,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201813,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201814,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201814,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201815,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201815,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201816,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201816,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201817,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201817,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201818,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201818,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201819,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201819,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201820,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201820,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201822,1,defeatScore,100,set,300,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201822,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30201830,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Camera)
+NpcParam,30201830,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Camera)
+NpcParam,30201831,1,defeatScore,100,set,300,BAWS Bipedal MT (Rifle + Back Camera)
+NpcParam,30201831,1,hp,470,set,1410,BAWS Bipedal MT (Rifle + Back Camera)
+NpcParam,30202000,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun Only)
+NpcParam,30202001,1,hp,470,set,1410,BAWS Bipedal MT (Machine Gun + Back Bazooka)
+NpcParam,30500000,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500000,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500001,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500001,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500002,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500002,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500003,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500003,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500004,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500004,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500005,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500005,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500006,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500006,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500007,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500007,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500008,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500008,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500009,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500009,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500010,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500010,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500099,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500099,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30500100,1,defeatScore,100,set,300,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500100,1,hp,437,set,1311,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500101,1,defeatScore,100,set,300,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500101,1,hp,437,set,1311,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500102,1,defeatScore,100,set,300,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500102,1,hp,437,set,1311,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500103,1,defeatScore,100,set,300,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500103,1,hp,437,set,1311,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500104,1,defeatScore,100,set,300,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500104,1,hp,437,set,1311,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500105,1,defeatScore,100,set,300,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500105,1,hp,437,set,1311,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500106,1,defeatScore,100,set,300,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500106,1,hp,437,set,1311,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500107,1,defeatScore,100,set,300,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500107,1,hp,437,set,1311,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500108,1,defeatScore,100,set,300,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500108,1,hp,437,set,1311,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500199,1,defeatScore,100,set,300,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500199,1,hp,437,set,1311,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30500200,1,defeatScore,100,set,300,PCA Subject Guard MT (Fire Blade)
+NpcParam,30500200,1,hp,437,set,1311,PCA Subject Guard MT (Fire Blade)
+NpcParam,30500201,1,defeatScore,100,set,300,PCA Subject Guard MT (Fire Blade)
+NpcParam,30500201,1,hp,437,set,1311,PCA Subject Guard MT (Fire Blade)
+NpcParam,30500299,1,defeatScore,100,set,300,PCA Subject Guard MT (Fire Blade)
+NpcParam,30500299,1,hp,437,set,1311,PCA Subject Guard MT (Fire Blade)
+NpcParam,30500300,1,defeatScore,100,set,300,PCA Subject Guard MT (Flamethrower)
+NpcParam,30500300,1,hp,437,set,1311,PCA Subject Guard MT (Flamethrower)
+NpcParam,30500399,1,defeatScore,100,set,300,PCA Subject Guard MT (Flamethrower)
+NpcParam,30500399,1,hp,437,set,1311,PCA Subject Guard MT (Flamethrower)
+NpcParam,30500400,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500400,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500401,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500401,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500402,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500402,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500403,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500403,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500404,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500404,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500405,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500405,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500406,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500406,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500407,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500407,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500408,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500408,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500499,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500499,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30500900,1,defeatScore,100,set,300,PCA Subject Guard MT (All Weapons)
+NpcParam,30500900,1,hp,437,set,1311,PCA Subject Guard MT (All Weapons)
+NpcParam,30500901,1,defeatScore,100,set,300,PCA Subject Guard MT (All Weapons)
+NpcParam,30500901,1,hp,437,set,1311,PCA Subject Guard MT (All Weapons)
+NpcParam,30500902,1,defeatScore,100,set,300,PCA Subject Guard MT (All Weapons)
+NpcParam,30500902,1,hp,437,set,1311,PCA Subject Guard MT (All Weapons)
+NpcParam,30500903,1,defeatScore,100,set,300,PCA Subject Guard MT (All Weapons)
+NpcParam,30500903,1,hp,437,set,1311,PCA Subject Guard MT (All Weapons)
+NpcParam,30500950,1,defeatScore,100,set,300,PCA Subject Guard MT (All Weapons)
+NpcParam,30500950,1,hp,437,set,1311,PCA Subject Guard MT (All Weapons)
+NpcParam,30500951,1,defeatScore,100,set,300,PCA Subject Guard MT (All Weapons)
+NpcParam,30500951,1,hp,437,set,1311,PCA Subject Guard MT (All Weapons)
+NpcParam,30501000,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501000,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501001,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501001,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501002,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501002,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501003,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501003,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501004,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501004,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501005,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501005,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501006,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501006,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501007,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501007,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501008,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501008,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501009,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501009,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501010,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501010,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501011,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501011,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501012,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501012,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501013,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501013,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501015,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501015,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501016,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501016,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501017,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501017,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501018,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501018,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501019,1,defeatScore,100,set,300,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501019,1,hp,437,set,1311,PCA Subject Guard MT (Laser + Missiles)
+NpcParam,30501100,1,defeatScore,100,set,300,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30501100,1,hp,437,set,1311,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30501101,1,defeatScore,100,set,300,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30501101,1,hp,437,set,1311,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30501102,1,defeatScore,100,set,300,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30501102,1,hp,437,set,1311,PCA Subject Guard MT (Stun Bomb Launcher)
+NpcParam,30501200,1,defeatScore,100,set,300,PCA Subject Guard MT (Fire Blade)
+NpcParam,30501200,1,hp,437,set,1311,PCA Subject Guard MT (Fire Blade)
+NpcParam,30501201,1,defeatScore,100,set,300,PCA Subject Guard MT (Fire Blade)
+NpcParam,30501201,1,hp,437,set,1311,PCA Subject Guard MT (Fire Blade)
+NpcParam,30501202,1,defeatScore,100,set,300,PCA Subject Guard MT (Fire Blade)
+NpcParam,30501202,1,hp,437,set,1311,PCA Subject Guard MT (Fire Blade)
+NpcParam,30501204,1,defeatScore,100,set,300,PCA Subject Guard MT (Fire Blade)
+NpcParam,30501204,1,hp,437,set,1311,PCA Subject Guard MT (Fire Blade)
+NpcParam,30501205,1,defeatScore,100,set,300,PCA Subject Guard MT (Fire Blade)
+NpcParam,30501205,1,hp,437,set,1311,PCA Subject Guard MT (Fire Blade)
+NpcParam,30501300,1,defeatScore,100,set,300,PCA Subject Guard MT (Flamethrower)
+NpcParam,30501300,1,hp,437,set,1311,PCA Subject Guard MT (Flamethrower)
+NpcParam,30501301,1,defeatScore,100,set,300,PCA Subject Guard MT (Flamethrower)
+NpcParam,30501301,1,hp,437,set,1311,PCA Subject Guard MT (Flamethrower)
+NpcParam,30501400,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30501400,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30501401,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30501401,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30501405,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30501405,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30501406,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30501406,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30501407,1,defeatScore,100,set,300,PCA Subject Guard MT (Back Bazookas)
+NpcParam,30501407,1,hp,437,set,1311,PCA Subject Guard MT (Back Bazookas)
+NpcParam,31000000,1,defeatScore,250,set,750,Xylem Flying MT (Plasma Gun)
+NpcParam,31000000,1,hp,840,set,1260,Xylem Flying MT (Plasma Gun)
+NpcParam,31000001,1,defeatScore,250,set,750,Xylem Flying MT (Plasma Gun)
+NpcParam,31000001,1,hp,840,set,1260,Xylem Flying MT (Plasma Gun)
+NpcParam,31000003,1,defeatScore,250,set,750,Xylem Flying MT (Plasma Gun)
+NpcParam,31000003,1,hp,840,set,1260,Xylem Flying MT (Plasma Gun)
+NpcParam,31000100,1,defeatScore,250,set,750,Xylem Flying MT (Laser Blades)
+NpcParam,31000100,1,hp,840,set,1260,Xylem Flying MT (Laser Blades)
+NpcParam,31000103,1,defeatScore,250,set,750,Xylem Flying MT (Laser Blades)
+NpcParam,31000103,1,hp,840,set,1260,Xylem Flying MT (Laser Blades)
+NpcParam,31000600,1,defeatScore,250,set,750,Xylem Flying MT (Laser Blades)
+NpcParam,31000600,1,hp,840,set,1260,Xylem Flying MT (Laser Blades)
+NpcParam,31000900,1,defeatScore,250,set,750,Xylem Flying MT (All Weapons)
+NpcParam,31000900,1,hp,840,set,1260,Xylem Flying MT (All Weapons)
+NpcParam,31000901,1,defeatScore,250,set,750,Xylem Flying MT (All Weapons)
+NpcParam,31000901,1,hp,840,set,1260,Xylem Flying MT (All Weapons)
+NpcParam,31000902,1,defeatScore,250,set,750,Xylem Flying MT (All Weapons)
+NpcParam,31000902,1,hp,840,set,1260,Xylem Flying MT (All Weapons)
+NpcParam,31000903,1,defeatScore,250,set,750,Xylem Flying MT (All Weapons)
+NpcParam,31000903,1,hp,840,set,1260,Xylem Flying MT (All Weapons)
+NpcParam,31000904,1,defeatScore,250,set,750,Xylem Flying MT (All Weapons)
+NpcParam,31000904,1,hp,840,set,1260,Xylem Flying MT (All Weapons)
+NpcParam,31000905,1,defeatScore,250,set,750,Xylem Flying MT (All Weapons)
+NpcParam,31000905,1,hp,840,set,1260,Xylem Flying MT (All Weapons)
+NpcParam,31000906,1,defeatScore,250,set,750,Xylem Flying MT (All Weapons)
+NpcParam,31000906,1,hp,840,set,1260,Xylem Flying MT (All Weapons)
+NpcParam,31000910,1,defeatScore,250,set,750,Xylem Flying MT (All Weapons)
+NpcParam,31000910,1,hp,840,set,1260,Xylem Flying MT (All Weapons)
+NpcParam,31000950,1,defeatScore,250,set,750,Xylem Flying MT (All Weapons)
+NpcParam,31000950,1,hp,840,set,1260,Xylem Flying MT (All Weapons)
+NpcParam,31000951,1,defeatScore,250,set,750,Xylem Flying MT (All Weapons)
+NpcParam,31000951,1,hp,840,set,1260,Xylem Flying MT (All Weapons)
+NpcParam,31000955,1,defeatScore,250,set,750,Xylem Flying MT (All Weapons)
+NpcParam,31000955,1,hp,840,set,1260,Xylem Flying MT (All Weapons)
+NpcParam,31000956,1,defeatScore,250,set,750,Xylem Flying MT (All Weapons)
+NpcParam,31000956,1,hp,840,set,1260,Xylem Flying MT (All Weapons)
+NpcParam,31001000,1,defeatScore,250,set,750,Xylem Flying MT (Plasma Gun)
+NpcParam,31001000,1,hp,840,set,1260,Xylem Flying MT (Plasma Gun)
+NpcParam,31001100,1,defeatScore,250,set,750,Xylem Flying MT (Laser Blades)
+NpcParam,31001100,1,hp,840,set,1260,Xylem Flying MT (Laser Blades)
+NpcParam,31001101,1,defeatScore,250,set,750,Xylem Flying MT (Laser Blades)
+NpcParam,31001101,1,hp,840,set,1260,Xylem Flying MT (Laser Blades)
+NpcParam,32500400,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32500400,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32500401,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32500401,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32500402,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32500402,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32500499,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32500499,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501403,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501403,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501404,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper) - Survey the Uninhabited Floating City
+NpcParam,32501404,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper) - Survey the Uninhabited Floating City
+NpcParam,32501405,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501405,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501406,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501406,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501407,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501407,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501408,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501408,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501409,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501409,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501410,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501410,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501412,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501412,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501413,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501413,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501414,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501414,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501415,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501415,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501416,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501416,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501417,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501417,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501418,1,defeatScore,250,set,750,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,32501418,1,hp,1075,set,2150,AA18: LIGHT CAVALRY (Sniper)
+NpcParam,36000000,1,defeatScore,250,set,750,RaD Spider MT (Buzzsaw)
+NpcParam,36000000,1,hp,650,set,1950,RaD Spider MT (Buzzsaw)
+NpcParam,36000010,1,defeatScore,250,set,750,RaD Spider MT (Buzzsaw)
+NpcParam,36000010,1,hp,650,set,1950,RaD Spider MT (Buzzsaw)
+NpcParam,36000100,1,defeatScore,250,set,750,RaD Spider MT (SMG)
+NpcParam,36000100,1,hp,650,set,1950,RaD Spider MT (SMG)
+NpcParam,36000190,1,defeatScore,250,set,750,RaD Spider MT (SMG)
+NpcParam,36000190,1,hp,650,set,1950,RaD Spider MT (SMG)
+NpcParam,36000200,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36000200,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36000290,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36000290,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36000291,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36000291,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36000292,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36000292,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36000293,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36000293,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36000300,1,defeatScore,500,set,1500,RaD Spider MT (Shield)
+NpcParam,36000300,1,hp,650,set,1950,RaD Spider MT (Shield)
+NpcParam,36000390,1,defeatScore,500,set,1500,RaD Spider MT (Shield)
+NpcParam,36000390,1,hp,650,set,1950,RaD Spider MT (Shield)
+NpcParam,36000391,1,defeatScore,500,set,1500,RaD Spider MT (Shield)
+NpcParam,36000391,1,hp,650,set,1950,RaD Spider MT (Shield)
+NpcParam,36000900,1,defeatScore,250,set,750,RaD Spider MT (All Weapons)
+NpcParam,36000900,1,hp,650,set,1950,RaD Spider MT (All Weapons)
+NpcParam,36000901,1,defeatScore,250,set,750,RaD Spider MT (All Weapons)
+NpcParam,36000901,1,hp,650,set,1950,RaD Spider MT (All Weapons)
+NpcParam,36000902,1,defeatScore,250,set,750,RaD Spider MT (All Weapons)
+NpcParam,36000902,1,hp,650,set,1950,RaD Spider MT (All Weapons)
+NpcParam,36000903,1,defeatScore,250,set,750,RaD Spider MT (All Weapons)
+NpcParam,36000903,1,hp,650,set,1950,RaD Spider MT (All Weapons)
+NpcParam,36000904,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36000904,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36000950,1,defeatScore,250,set,750,RaD Spider MT (All Weapons)
+NpcParam,36000950,1,hp,650,set,1950,RaD Spider MT (All Weapons)
+NpcParam,36000951,1,defeatScore,250,set,750,RaD Spider MT (All Weapons)
+NpcParam,36000951,1,hp,650,set,1950,RaD Spider MT (All Weapons)
+NpcParam,36001001,1,defeatScore,250,set,750,RaD Spider MT (Buzzsaw)
+NpcParam,36001001,1,hp,650,set,1950,RaD Spider MT (Buzzsaw)
+NpcParam,36001002,1,defeatScore,250,set,750,RaD Spider MT (Buzzsaw)
+NpcParam,36001002,1,hp,650,set,1950,RaD Spider MT (Buzzsaw)
+NpcParam,36001003,1,defeatScore,250,set,750,RaD Spider MT (Buzzsaw)
+NpcParam,36001003,1,hp,650,set,1950,RaD Spider MT (Buzzsaw)
+NpcParam,36001004,1,defeatScore,250,set,750,RaD Spider MT (Buzzsaw)
+NpcParam,36001004,1,hp,650,set,1950,RaD Spider MT (Buzzsaw)
+NpcParam,36001005,1,defeatScore,250,set,750,RaD Spider MT (Buzzsaw)
+NpcParam,36001005,1,hp,650,set,1950,RaD Spider MT (Buzzsaw)
+NpcParam,36001006,1,defeatScore,250,set,750,RaD Spider MT (Buzzsaw)
+NpcParam,36001006,1,hp,650,set,1950,RaD Spider MT (Buzzsaw)
+NpcParam,36001009,1,defeatScore,250,set,750,RaD Spider MT (Buzzsaw)
+NpcParam,36001009,1,hp,650,set,1950,RaD Spider MT (Buzzsaw)
+NpcParam,36001010,1,defeatScore,250,set,750,RaD Spider MT (Buzzsaw)
+NpcParam,36001010,1,hp,650,set,1950,RaD Spider MT (Buzzsaw)
+NpcParam,36001011,1,defeatScore,250,set,750,RaD Spider MT (Buzzsaw)
+NpcParam,36001011,1,hp,650,set,1950,RaD Spider MT (Buzzsaw)
+NpcParam,36001019,1,defeatScore,250,set,750,RaD Spider MT (Buzzsaw)
+NpcParam,36001019,1,hp,650,set,1950,RaD Spider MT (Buzzsaw)
+NpcParam,36001100,1,defeatScore,250,set,750,RaD Spider MT (SMG)
+NpcParam,36001100,1,hp,650,set,1950,RaD Spider MT (SMG)
+NpcParam,36001101,1,defeatScore,250,set,750,RaD Spider MT (SMG)
+NpcParam,36001101,1,hp,650,set,1950,RaD Spider MT (SMG)
+NpcParam,36001102,1,defeatScore,250,set,750,RaD Spider MT (SMG)
+NpcParam,36001102,1,hp,650,set,1950,RaD Spider MT (SMG)
+NpcParam,36001103,1,defeatScore,250,set,750,RaD Spider MT (SMG)
+NpcParam,36001103,1,hp,650,set,1950,RaD Spider MT (SMG)
+NpcParam,36001109,1,defeatScore,250,set,750,RaD Spider MT (SMG)
+NpcParam,36001109,1,hp,650,set,1950,RaD Spider MT (SMG)
+NpcParam,36001199,1,defeatScore,250,set,750,RaD Spider MT (SMG)
+NpcParam,36001199,1,hp,650,set,1950,RaD Spider MT (SMG)
+NpcParam,36001200,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001200,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001202,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001202,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001203,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001203,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001204,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001204,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001205,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001205,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001206,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001206,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001207,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001207,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001208,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001208,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001290,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001290,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001291,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001291,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001292,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001292,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001293,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001293,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001294,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001294,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001295,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001295,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001296,1,defeatScore,250,set,750,RaD Spider MT (Dual Guns)
+NpcParam,36001296,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001300,1,hp,650,set,1950,RaD Spider MT (Shield)
+NpcParam,36001301,1,hp,650,set,1950,RaD Spider MT (Shield)
+NpcParam,36001302,1,hp,650,set,1950,RaD Spider MT (SMG)
+NpcParam,36001303,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001304,1,hp,650,set,1950,RaD Spider MT (Dual Guns)
+NpcParam,36001305,1,defeatScore,500,set,1500,RaD Spider MT (Shield) - Eliminate the Doser Faction
+NpcParam,36001305,1,hp,650,set,1950,RaD Spider MT (Shield) - Eliminate the Doser Faction
+NpcParam,36001306,1,defeatScore,500,set,1500,RaD Spider MT (Shield- No Missile)
+NpcParam,36001306,1,hp,650,set,1950,RaD Spider MT (Shield- No Missile)
+NpcParam,37000000,1,defeatScore,250,set,750,PCA Drone MT (Laser Rifle)
+NpcParam,37000000,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37000001,1,defeatScore,250,set,750,PCA Drone MT (Laser Rifle)
+NpcParam,37000001,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37000099,1,defeatScore,250,set,750,PCA Drone MT (Laser Rifle)
+NpcParam,37000099,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37000100,1,defeatScore,250,set,750,PCA Drone MT (Pulse Blade)
+NpcParam,37000100,1,hp,1254,set,2762,PCA Drone MT (Pulse Blade)
+NpcParam,37000101,1,defeatScore,250,set,750,PCA Drone MT (Pulse Blade)
+NpcParam,37000101,1,hp,1254,set,2762,PCA Drone MT (Pulse Blade)
+NpcParam,37000199,1,defeatScore,250,set,750,PCA Drone MT (Pulse Blade)
+NpcParam,37000199,1,hp,1254,set,2762,PCA Drone MT (Pulse Blade)
+NpcParam,37000200,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37000200,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37000201,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37000201,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37000210,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37000210,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37000299,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37000299,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37000900,1,defeatScore,250,set,750,PCA Drone MT (All Weapons)
+NpcParam,37000900,1,hp,1254,set,2762,PCA Drone MT (All Weapons)
+NpcParam,37000901,1,defeatScore,250,set,750,PCA Drone MT (All Weapons)
+NpcParam,37000901,1,hp,1254,set,2762,PCA Drone MT (All Weapons)
+NpcParam,37000902,1,defeatScore,250,set,750,PCA Drone MT (All Weapons)
+NpcParam,37000902,1,hp,1254,set,2762,PCA Drone MT (All Weapons)
+NpcParam,37000903,1,defeatScore,250,set,750,PCA Drone MT (All Weapons)
+NpcParam,37000903,1,hp,1254,set,2762,PCA Drone MT (All Weapons)
+NpcParam,37000913,1,defeatScore,250,set,750,PCA Drone MT (Pulse Blade)
+NpcParam,37000913,1,hp,1254,set,2762,PCA Drone MT (Pulse Blade)
+NpcParam,37000915,1,defeatScore,250,set,750,PCA Drone MT (Laser Rifle)
+NpcParam,37000915,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37000950,1,defeatScore,250,set,750,PCA Drone MT (All Weapons)
+NpcParam,37000950,1,hp,1254,set,2762,PCA Drone MT (All Weapons)
+NpcParam,37000951,1,defeatScore,250,set,750,PCA Drone MT (All Weapons)
+NpcParam,37000951,1,hp,1254,set,2762,PCA Drone MT (All Weapons)
+NpcParam,37001000,1,defeatScore,250,set,750,PCA Drone MT (Laser Rifle)
+NpcParam,37001000,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37001001,1,defeatScore,250,set,750,PCA Drone MT (Laser Rifle)
+NpcParam,37001001,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37001002,1,defeatScore,250,set,750,PCA Drone MT (Laser Rifle)
+NpcParam,37001002,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37001003,1,defeatScore,250,set,750,PCA Drone MT (Laser Rifle)
+NpcParam,37001003,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37001004,1,defeatScore,250,set,750,PCA Drone MT (Laser Rifle)
+NpcParam,37001004,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37001005,1,defeatScore,250,set,750,PCA Drone MT (Laser Rifle)
+NpcParam,37001005,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37001006,1,defeatScore,250,set,750,PCA Drone MT (Laser Rifle)
+NpcParam,37001006,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37001010,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37001011,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37001020,1,defeatScore,250,set,750,PCA Drone MT (Laser Rifle)
+NpcParam,37001020,1,hp,1254,set,2762,PCA Drone MT (Laser Rifle)
+NpcParam,37001100,1,defeatScore,250,set,750,PCA Drone MT (Pulse Blade)
+NpcParam,37001100,1,hp,1254,set,2762,PCA Drone MT (Pulse Blade)
+NpcParam,37001101,1,defeatScore,250,set,750,PCA Drone MT (Pulse Blade)
+NpcParam,37001101,1,hp,1254,set,2762,PCA Drone MT (Pulse Blade)
+NpcParam,37001102,1,defeatScore,250,set,750,PCA Drone MT (Pulse Blade)
+NpcParam,37001102,1,hp,1254,set,2762,PCA Drone MT (Pulse Blade)
+NpcParam,37001103,1,defeatScore,250,set,750,PCA Drone MT (Pulse Blade)
+NpcParam,37001103,1,hp,1254,set,2762,PCA Drone MT (Pulse Blade)
+NpcParam,37001104,1,defeatScore,250,set,750,PCA Drone MT (Pulse Blade)
+NpcParam,37001104,1,hp,1254,set,2762,PCA Drone MT (Pulse Blade)
+NpcParam,37001120,1,hp,1254,set,2762,PCA Drone MT (Pulse Blade)
+NpcParam,37001121,1,hp,1254,set,2762,PCA Drone MT (Pulse Blade)
+NpcParam,37001130,1,defeatScore,250,set,750,PCA Drone MT (Pulse Blade)
+NpcParam,37001130,1,hp,1254,set,2762,PCA Drone MT (Pulse Blade)
+NpcParam,37001140,1,defeatScore,250,set,750,PCA Drone MT (Pulse Blade)
+NpcParam,37001140,1,hp,1254,set,2762,PCA Drone MT (Pulse Blade)
+NpcParam,37001200,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37001200,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37001201,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37001201,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37001202,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37001202,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37001203,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37001203,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37001210,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37001210,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37001211,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37001211,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37001212,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37001212,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37001213,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37001213,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37001220,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37001220,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37001230,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,37001240,1,defeatScore,250,set,750,PCA Drone MT (Sniper)
+NpcParam,37001240,1,hp,1254,set,2762,PCA Drone MT (Sniper)
+NpcParam,41500000,1,defeatScore,250,set,750,TOYBOX MT
+NpcParam,41500000,1,hp,1848,set,2696,TOYBOX MT
+NpcParam,41500010,1,defeatScore,250,set,750,TOYBOX MT
+NpcParam,41500010,1,hp,1848,set,2696,TOYBOX MT
+NpcParam,41500100,1,defeatScore,250,set,750,TOYBOX MT (Pulse Protection)
+NpcParam,41500100,1,hp,1848,set,2696,TOYBOX MT (Pulse Protection)
+NpcParam,41500101,1,defeatScore,250,set,750,TOYBOX MT (Pulse Protection)
+NpcParam,41500101,1,hp,1848,set,2696,TOYBOX MT (Pulse Protection)
+NpcParam,41500200,1,defeatScore,250,set,750,TOYBOX MT (Missile)
+NpcParam,41500200,1,hp,1848,set,2696,TOYBOX MT (Missile)
+NpcParam,41500500,1,defeatScore,250,set,750,TOYBOX MT
+NpcParam,41500500,1,hp,1848,set,2696,TOYBOX MT
+NpcParam,41500501,1,defeatScore,250,set,750,TOYBOX MT (Pulse Protection)
+NpcParam,41500501,1,hp,1848,set,2696,TOYBOX MT (Pulse Protection)
+NpcParam,41500502,1,defeatScore,250,set,750,TOYBOX MT (Missile)
+NpcParam,41500502,1,hp,1848,set,2696,TOYBOX MT (Missile)
+NpcParam,41500900,1,defeatScore,250,set,750,TOYBOX MT (All Weapons)
+NpcParam,41500900,1,hp,1848,set,2696,TOYBOX MT (All Weapons)
+NpcParam,41500901,1,defeatScore,250,set,750,TOYBOX MT (All Weapons)
+NpcParam,41500901,1,hp,1848,set,2696,TOYBOX MT (All Weapons)
+NpcParam,41500902,1,defeatScore,250,set,750,TOYBOX MT (All Weapons)
+NpcParam,41500902,1,hp,1848,set,2696,TOYBOX MT (All Weapons)
+NpcParam,41500903,1,defeatScore,250,set,750,TOYBOX MT (All Weapons)
+NpcParam,41500903,1,hp,1848,set,2696,TOYBOX MT (All Weapons)
+NpcParam,41500950,1,defeatScore,250,set,750,TOYBOX MT (All Weapons)
+NpcParam,41500950,1,hp,1848,set,2696,TOYBOX MT (All Weapons)
+NpcParam,41500951,1,defeatScore,250,set,750,TOYBOX MT (All Weapons)
+NpcParam,41500951,1,hp,1848,set,2696,TOYBOX MT (All Weapons)
+NpcParam,41501000,1,defeatScore,250,set,750,TOYBOX MT
+NpcParam,41501000,1,hp,1848,set,2696,TOYBOX MT
+NpcParam,41501001,1,hp,1848,set,2696,TOYBOX MT
+NpcParam,41501002,1,defeatScore,250,set,750,TOYBOX MT
+NpcParam,41501002,1,hp,1848,set,2696,TOYBOX MT
+NpcParam,41501003,1,defeatScore,250,set,750,TOYBOX MT
+NpcParam,41501003,1,hp,1848,set,2696,TOYBOX MT
+NpcParam,41501004,1,defeatScore,250,set,750,TOYBOX MT
+NpcParam,41501004,1,hp,1848,set,2696,TOYBOX MT
+NpcParam,41501005,1,defeatScore,250,set,750,TOYBOX MT
+NpcParam,41501005,1,hp,1848,set,2696,TOYBOX MT
+NpcParam,41501010,1,defeatScore,250,set,750,TOYBOX MT
+NpcParam,41501010,1,hp,1848,set,2696,TOYBOX MT
+NpcParam,41501011,1,defeatScore,250,set,750,TOYBOX MT
+NpcParam,41501011,1,hp,1848,set,2696,TOYBOX MT
+NpcParam,41501110,1,defeatScore,250,set,750,TOYBOX MT (Pulse Protection)
+NpcParam,41501110,1,hp,1848,set,2696,TOYBOX MT (Pulse Protection)
+NpcParam,41501200,1,defeatScore,250,set,750,TOYBOX MT (Missile)
+NpcParam,41501200,1,hp,1848,set,2696,TOYBOX MT (Missile)
+NpcParam,50000000,1,defeatScore,30,set,90,Helicopter Drone (Gatling Gun)
+NpcParam,50000000,1,hp,40,set,240,Helicopter Drone (Gatling Gun)
+NpcParam,50000200,1,defeatScore,30,set,90,Helicopter Drone (Bomb)
+NpcParam,50000200,1,hp,40,set,240,Helicopter Drone (Bomb)
+NpcParam,50000900,1,defeatScore,30,set,90,Helicopter Drone (All Weapons)
+NpcParam,50000900,1,hp,40,set,240,Helicopter Drone (All Weapons)
+NpcParam,50000901,1,defeatScore,30,set,90,Helicopter Drone (All Weapons)
+NpcParam,50000901,1,hp,40,set,240,Helicopter Drone (All Weapons)
+NpcParam,50000902,1,defeatScore,30,set,90,Helicopter Drone (All Weapons)
+NpcParam,50000902,1,hp,40,set,240,Helicopter Drone (All Weapons)
+NpcParam,50000903,1,defeatScore,30,set,90,Helicopter Drone (All Weapons)
+NpcParam,50000903,1,hp,40,set,240,Helicopter Drone (All Weapons)
+NpcParam,50001000,1,defeatScore,30,set,90,Helicopter Drone (Gatling Gun)
+NpcParam,50001000,1,hp,40,set,240,Helicopter Drone (Gatling Gun)
+NpcParam,50001001,1,defeatScore,30,set,90,Helicopter Drone (Gatling Gun)
+NpcParam,50001001,1,hp,40,set,240,Helicopter Drone (Gatling Gun)
+NpcParam,50001002,1,defeatScore,30,set,90,Helicopter Drone (Gatling Gun)
+NpcParam,50001002,1,hp,40,set,240,Helicopter Drone (Gatling Gun)
+NpcParam,50001003,1,defeatScore,30,set,90,Helicopter Drone (Gatling Gun)
+NpcParam,50001003,1,hp,40,set,240,Helicopter Drone (Gatling Gun)
+NpcParam,50001200,1,defeatScore,30,set,90,Helicopter Drone (Bomb)
+NpcParam,50001200,1,hp,40,set,240,Helicopter Drone (Bomb)
+NpcParam,50001800,1,defeatScore,30,set,90,Helicopter Drone (Gatling Gun) - AC Test
+NpcParam,50001800,1,hp,40,set,240,Helicopter Drone (Gatling Gun) - AC Test
+NpcParam,50100000,1,defeatScore,30,set,90,Repair Drone (Repair Tool)
+NpcParam,50100000,1,hp,51,set,306,Repair Drone (Repair Tool)
+NpcParam,50100001,1,defeatScore,30,set,90,Repair Drone (Repair Tool)
+NpcParam,50100001,1,hp,51,set,306,Repair Drone (Repair Tool)
+NpcParam,50100200,1,defeatScore,30,set,90,Repair Drone (Laser Gun)
+NpcParam,50100200,1,hp,51,set,306,Repair Drone (Laser Gun)
+NpcParam,50100201,1,defeatScore,30,set,90,Repair Drone (Laser Gun)
+NpcParam,50100201,1,hp,51,set,306,Repair Drone (Laser Gun)
+NpcParam,50100202,1,defeatScore,30,set,90,Repair Drone (Laser Gun)
+NpcParam,50100202,1,hp,51,set,306,Repair Drone (Laser Gun)
+NpcParam,50100300,1,defeatScore,30,set,90,Repair Drone (Shock Emitter)
+NpcParam,50100300,1,hp,51,set,306,Repair Drone (Shock Emitter)
+NpcParam,50100301,1,defeatScore,30,set,90,Repair Drone (Shock Emitter)
+NpcParam,50100301,1,hp,51,set,306,Repair Drone (Shock Emitter)
+NpcParam,50100302,1,defeatScore,30,set,90,Repair Drone (Shock Emitter)
+NpcParam,50100302,1,hp,51,set,306,Repair Drone (Shock Emitter)
+NpcParam,50100303,1,defeatScore,30,set,90,Repair Drone (Shock Emitter)
+NpcParam,50100303,1,hp,51,set,306,Repair Drone (Shock Emitter)
+NpcParam,50100900,1,defeatScore,30,set,90,Repair Drone (All Weapons)
+NpcParam,50100900,1,hp,51,set,306,Repair Drone (All Weapons)
+NpcParam,50100901,1,defeatScore,30,set,90,Repair Drone (All Weapons)
+NpcParam,50100901,1,hp,51,set,306,Repair Drone (All Weapons)
+NpcParam,50100902,1,defeatScore,30,set,90,Repair Drone (All Weapons)
+NpcParam,50100902,1,hp,51,set,306,Repair Drone (All Weapons)
+NpcParam,50100903,1,defeatScore,30,set,90,Repair Drone (All Weapons)
+NpcParam,50100903,1,hp,51,set,306,Repair Drone (All Weapons)
+NpcParam,50101000,1,defeatScore,30,set,90,Repair Drone (Repair Tool)
+NpcParam,50101000,1,hp,51,set,306,Repair Drone (Repair Tool)
+NpcParam,50101200,1,defeatScore,30,set,90,Repair Drone (Laser Gun)
+NpcParam,50101200,1,hp,51,set,306,Repair Drone (Laser Gun)
+NpcParam,50101210,1,defeatScore,30,set,90,Repair Drone (Laser Gun)
+NpcParam,50101210,1,hp,51,set,306,Repair Drone (Laser Gun)
+NpcParam,51001000,1,hp,3000,set,6000,Transport Helicopter / RLF HELICOPTER - Prisoner Rescue
+NpcParam,51200000,1,defeatScore,250,set,750,Quadcopter Drone (No Weapons)
+NpcParam,51200000,1,hp,302,set,906,Quadcopter Drone (No Weapons)
+NpcParam,51200001,1,defeatScore,250,set,750,Quadcopter Drone (No Weapons)
+NpcParam,51200001,1,hp,302,set,906,Quadcopter Drone (No Weapons)
+NpcParam,51200002,1,defeatScore,250,set,750,Quadcopter Drone (No Weapons)
+NpcParam,51200002,1,hp,302,set,906,Quadcopter Drone (No Weapons)
+NpcParam,51200090,1,defeatScore,250,set,750,Quadcopter Drone (No Weapons)
+NpcParam,51200090,1,hp,302,set,906,Quadcopter Drone (No Weapons)
+NpcParam,51200091,1,defeatScore,250,set,750,Quadcopter Drone (No Weapons)
+NpcParam,51200091,1,hp,302,set,906,Quadcopter Drone (No Weapons)
+NpcParam,51200092,1,defeatScore,250,set,750,Quadcopter Drone (No Weapons)
+NpcParam,51200092,1,hp,302,set,906,Quadcopter Drone (No Weapons)
+NpcParam,51200100,1,defeatScore,250,set,750,Quadcopter Drone (Laser Gun)
+NpcParam,51200100,1,hp,302,set,906,Quadcopter Drone (Laser Gun)
+NpcParam,51200180,1,defeatScore,250,set,750,Quadcopter Drone (Laser Gun)
+NpcParam,51200180,1,hp,302,set,906,Quadcopter Drone (Laser Gun)
+NpcParam,51200190,1,defeatScore,250,set,750,Quadcopter Drone (Laser Gun)
+NpcParam,51200190,1,hp,302,set,906,Quadcopter Drone (Laser Gun)
+NpcParam,51200191,1,defeatScore,250,set,750,Quadcopter Drone (Laser Gun)
+NpcParam,51200191,1,hp,302,set,906,Quadcopter Drone (Laser Gun)
+NpcParam,51200200,1,defeatScore,250,set,750,Quadcopter Drone (Pulse)
+NpcParam,51200200,1,hp,302,set,906,Quadcopter Drone (Pulse)
+NpcParam,51200280,1,defeatScore,250,set,750,Quadcopter Drone (Pulse)
+NpcParam,51200280,1,hp,302,set,906,Quadcopter Drone (Pulse)
+NpcParam,51200281,1,defeatScore,250,set,750,Quadcopter Drone (Pulse)
+NpcParam,51200281,1,hp,302,set,906,Quadcopter Drone (Pulse)
+NpcParam,51200290,1,defeatScore,250,set,750,Quadcopter Drone (Pulse)
+NpcParam,51200290,1,hp,302,set,906,Quadcopter Drone (Pulse)
+NpcParam,51200291,1,defeatScore,250,set,750,Quadcopter Drone (Pulse)
+NpcParam,51200291,1,hp,302,set,906,Quadcopter Drone (Pulse)
+NpcParam,51200292,1,defeatScore,250,set,750,Quadcopter Drone (Pulse)
+NpcParam,51200292,1,hp,302,set,906,Quadcopter Drone (Pulse)
+NpcParam,51200300,1,defeatScore,250,set,750,Quadcopter Drone (Cluster Missiles)
+NpcParam,51200300,1,hp,302,set,906,Quadcopter Drone (Cluster Missiles)
+NpcParam,51200380,1,defeatScore,250,set,750,Quadcopter Drone (Cluster Missiles)
+NpcParam,51200380,1,hp,302,set,906,Quadcopter Drone (Cluster Missiles)
+NpcParam,51200390,1,defeatScore,250,set,750,Quadcopter Drone (Cluster Missiles)
+NpcParam,51200390,1,hp,302,set,906,Quadcopter Drone (Cluster Missiles)
+NpcParam,51200391,1,defeatScore,250,set,750,Quadcopter Drone (Cluster Missiles)
+NpcParam,51200391,1,hp,302,set,906,Quadcopter Drone (Cluster Missiles)
+NpcParam,51200900,1,defeatScore,250,set,750,Quadcopter Drone (All Weapons)
+NpcParam,51200900,1,hp,302,set,906,Quadcopter Drone (All Weapons)
+NpcParam,51201000,1,defeatScore,250,set,750,Quadcopter Drone (No Weapons)
+NpcParam,51201000,1,hp,302,set,906,Quadcopter Drone (No Weapons)
+NpcParam,51201100,1,defeatScore,250,set,750,Quadcopter Drone (Laser Gun)
+NpcParam,51201100,1,hp,302,set,906,Quadcopter Drone (Laser Gun)
+NpcParam,51201101,1,defeatScore,250,set,750,Quadcopter Drone (Laser Gun)
+NpcParam,51201101,1,hp,302,set,906,Quadcopter Drone (Laser Gun)
+NpcParam,51201102,1,defeatScore,250,set,750,Quadcopter Drone (Laser Gun)
+NpcParam,51201102,1,hp,302,set,906,Quadcopter Drone (Laser Gun)
+NpcParam,51201103,1,defeatScore,250,set,750,Quadcopter Drone (No Weapons)
+NpcParam,51201103,1,hp,302,set,906,Quadcopter Drone (No Weapons)
+NpcParam,51201180,1,defeatScore,250,set,750,Quadcopter Drone (Laser Gun)
+NpcParam,51201180,1,hp,302,set,906,Quadcopter Drone (Laser Gun)
+NpcParam,51201200,1,defeatScore,250,set,750,Quadcopter Drone (Pulse)
+NpcParam,51201200,1,hp,302,set,906,Quadcopter Drone (Pulse)
+NpcParam,51201280,1,defeatScore,250,set,750,Quadcopter Drone (Pulse)
+NpcParam,51201280,1,hp,302,set,906,Quadcopter Drone (Pulse)
+NpcParam,51201300,1,defeatScore,250,set,750,Quadcopter Drone (Cluster Missiles)
+NpcParam,51201300,1,hp,302,set,906,Quadcopter Drone (Cluster Missiles)
+NpcParam,51201301,1,defeatScore,250,set,750,Quadcopter Drone (Cluster Missiles)
+NpcParam,51201301,1,hp,302,set,906,Quadcopter Drone (Cluster Missiles)
+NpcParam,51201302,1,defeatScore,250,set,750,Quadcopter Drone (Cluster Missiles)
+NpcParam,51201302,1,hp,302,set,906,Quadcopter Drone (Cluster Missiles)
+NpcParam,51201303,1,defeatScore,250,set,750,Quadcopter Drone (Cluster Missiles)
+NpcParam,51201303,1,hp,302,set,906,Quadcopter Drone (Cluster Missiles)
+NpcParam,51500000,1,defeatScore,30,set,90,Helicopter (Kinetic Gun)
+NpcParam,51500000,1,hp,28,set,328,Helicopter (Kinetic Gun)
+NpcParam,51500001,1,defeatScore,30,set,90,Helicopter (Kinetic Gun)
+NpcParam,51500001,1,hp,28,set,328,Helicopter (Kinetic Gun)
+NpcParam,51500200,1,defeatScore,30,set,90,Helicopter (Laser Gun)
+NpcParam,51500200,1,hp,28,set,328,Helicopter (Laser Gun)
+NpcParam,51500201,1,defeatScore,30,set,90,Helicopter (Laser Gun)
+NpcParam,51500201,1,hp,28,set,328,Helicopter (Laser Gun)
+NpcParam,51500900,1,defeatScore,30,set,90,Helicopter (All Weapons)
+NpcParam,51500900,1,hp,28,set,328,Helicopter (All Weapons)
+NpcParam,51500901,1,defeatScore,30,set,90,Helicopter (All Weapons)
+NpcParam,51500901,1,hp,28,set,328,Helicopter (All Weapons)
+NpcParam,51500902,1,defeatScore,30,set,90,Helicopter (All Weapons)
+NpcParam,51500902,1,hp,28,set,328,Helicopter (All Weapons)
+NpcParam,51500903,1,defeatScore,30,set,90,Helicopter (All Weapons)
+NpcParam,51500903,1,hp,28,set,328,Helicopter (All Weapons)
+NpcParam,52000000,1,defeatScore,30,set,90,Artillery Vehicle (Gun + Missiles)
+NpcParam,52000000,1,hp,73,set,438,Artillery Vehicle (Gun + Missiles)
+NpcParam,52000010,1,defeatScore,30,set,90,Artillery Vehicle (Gun + Missiles)
+NpcParam,52000010,1,hp,73,set,438,Artillery Vehicle (Gun + Missiles)
+NpcParam,52000020,1,defeatScore,30,set,90,Artillery Vehicle (Gun + Missiles)
+NpcParam,52000020,1,hp,73,set,438,Artillery Vehicle (Gun + Missiles)
+NpcParam,52000030,1,defeatScore,30,set,90,Artillery Vehicle (Gun + Missiles)
+NpcParam,52000030,1,hp,73,set,438,Artillery Vehicle (Gun + Missiles)
+NpcParam,52000900,1,defeatScore,30,set,90,Artillery Vehicle (All Weapons)
+NpcParam,52000900,1,hp,73,set,438,Artillery Vehicle (All Weapons)
+NpcParam,52001309,1,defeatScore,30,set,90,Artillery Vehicle (Machine Gun)
+NpcParam,52001309,1,hp,73,set,438,Artillery Vehicle (Machine Gun)
+NpcParam,53001004,1,defeatScore,30,set,90,Suicide Squid Drone
+NpcParam,53001004,1,hp,101,set,303,Suicide Squid Drone
+NpcParam,53001005,1,defeatScore,30,set,90,Suicide Squid Drone
+NpcParam,53001005,1,hp,101,set,303,Suicide Squid Drone
+NpcParam,53001006,1,defeatScore,30,set,90,Suicide Squid Drone
+NpcParam,53001006,1,hp,101,set,303,Suicide Squid Drone
+NpcParam,53001007,1,defeatScore,30,set,90,Suicide Squid Drone
+NpcParam,53001007,1,hp,101,set,303,Suicide Squid Drone
+NpcParam,53001008,1,defeatScore,30,set,90,Suicide Squid Drone
+NpcParam,53001008,1,hp,101,set,303,Suicide Squid Drone
+NpcParam,53001009,1,defeatScore,30,set,90,Suicide Squid Drone
+NpcParam,53001009,1,hp,101,set,303,Suicide Squid Drone
+NpcParam,53001600,1,defeatScore,30,set,90,Suicide Squid Drone
+NpcParam,53001600,1,hp,67,set,201,Suicide Squid Drone
+NpcParam,64200000,1,hp,8980,set,17960,EB-0309 STRIDER (Eye)
+NpcParam,72300000,1,defeatScore,250,set,750,Artillery - Shielded Cannon
+NpcParam,72300000,1,hp,470,set,1410,Artillery - Shielded Cannon
+NpcParam,72300100,1,defeatScore,250,set,750,Artillery - Shielded Cannon
+NpcParam,72300100,1,hp,470,set,1410,Artillery - Shielded Cannon
+NpcParam,72301000,1,defeatScore,250,set,750,Artillery - Shielded Cannon
+NpcParam,72301000,1,hp,470,set,1410,Artillery - Shielded Cannon
+NpcParam,72301100,1,defeatScore,250,set,750,Artillery - Shielded Cannon
+NpcParam,72301100,1,hp,470,set,1410,Artillery - Shielded Cannon
+NpcParam,72302000,1,defeatScore,250,set,750,Artillery - Shielded Cannon
+NpcParam,72302000,1,hp,470,set,1410,Artillery - Shielded Cannon
+NpcParam,72302100,1,defeatScore,250,set,750,Artillery - Shielded Cannon
+NpcParam,72302100,1,hp,470,set,1410,Artillery - Shielded Cannon
+NpcParam,72303000,1,defeatScore,250,set,750,Artillery - Shielded Cannon
+NpcParam,72303000,1,hp,470,set,1410,Artillery - Shielded Cannon
+NpcParam,72303100,1,defeatScore,250,set,750,Artillery - Shielded Cannon
+NpcParam,72303100,1,hp,470,set,1410,Artillery - Shielded Cannon
+NpcParam,72305000,1,defeatScore,250,set,750,Artillery - Shielded Cannon
+NpcParam,72305000,1,hp,470,set,1410,Artillery - Shielded Cannon
+NpcParam,72400000,1,defeatScore,100,set,300,Artillery - Cannon
+NpcParam,72400000,1,hp,269,set,807,Artillery - Cannon
+NpcParam,72401000,1,defeatScore,100,set,300,Artillery - Cannon
+NpcParam,72401000,1,hp,269,set,807,Artillery - Cannon
+NpcParam,72402000,1,defeatScore,100,set,300,Artillery - Cannon
+NpcParam,72402000,1,hp,269,set,807,Artillery - Cannon
+NpcParam,72403000,1,defeatScore,100,set,300,Artillery - Cannon
+NpcParam,72403000,1,hp,269,set,807,Artillery - Cannon
+NpcParam,72500000,1,defeatScore,250,set,750,Artillery - Four Gatling Guns
+NpcParam,72500000,1,hp,403,set,1209,Artillery - Four Gatling Guns
+NpcParam,72500100,1,defeatScore,250,set,750,Artillery - Four Gatling Guns
+NpcParam,72500100,1,hp,403,set,1209,Artillery - Four Gatling Guns
+NpcParam,72501000,1,defeatScore,250,set,750,Artillery - Four Gatling Guns
+NpcParam,72501000,1,hp,403,set,1209,Artillery - Four Gatling Guns
+NpcParam,72501100,1,defeatScore,250,set,750,Artillery - Four Gatling Guns
+NpcParam,72501100,1,hp,403,set,1209,Artillery - Four Gatling Guns
+NpcParam,72502000,1,defeatScore,250,set,750,Artillery - Four Gatling Guns
+NpcParam,72502000,1,hp,403,set,1209,Artillery - Four Gatling Guns
+NpcParam,72502006,1,hp,403,set,1209,Artillery - Four Gatling Guns
+NpcParam,72502007,1,hp,403,set,1209,Artillery - Four Gatling Guns
+NpcParam,72502100,1,defeatScore,250,set,750,Artillery - Four Gatling Guns
+NpcParam,72502100,1,hp,403,set,1209,Artillery - Four Gatling Guns
+NpcParam,72503000,1,defeatScore,250,set,750,Artillery - Four Gatling Guns
+NpcParam,72503000,1,hp,403,set,1209,Artillery - Four Gatling Guns
+NpcParam,72503100,1,defeatScore,250,set,750,Artillery - Four Gatling Guns
+NpcParam,72503100,1,hp,403,set,1209,Artillery - Four Gatling Guns
+NpcParam,72600000,1,defeatScore,250,set,750,Artillery - Angled Missile Array
+NpcParam,72600000,1,hp,202,set,606,Artillery - Angled Missile Array
+NpcParam,72601000,1,defeatScore,250,set,750,Artillery - Angled Missile Array
+NpcParam,72601000,1,hp,202,set,606,Artillery - Angled Missile Array
+NpcParam,72602000,1,defeatScore,250,set,750,Artillery - Angled Missile Array
+NpcParam,72602000,1,hp,202,set,606,Artillery - Angled Missile Array
+NpcParam,72603000,1,defeatScore,250,set,750,Artillery - Angled Missile Array
+NpcParam,72603000,1,hp,202,set,606,Artillery - Angled Missile Array
+NpcParam,72610000,1,defeatScore,250,set,750,Artillery - Vertical Missile Array
+NpcParam,72610000,1,hp,202,set,606,Artillery - Vertical Missile Array
+NpcParam,72611000,1,defeatScore,250,set,750,Artillery - Vertical Missile Array
+NpcParam,72611000,1,hp,202,set,606,Artillery - Vertical Missile Array
+NpcParam,72611010,1,defeatScore,250,set,750,Artillery - Vertical Missile Array
+NpcParam,72611010,1,hp,202,set,606,Artillery - Vertical Missile Array
+NpcParam,72611020,1,defeatScore,250,set,750,Artillery - Vertical Missile Array
+NpcParam,72611020,1,hp,202,set,606,Artillery - Vertical Missile Array
+NpcParam,72611030,1,defeatScore,250,set,750,Artillery - Vertical Missile Array
+NpcParam,72611030,1,hp,202,set,606,Artillery - Vertical Missile Array
+NpcParam,72611040,1,defeatScore,250,set,750,Artillery - Vertical Missile Array
+NpcParam,72611040,1,hp,202,set,606,Artillery - Vertical Missile Array
+NpcParam,72611050,1,defeatScore,250,set,750,Artillery - Vertical Missile Array
+NpcParam,72611050,1,hp,202,set,606,Artillery - Vertical Missile Array
+NpcParam,72611100,1,defeatScore,250,set,750,Artillery - Vertical Missile Array
+NpcParam,72611100,1,hp,202,set,606,Artillery - Vertical Missile Array
+NpcParam,72611110,1,defeatScore,250,set,750,Artillery - Vertical Missile Array
+NpcParam,72611110,1,hp,202,set,606,Artillery - Vertical Missile Array
+NpcParam,72612000,1,defeatScore,250,set,750,Artillery - Vertical Missile Array
+NpcParam,72612000,1,hp,202,set,606,Artillery - Vertical Missile Array
+NpcParam,72613000,1,defeatScore,250,set,750,Artillery - Vertical Missile Array
+NpcParam,72613000,1,hp,202,set,606,Artillery - Vertical Missile Array
+NpcParam,72620000,1,defeatScore,250,set,750,Artillery - Frontal Missile Array
+NpcParam,72620000,1,hp,202,set,606,Artillery - Frontal Missile Array
+NpcParam,72621000,1,defeatScore,250,set,750,Artillery - Frontal Missile Array
+NpcParam,72621000,1,hp,202,set,606,Artillery - Frontal Missile Array
+NpcParam,72700000,1,defeatScore,250,set,750,Artillery - Autocannon
+NpcParam,72700000,1,hp,437,set,1311,Artillery - Autocannon
+NpcParam,72700100,1,defeatScore,250,set,750,Artillery - Autocannon
+NpcParam,72700100,1,hp,437,set,1311,Artillery - Autocannon
+NpcParam,72701000,1,defeatScore,250,set,750,Artillery - Autocannon
+NpcParam,72701000,1,hp,437,set,1311,Artillery - Autocannon
+NpcParam,72701001,1,defeatScore,250,set,750,Artillery - Autocannon
+NpcParam,72701001,1,hp,437,set,1311,Artillery - Autocannon
+NpcParam,72702000,1,defeatScore,250,set,750,Artillery - Autocannon
+NpcParam,72702000,1,hp,437,set,1311,Artillery - Autocannon
+NpcParam,72702100,1,defeatScore,250,set,750,Artillery - Autocannon
+NpcParam,72702100,1,hp,437,set,1311,Artillery - Autocannon
+NpcParam,72703000,1,defeatScore,250,set,750,Artillery - Autocannon
+NpcParam,72703000,1,hp,437,set,1311,Artillery - Autocannon
+NpcParam,72800000,1,defeatScore,250,set,750,Artillery - Laser Cannon
+NpcParam,72800000,1,hp,302,set,906,Artillery - Laser Cannon
+NpcParam,72801000,1,defeatScore,250,set,750,Artillery - Laser Cannon
+NpcParam,72801000,1,hp,302,set,906,Artillery - Laser Cannon
+NpcParam,72900000,1,defeatScore,250,set,750,Artillery - Watchpoint Delta
+NpcParam,72900000,1,hp,1131,set,3393,Artillery - Watchpoint Delta
+NpcParam,72901000,1,defeatScore,250,set,750,Artillery - Watchpoint Delta
+NpcParam,72901000,1,hp,1131,set,3393,Artillery - Watchpoint Delta
+NpcParam,73000000,1,defeatScore,250,set,750,Artillery - Pulse Gun
+NpcParam,73000000,1,hp,246,set,738,Artillery - Pulse Gun
+NpcParam,73001000,1,defeatScore,250,set,750,Artillery - Pulse Gun
+NpcParam,73001000,1,hp,246,set,738,Artillery - Pulse Gun
+NpcParam,73002000,1,defeatScore,250,set,750,Artillery - Pulse Gun
+NpcParam,73002000,1,hp,246,set,738,Artillery - Pulse Gun
+NpcParam,73003000,1,defeatScore,250,set,750,Artillery - Pulse Gun
+NpcParam,73003000,1,hp,246,set,738,Artillery - Pulse Gun
+NpcParam,73100000,1,defeatScore,250,set,750,Artillery - Plasma Gun
+NpcParam,73100000,1,hp,672,set,2016,Artillery - Plasma Gun
+NpcParam,73101000,1,defeatScore,250,set,750,Artillery - Plasma Gun
+NpcParam,73101000,1,hp,672,set,2016,Artillery - Plasma Gun
+NpcParam,73101001,1,defeatScore,250,set,750,Artillery - Plasma Gun
+NpcParam,73101001,1,hp,672,set,2016,Artillery - Plasma Gun
+NpcParam,73200000,1,defeatScore,250,set,750,Artillery - Three-Barrelled Cannon
+NpcParam,73200000,1,hp,280,set,840,Artillery - Three-Barrelled Cannon
+NpcParam,74000000,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000000,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000100,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000100,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000200,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000200,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000300,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000300,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000400,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000400,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000410,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000410,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000500,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000500,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000700,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000700,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000900,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000900,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000901,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000901,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000902,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000902,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000903,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000903,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000904,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000904,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000905,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000905,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000906,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000906,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000907,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000907,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000908,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000908,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74000909,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74000909,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74001000,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74001000,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74001001,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74001001,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74001500,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74001500,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74001501,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74001501,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74001502,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74001502,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74001503,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74001503,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74001504,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74001504,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74001700,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74001700,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74001701,1,defeatScore,1250,set,3750,AS07: HEAVY WARSHIP
+NpcParam,74001701,1,hp,2688,set,4032,AS07: HEAVY WARSHIP
+NpcParam,74010000,1,hp,134,set,902,Warship Mount - Cannon
+NpcParam,74010001,1,hp,134,set,902,Warship Mount - Cannon
+NpcParam,74011000,1,hp,134,set,902,Warship Mount - Cannon
+NpcParam,74011001,1,hp,134,set,902,Warship Mount - Cannon
+NpcParam,74011002,1,hp,134,set,902,Warship Mount - Cannon
+NpcParam,74011003,1,hp,134,set,902,Warship Mount - Cannon
+NpcParam,74011100,1,hp,134,set,902,Warship Mount - Cannon
+NpcParam,74012000,1,hp,134,set,902,Warship Mount - Cannon
+NpcParam,74012001,1,hp,134,set,902,Warship Mount - Cannon
+NpcParam,74020000,1,hp,90,set,770,Warship Mount - Turret
+NpcParam,74021000,1,hp,90,set,770,Warship Mount - Turret
+NpcParam,74021001,1,hp,90,set,770,Warship Mount - Turret
+NpcParam,74021002,1,hp,90,set,770,Warship Mount - Turret
+NpcParam,74021003,1,hp,90,set,770,Warship Mount - Turret
+NpcParam,74021004,1,hp,90,set,770,Warship Mount - Turret
+NpcParam,74021005,1,hp,90,set,770,Warship Mount - Turret
+NpcParam,74021100,1,hp,90,set,770,Warship Mount - Turret
+NpcParam,74022000,1,hp,90,set,770,Warship Mount - Turret
+NpcParam,74030000,1,hp,90,set,770,Warship Mount - Laser
+NpcParam,74031000,1,hp,90,set,770,Warship Mount - Laser
+NpcParam,74031001,1,hp,90,set,770,Warship Mount - Laser
+NpcParam,74031100,1,hp,90,set,770,Warship Mount - Laser
+NpcParam,74100000,1,defeatScore,100,set,300,Warship Drone
+NpcParam,74100000,1,hp,350,set,1050,Warship Drone
+NpcParam,74100100,1,defeatScore,100,set,300,Warship Drone
+NpcParam,74100100,1,hp,350,set,1050,Warship Drone
+NpcParam,74100120,1,defeatScore,100,set,300,Warship Drone
+NpcParam,74100120,1,hp,350,set,1050,Warship Drone
+NpcParam,74100130,1,defeatScore,100,set,300,Warship Drone
+NpcParam,74100130,1,hp,350,set,1050,Warship Drone
+NpcParam,74100901,1,defeatScore,100,set,300,Warship Drone
+NpcParam,74100901,1,hp,350,set,1050,Warship Drone
+NpcParam,74100902,1,defeatScore,100,set,300,Warship Drone
+NpcParam,74100902,1,hp,350,set,1050,Warship Drone
+NpcParam,74100903,1,defeatScore,100,set,300,Warship Drone
+NpcParam,74100903,1,hp,350,set,1050,Warship Drone
+NpcParam,74101001,1,defeatScore,100,set,300,Warship Drone
+NpcParam,74101001,1,hp,350,set,1050,Warship Drone
+NpcParam,74101002,1,defeatScore,100,set,300,Warship Drone
+NpcParam,74101002,1,hp,350,set,1050,Warship Drone
+NpcParam,85350000,1,hp,2500,set,5000,Strider Eye
+NpcParam,85350100,1,hp,2500,set,5000,Strider Eye
+NpcParam,99801001,1,hp,650,set,6500,Strider Generator (Bottom)
+NpcParam,99801007,1,hp,4000,set,8000,XYLEM CONTROL TOWER / XYLEM SHIELD
+NpcParam,99801011,1,hp,700,set,2100,
+NpcParam,99801019,1,hp,100,set,300,
+NpcParam,99801024,1,hp,650,set,6500,Strider Generator (Sides/Top)
+NpcParam,99801041,1,hp,1344,set,4032,
+NpcParam,99801043,1,hp,700,set,2100,
+NpcParam,99801044,1,hp,700,set,2100,
+NpcParam,99801071,1,hp,1344,set,4032,
+NpcParam,99801072,1,hp,1344,set,4032,
+NpcParam,99801073,1,hp,1344,set,4032,
+NpcParam,99801091,1,hp,700,set,2100,

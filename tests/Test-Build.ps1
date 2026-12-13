@@ -1,0 +1,68 @@
+# Integration tests use a private output directory and the caller's clean input.
+param([string]$Builder, [string]$GamePath)
+$ErrorActionPreference = 'Stop'
+$PSNativeCommandUseErrorActionPreference = $false
+
+$root = Split-Path -Parent $PSScriptRoot
+$parent = (Resolve-Path -LiteralPath (Join-Path $root 'artifacts')).Path
+$folder = 'test-' + [guid]::NewGuid().ToString('N')
+$dir = Join-Path $parent $folder
+$null = New-Item -ItemType Directory -Path $dir
+$null = New-Item -ItemType Directory -Path "$dir/patches"
+Copy-Item -LiteralPath "$root/layouts" -Destination $dir -Recurse
+Get-ChildItem -Path "$root/patches/10-furo-*.csv","$root/patches/20-rebalance-1.09.1.csv" |
+    Copy-Item -Destination "$dir/patches"
+
+function Invoke-CheckedBuild([string]$Source, [string]$Expected, [switch]$ShouldFail) {
+    $result = (& dotnet $Builder $Source 2>&1 | Out-String)
+    if (($LASTEXITCODE -ne 0) -ne $ShouldFail.IsPresent -or !$result.Contains($Expected)) {
+        throw "Expected '$Expected'. Builder returned $LASTEXITCODE. $result"
+    }
+}
+
+Push-Location -LiteralPath $dir
+try {
+    $outFile = 'artifacts/mod/regulation.bin'
+    $digest = 'ED381DDE21DE67AF4CAB0D6873384AC74E2EFCB9AA629C99F99DEC1E4652A8DA'
+    Invoke-CheckedBuild $GamePath $digest
+    Invoke-CheckedBuild $GamePath $digest
+    Write-Output 'PASS  Default layers reproduce the audited decoded binder twice.'
+
+    $header = 'Table,Id,Occurrence,Field,Expect,Operation,Value,Label'
+    $custom = 'patches/90-test.csv'
+    $lock = 'TentativePlayerParam,0,1,normalLock_MaxDist,1500,scale,0.8,test'
+    Set-Content -LiteralPath $custom -Value @($header, $lock)
+    Set-Content -LiteralPath 'patches/91-test.csv' -Value @(
+        $header,
+        'TentativePlayerParam,0,1,normalLock_MaxDist,1200,set,1500,"test, restored"'
+    )
+    Invoke-CheckedBuild $GamePath $digest
+    Write-Output 'PASS  Later layers read earlier values and can restore them.'
+
+    $previous = (Get-FileHash -LiteralPath $outFile).Hash
+    $cases = @(
+        @{ Rows = @($lock,$lock); Message = 'Duplicate edit' }
+        @{ Rows = @($lock.Replace('1500,','1501,')); Message = 'expected 1501' }
+        @{ Rows = @($lock.Replace(',0,1,',',0,9,')); Message = 'Missing row' }
+        @{ Rows = @($lock.Replace('normalLock_MaxDist','missing')); Message = 'Unknown field' }
+        @{ Rows = @($lock.Replace('scale','unknown')); Message = 'Unknown operation' }
+        @{ Rows = @('EquipParamWeapon,10000200,1,unk54c_3,0,set,2,bit'); Message = 'Expected 0..1' }
+        @{ Rows = @('AtkParam_Pc,10200000,1,staggerCriticalRate_Phys,24,set,2.5,integer'); Message = 'whole number' }
+    )
+    foreach ($case in $cases) {
+        Set-Content -LiteralPath $custom -Value (@($header) + $case.Rows)
+        Invoke-CheckedBuild $GamePath $case.Message -ShouldFail
+    }
+    Copy-Item -LiteralPath $outFile -Destination 'modified.bin'
+    Invoke-CheckedBuild 'modified.bin' 'differs from vanilla' -ShouldFail
+    Invoke-CheckedBuild $outFile 'input cannot also be the output' -ShouldFail
+    Invoke-CheckedBuild 'missing' 'No regulation.bin' -ShouldFail
+    if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Failed build replaced the previous output.' }
+    Write-Output 'PASS  Ten invalid builds rejected. Previous output preserved.'
+} finally {
+    Pop-Location
+    $resolved = (Resolve-Path -LiteralPath $dir).Path
+    if ($resolved -ceq (Join-Path $parent $folder) -and $folder -cmatch '^test-[0-9a-f]{32}$') {
+        Remove-Item -LiteralPath $resolved -Recurse -Force
+    }
+}

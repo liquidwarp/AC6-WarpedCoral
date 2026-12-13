@@ -1,0 +1,3 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+TentativePlayerParam,0,1,normalLock_MaxDist,450,set,1500,
+TentativePlayerParam,1,1,normalLock_MaxDist,450,set,1500,

@@ -1,0 +1,75 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+BehaviorParam,203000000,1,reloadTimeSecond,0.8,set,0.3,BAWS Guard MT (Walker)
+BehaviorParam,203000000,1,shootInterval,0.8,set,0.3,BAWS Guard MT (Walker)
+BehaviorParam,203020020,1,numContinueShoot,1,set,3,BAWS Bipedal MT
+BehaviorParam,203020020,1,reloadTimeSecond,0.8,set,0.4,BAWS Bipedal MT
+BehaviorParam,203020020,1,shootInterval,0.8,set,0.08,BAWS Bipedal MT
+BehaviorParam,203020050,1,numShoot,8,set,10,BAWS Bipedal MT
+BehaviorParam,203020050,1,shotgunBaseDist,30,set,130,BAWS Bipedal MT
+BehaviorParam,203200210,1,reloadTimeSecond,0.1,set,0.067,PCA SP EKDROMOI
+BehaviorParam,203200210,1,shootInterval,0.1,set,0.067,PCA SP EKDROMOI
+BehaviorParam,203250030,1,numContinueShoot,1,set,3,PCA LIGHT CAVALRY (LC)
+BehaviorParam,203250030,1,reloadTimeSecond,1.2,set,0.2,PCA LIGHT CAVALRY (LC)
+BehaviorParam,203250030,1,shootInterval,1.2,set,0.2,PCA LIGHT CAVALRY (LC)
+BehaviorParam,203400060,1,reloadTimeSecond,0.05,set,0.02,BAWS Tetrapod MT
+BehaviorParam,203400060,1,shootInterval,0.05,set,0.02,BAWS Tetrapod MT
+BehaviorParam,203400070,1,reloadTimeSecond,0.05,set,0.02,BAWS Tetrapod MT
+BehaviorParam,203400070,1,shootInterval,0.05,set,0.02,BAWS Tetrapod MT
+BehaviorParam,203400071,1,reloadTimeSecond,0.05,set,0.02,BAWS Tetrapod MT
+BehaviorParam,203400071,1,shootInterval,0.05,set,0.02,BAWS Tetrapod MT
+BehaviorParam,203400180,1,reloadTimeSecond,0.06,set,0.2,BAWS Tetrapod MT
+BehaviorParam,203500000,1,numContinueShoot,2,set,4,Institute MT
+BehaviorParam,203500000,1,shootInterval,0.2,set,0.08,Institute MT
+BehaviorParam,204000000,1,reloadTimeSecond,0.05,set,0.02,PCA SP CATAPHRACT
+BehaviorParam,204000000,1,shootInterval,0.05,set,0.02,PCA SP CATAPHRACT
+BehaviorParam,204100020,1,numContinueShoot,3,set,1,PCA SP BALTEUS Gatling
+BehaviorParam,204100020,1,numShoot,3,set,1,PCA SP BALTEUS Gatling
+BehaviorParam,204100020,1,reloadTimeSecond,0.06,set,0.01,PCA SP BALTEUS Gatling
+BehaviorParam,204100020,1,shootInterval,0.06,set,0,PCA SP BALTEUS Gatling
+BehaviorParam,204100021,1,reloadTimeSecond,0.06,set,0.01,PCA SP BALTEUS Gatling
+BehaviorParam,204100021,1,shootInterval,0.06,set,0,PCA SP BALTEUS Gatling
+BehaviorParam,204100022,1,reloadTimeSecond,0.06,set,0.01,PCA SP BALTEUS Gatling
+BehaviorParam,204100022,1,shootInterval,0.06,set,0,PCA SP BALTEUS Gatling
+BehaviorParam,204100023,1,reloadTimeSecond,0.06,set,0.01,PCA SP BALTEUS Gatling
+BehaviorParam,204100023,1,shootInterval,0.06,set,0,PCA SP BALTEUS Gatling
+BehaviorParam,204100030,1,shotgunBaseDist,50,set,150,PCA SP BALTEUS Shotgun
+BehaviorParam,204100031,1,shotgunBaseDist,50,set,150,PCA SP BALTEUS Shotgun
+BehaviorParam,204100032,1,shotgunBaseDist,50,set,150,PCA SP BALTEUS Shotgun
+BehaviorParam,204100033,1,shotgunBaseDist,50,set,150,PCA SP BALTEUS Shotgun
+BehaviorParam,204100034,1,shotgunBaseDist,50,set,150,PCA SP BALTEUS Shotgun
+BehaviorParam,204150000,1,reloadTimeSecond,0.15,set,0.05,TOYBOX MT
+BehaviorParam,204150000,1,shootInterval,0.15,set,0.05,TOYBOX MT
+BehaviorParam,204150001,1,reloadTimeSecond,0.15,set,0.05,TOYBOX MT
+BehaviorParam,204150001,1,shootInterval,0.15,set,0.05,TOYBOX MT
+BehaviorParam,204150010,1,reloadTimeSecond,0.15,set,0.05,TOYBOX MT
+BehaviorParam,204150010,1,shootInterval,0.15,set,0.05,TOYBOX MT
+BehaviorParam,204150011,1,reloadTimeSecond,0.15,set,0.05,TOYBOX MT
+BehaviorParam,204150011,1,shootInterval,0.15,set,0.05,TOYBOX MT
+BehaviorParam,204150020,1,reloadTimeSecond,0.15,set,0.05,TOYBOX MT
+BehaviorParam,204150020,1,shootInterval,0.15,set,0.05,TOYBOX MT
+BehaviorParam,204150021,1,reloadTimeSecond,0.15,set,0.05,TOYBOX MT
+BehaviorParam,204150021,1,shootInterval,0.15,set,0.05,TOYBOX MT
+BehaviorParam,205000000,1,reloadTimeSecond,0.15,set,0.08,Helicopter Drone
+BehaviorParam,205000000,1,shootInterval,0.15,set,0.08,Helicopter Drone
+BehaviorParam,205150010,1,numContinueShoot,1,set,30,Helicopter
+BehaviorParam,205150010,1,reloadTimeSecond,0.25,set,0.05,Helicopter
+BehaviorParam,205150010,1,shootInterval,0.25,set,0.05,Helicopter
+BehaviorParam,205200010,1,numContinueShoot,1,set,5,Artillery Vehicle
+BehaviorParam,205200010,1,reloadTimeSecond,1,set,0.3,Artillery Vehicle
+BehaviorParam,205200010,1,shootInterval,0.1,set,0.3,Artillery Vehicle
+BehaviorParam,207250000,1,reloadTimeSecond,0.06,set,0.01,
+BehaviorParam,207250000,1,shootInterval,0.06,set,0.01,
+BehaviorParam,207250010,1,reloadTimeSecond,0.06,set,0.01,
+BehaviorParam,207250010,1,shootInterval,0.06,set,0.01,
+BehaviorParam,207250020,1,reloadTimeSecond,0.06,set,0.01,
+BehaviorParam,207250020,1,shootInterval,0.06,set,0.01,
+BehaviorParam,207270000,1,reloadTimeSecond,4,set,2,
+BehaviorParam,207270000,1,shootInterval,3,set,2,
+BehaviorParam,207401000,1,reloadTimeSecond,2,set,0.6,Mounted Cannon
+BehaviorParam,207401100,1,reloadTimeSecond,5,set,0.6,Mounted Cannon
+BehaviorParam,207402000,1,numContinueShoot,8,set,1,Mounted Turret
+BehaviorParam,207402000,1,reloadTimeSecond,2,set,0.01,Mounted Turret
+BehaviorParam,207402000,1,shootInterval,0.06,set,0,Mounted Turret
+BehaviorParam,207402500,1,numContinueShoot,12,set,1,Mounted Turret
+BehaviorParam,207402500,1,reloadTimeSecond,2.5,set,0.01,Mounted Turret
+BehaviorParam,207402500,1,shootInterval,0.06,set,0,Mounted Turret

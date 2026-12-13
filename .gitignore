@@ -1,0 +1,10 @@
+artifacts/
+bin/
+obj/
+.vs/
+*.user
+*.bin
+*.dll
+*.exe
+*.7z
+*.zip

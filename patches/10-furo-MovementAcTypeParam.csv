@@ -1,0 +1,7 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+MovementAcTypeParam,300,1,tankLandDashMaxSpeedKMPH,362,set,464,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,310,1,tankLandDashMaxSpeedKMPH,316,set,384,TANK - VE-42B
+MovementAcTypeParam,320,1,tankLandDashAccelMPSS,310,set,186,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,tankLandDashMaxSpeedKMPH,430,set,575,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,420,1,fourLegFlyMove_HorizontalAccelMPSS,350,set,500,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,fourLegFlyMove_HorizontalMaxSpeedKMH,380,set,500,TETRAPOD - LAMMERGEIER/42F

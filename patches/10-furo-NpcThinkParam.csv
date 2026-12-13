@@ -1,0 +1,1954 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+NpcThinkParam,0,1,TeamAttackEffectivity,25,set,0,
+NpcThinkParam,2,1,TeamAttackEffectivity,25,set,0,
+NpcThinkParam,100,1,TeamAttackEffectivity,25,set,0,
+NpcThinkParam,540,1,TeamAttackEffectivity,25,set,0,
+NpcThinkParam,541,1,TeamAttackEffectivity,25,set,0,
+NpcThinkParam,542,1,TeamAttackEffectivity,25,set,0,
+NpcThinkParam,10701000,1,TeamAttackEffectivity,29,set,0,OPEN FAITH / V.II Snail
+NpcThinkParam,30000000,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30000000,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30000000,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30000001,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30000001,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30000001,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30000010,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30000010,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30000010,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30000100,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30000100,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30000100,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30000101,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30000101,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30000101,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30000200,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30000200,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30000200,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30000201,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30000201,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30000201,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001001,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30001001,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001002,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001002,1,eye_dist,250,set,375,BAWS Guard MT (Walker)
+NpcThinkParam,30001002,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001003,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001003,1,eye_dist,150,set,225,BAWS Guard MT (Walker)
+NpcThinkParam,30001003,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001004,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001004,1,eye_dist,100,set,150,BAWS Guard MT (Walker)
+NpcThinkParam,30001004,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001006,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001006,1,eye_dist,100,set,150,BAWS Guard MT (Walker)
+NpcThinkParam,30001006,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001008,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001008,1,eye_dist,350,set,525,BAWS Guard MT (Walker)
+NpcThinkParam,30001008,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001009,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001009,1,eye_dist,150,set,225,BAWS Guard MT (Walker)
+NpcThinkParam,30001009,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001011,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001011,1,eye_dist,250,set,375,BAWS Guard MT (Walker)
+NpcThinkParam,30001011,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001012,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001012,1,eye_dist,250,set,375,BAWS Guard MT (Walker)
+NpcThinkParam,30001012,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001014,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001014,1,eye_dist,500,set,750,BAWS Guard MT (Walker)
+NpcThinkParam,30001014,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001017,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001017,1,eye_dist,150,set,225,BAWS Guard MT (Walker)
+NpcThinkParam,30001017,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001018,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001018,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30001018,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001019,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001019,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30001019,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001020,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001020,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30001020,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001021,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001021,1,eye_dist,350,set,525,BAWS Guard MT (Walker)
+NpcThinkParam,30001021,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001022,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001022,1,eye_dist,250,set,375,BAWS Guard MT (Walker)
+NpcThinkParam,30001022,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001023,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001023,1,eye_dist,250,set,375,BAWS Guard MT (Walker)
+NpcThinkParam,30001023,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001024,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001024,1,eye_dist,150,set,225,BAWS Guard MT (Walker)
+NpcThinkParam,30001024,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001025,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001025,1,eye_dist,350,set,525,BAWS Guard MT (Walker)
+NpcThinkParam,30001025,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001026,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001026,1,eye_dist,500,set,750,BAWS Guard MT (Walker)
+NpcThinkParam,30001026,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001029,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001029,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30001030,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001030,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30001031,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001031,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30001031,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001032,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001032,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30001032,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001090,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001090,1,eye_dist,250,set,375,BAWS Guard MT (Walker)
+NpcThinkParam,30001090,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001100,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001100,1,eye_dist,250,set,375,BAWS Guard MT (Walker)
+NpcThinkParam,30001100,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001101,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001101,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30001101,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001102,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001102,1,eye_dist,250,set,375,BAWS Guard MT (Walker)
+NpcThinkParam,30001102,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001200,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001200,1,eye_dist,150,set,225,BAWS Guard MT (Walker)
+NpcThinkParam,30001200,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001203,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001203,1,eye_dist,500,set,750,BAWS Guard MT (Walker)
+NpcThinkParam,30001203,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001204,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001204,1,eye_dist,600,set,900,BAWS Guard MT (Walker)
+NpcThinkParam,30001204,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001205,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001205,1,eye_dist,450,set,675,BAWS Guard MT (Walker)
+NpcThinkParam,30001205,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001290,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001290,1,eye_dist,250,set,375,BAWS Guard MT (Walker)
+NpcThinkParam,30001290,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001300,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001300,1,eye_dist,150,set,225,BAWS Guard MT (Walker)
+NpcThinkParam,30001300,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30001390,1,ear_dist,0.1,set,50,BAWS Guard MT (Walker)
+NpcThinkParam,30001390,1,eye_dist,250,set,375,BAWS Guard MT (Walker)
+NpcThinkParam,30001390,1,TeamAttackEffectivity,30,set,0,BAWS Guard MT (Walker)
+NpcThinkParam,30010000,1,ear_dist,0.1,set,50,"Junker Coyotes ""Puncher"" MT (Walker)"
+NpcThinkParam,30010000,1,eye_dist,450,set,675,"Junker Coyotes ""Puncher"" MT (Walker)"
+NpcThinkParam,30010001,1,ear_dist,0.1,set,50,"Junker Coyotes ""Puncher"" MT (Walker)"
+NpcThinkParam,30010001,1,eye_dist,450,set,675,"Junker Coyotes ""Puncher"" MT (Walker)"
+NpcThinkParam,30010002,1,ear_dist,0.1,set,50,"Junker Coyotes ""Puncher"" MT (Walker)"
+NpcThinkParam,30010002,1,eye_dist,450,set,675,"Junker Coyotes ""Puncher"" MT (Walker)"
+NpcThinkParam,30010003,1,ear_dist,0.1,set,50,"Junker Coyotes ""Puncher"" MT (Walker)"
+NpcThinkParam,30010003,1,eye_dist,450,set,675,"Junker Coyotes ""Puncher"" MT (Walker)"
+NpcThinkParam,30011000,1,ear_dist,0.1,set,50,"Junker Coyotes ""Puncher"" MT (Walker)"
+NpcThinkParam,30011000,1,eye_dist,450,set,675,"Junker Coyotes ""Puncher"" MT (Walker)"
+NpcThinkParam,30020000,1,ear_dist,0.1,set,50,"Junker Coyotes ""Kicker"" MT (Walker)"
+NpcThinkParam,30020000,1,eye_dist,450,set,675,"Junker Coyotes ""Kicker"" MT (Walker)"
+NpcThinkParam,30020001,1,ear_dist,0.1,set,50,"Junker Coyotes ""Kicker"" MT (Walker)"
+NpcThinkParam,30020001,1,eye_dist,450,set,675,"Junker Coyotes ""Kicker"" MT (Walker)"
+NpcThinkParam,30020002,1,ear_dist,0.1,set,50,"Junker Coyotes ""Kicker"" MT (Walker)"
+NpcThinkParam,30020002,1,eye_dist,450,set,675,"Junker Coyotes ""Kicker"" MT (Walker)"
+NpcThinkParam,30020003,1,ear_dist,0.1,set,50,"Junker Coyotes ""Kicker"" MT (Walker)"
+NpcThinkParam,30020003,1,eye_dist,450,set,675,"Junker Coyotes ""Kicker"" MT (Walker)"
+NpcThinkParam,30021000,1,ear_dist,0.1,set,50,"Junker Coyotes ""Kicker"" MT (Walker)"
+NpcThinkParam,30021000,1,eye_dist,450,set,675,"Junker Coyotes ""Kicker"" MT (Walker)"
+NpcThinkParam,30200000,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200000,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200000,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200001,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200001,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200001,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200002,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200002,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200002,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200003,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200003,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200003,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200090,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200090,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200090,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200091,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200091,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200091,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200092,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200092,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200092,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200100,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200100,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200100,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200101,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200101,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200101,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200102,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200102,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200102,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200103,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200103,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200103,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200104,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200104,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200200,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200200,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200200,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200201,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200201,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200201,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200202,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200202,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200202,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200203,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200203,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200203,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200300,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200300,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200300,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200301,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200301,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200301,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200302,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200302,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200302,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200303,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200303,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200303,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200400,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200400,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200400,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200401,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200401,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200401,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200402,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200402,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200402,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200403,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200403,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200403,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200404,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200404,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200500,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200500,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200500,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200501,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200501,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200501,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200502,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200502,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200502,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200503,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200503,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200503,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200504,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200504,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200600,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200600,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200600,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200601,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200601,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200601,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200602,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200602,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200602,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200603,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200603,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200603,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200700,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200700,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200700,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200701,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200701,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200701,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200702,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200702,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200702,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200703,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200703,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200703,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200800,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200800,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200800,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200801,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200801,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200801,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200802,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200802,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200802,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200803,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200803,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200803,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200810,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200810,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200810,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200811,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200811,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200811,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200812,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200812,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200812,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200813,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200813,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200813,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200820,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200820,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200820,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200821,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200821,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200821,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200822,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200822,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200822,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200823,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200823,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200823,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200830,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200830,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200830,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200831,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200831,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200831,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200832,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200832,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200832,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30200833,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30200833,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30200833,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201000,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201000,1,eye_dist,100,set,150,BAWS Bipedal MT
+NpcThinkParam,30201000,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201001,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201001,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201001,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201002,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201002,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201002,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201003,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201003,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201004,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201004,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201004,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201005,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201006,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201006,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201006,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201018,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201018,1,eye_dist,200,set,300,BAWS Bipedal MT
+NpcThinkParam,30201018,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201019,1,eye_dist,10,set,15,BAWS Bipedal MT
+NpcThinkParam,30201019,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201026,1,eye_dist,10,set,15,BAWS Bipedal MT
+NpcThinkParam,30201026,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201027,1,eye_dist,10,set,15,BAWS Bipedal MT
+NpcThinkParam,30201027,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201028,1,eye_dist,10,set,15,BAWS Bipedal MT
+NpcThinkParam,30201028,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201031,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201031,1,eye_dist,150,set,225,BAWS Bipedal MT
+NpcThinkParam,30201031,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201032,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201032,1,eye_dist,150,set,225,BAWS Bipedal MT
+NpcThinkParam,30201032,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201038,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201038,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201038,1,TeamAttackEffectivity,30,set,0,BAWS Bipedal MT
+NpcThinkParam,30201039,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201039,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201039,1,TeamAttackEffectivity,30,set,0,BAWS Bipedal MT
+NpcThinkParam,30201040,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201040,1,eye_dist,380,set,570,BAWS Bipedal MT
+NpcThinkParam,30201040,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201041,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201043,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201043,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201043,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201051,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201051,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201051,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201100,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201100,1,eye_dist,200,set,300,BAWS Bipedal MT
+NpcThinkParam,30201100,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201101,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201101,1,eye_dist,400,set,600,BAWS Bipedal MT
+NpcThinkParam,30201101,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201102,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201102,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201102,1,TeamAttackEffectivity,10,set,0,BAWS Bipedal MT
+NpcThinkParam,30201103,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201103,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201103,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201104,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201104,1,eye_dist,300,set,450,BAWS Bipedal MT
+NpcThinkParam,30201104,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201105,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201106,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201106,1,eye_dist,200,set,300,BAWS Bipedal MT
+NpcThinkParam,30201106,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201109,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201109,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201109,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201115,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201115,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201117,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201117,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201117,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201125,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201125,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201126,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201126,1,eye_dist,400,set,600,BAWS Bipedal MT
+NpcThinkParam,30201126,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201127,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201127,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201128,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201128,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201128,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201129,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201129,1,eye_dist,100,set,150,BAWS Bipedal MT
+NpcThinkParam,30201129,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201130,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201130,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201130,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201131,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201131,1,eye_dist,100,set,150,BAWS Bipedal MT
+NpcThinkParam,30201131,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201132,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201132,1,eye_dist,150,set,225,BAWS Bipedal MT
+NpcThinkParam,30201132,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201134,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201134,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201134,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201135,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201135,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201136,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201136,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201137,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201137,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201137,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201138,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201138,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201139,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201139,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201140,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201140,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201140,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201141,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201141,1,eye_dist,150,set,225,BAWS Bipedal MT
+NpcThinkParam,30201141,1,TeamAttackEffectivity,30,set,0,BAWS Bipedal MT
+NpcThinkParam,30201200,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201200,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201200,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201201,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201201,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201201,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201202,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201203,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201203,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201203,1,TeamAttackEffectivity,10,set,0,BAWS Bipedal MT
+NpcThinkParam,30201205,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201205,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201205,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201206,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201206,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201206,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201207,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201207,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201208,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201208,1,eye_dist,300,set,450,BAWS Bipedal MT
+NpcThinkParam,30201208,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201209,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201209,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201210,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201210,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201211,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201211,1,eye_dist,350,set,525,BAWS Bipedal MT
+NpcThinkParam,30201211,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201213,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201213,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201213,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201214,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201214,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201215,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201215,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201216,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201216,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201217,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201217,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201300,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201300,1,eye_dist,200,set,300,BAWS Bipedal MT
+NpcThinkParam,30201300,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201301,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201304,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201304,1,eye_dist,200,set,300,BAWS Bipedal MT
+NpcThinkParam,30201304,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201307,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201307,1,eye_dist,150,set,225,BAWS Bipedal MT
+NpcThinkParam,30201307,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201308,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201308,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201308,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201309,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201309,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201309,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201311,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201311,1,eye_dist,285,set,428,BAWS Bipedal MT
+NpcThinkParam,30201311,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201400,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201401,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201401,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201401,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201402,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201402,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201402,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201403,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201403,1,eye_dist,200,set,300,BAWS Bipedal MT
+NpcThinkParam,30201403,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201404,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201404,1,eye_dist,200,set,300,BAWS Bipedal MT
+NpcThinkParam,30201404,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201405,1,eye_dist,10,set,15,BAWS Bipedal MT
+NpcThinkParam,30201405,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201406,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201406,1,eye_dist,300,set,450,BAWS Bipedal MT
+NpcThinkParam,30201406,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201407,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201408,1,eye_dist,10,set,15,BAWS Bipedal MT
+NpcThinkParam,30201408,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201409,1,eye_dist,10,set,15,BAWS Bipedal MT
+NpcThinkParam,30201409,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201410,1,eye_dist,10,set,15,BAWS Bipedal MT
+NpcThinkParam,30201410,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201411,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201411,1,eye_dist,300,set,450,BAWS Bipedal MT
+NpcThinkParam,30201411,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201412,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201412,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201413,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201413,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201413,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201414,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201414,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201414,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201415,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201415,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201415,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201416,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201417,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201417,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201417,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201418,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201418,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201418,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201419,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201419,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201420,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201420,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201420,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201421,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201421,1,TeamAttackEffectivity,33,set,0,BAWS Bipedal MT
+NpcThinkParam,30201422,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201422,1,eye_dist,300,set,450,BAWS Bipedal MT
+NpcThinkParam,30201422,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201423,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201423,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201424,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201424,1,eye_dist,300,set,450,BAWS Bipedal MT
+NpcThinkParam,30201424,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201500,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201500,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201501,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201501,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201502,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201503,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201503,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201503,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201504,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201504,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201505,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201505,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201506,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201506,1,eye_dist,350,set,525,BAWS Bipedal MT
+NpcThinkParam,30201506,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201512,1,eye_dist,10,set,15,BAWS Bipedal MT
+NpcThinkParam,30201512,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201513,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201514,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201514,1,eye_dist,350,set,525,BAWS Bipedal MT
+NpcThinkParam,30201514,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201518,1,eye_dist,10,set,15,BAWS Bipedal MT
+NpcThinkParam,30201518,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201519,1,eye_dist,10,set,15,BAWS Bipedal MT
+NpcThinkParam,30201519,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201520,1,eye_dist,10,set,15,BAWS Bipedal MT
+NpcThinkParam,30201520,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201521,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201522,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201522,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201522,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201523,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201523,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201524,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201524,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201524,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201525,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201525,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201526,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201526,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201527,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201527,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201527,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201528,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201529,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201529,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201530,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201530,1,eye_dist,200,set,300,BAWS Bipedal MT
+NpcThinkParam,30201530,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201531,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201531,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201532,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201532,1,eye_dist,400,set,600,BAWS Bipedal MT
+NpcThinkParam,30201532,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201533,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201533,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201533,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201534,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201534,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201535,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201535,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201536,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201536,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201601,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201601,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201601,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201602,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201602,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201603,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201603,1,eye_dist,300,set,450,BAWS Bipedal MT
+NpcThinkParam,30201603,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201700,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201700,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201700,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201800,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201800,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201801,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201801,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201802,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201802,1,eye_dist,200,set,300,BAWS Bipedal MT
+NpcThinkParam,30201802,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201804,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201804,1,eye_dist,300,set,450,BAWS Bipedal MT
+NpcThinkParam,30201804,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201805,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201805,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201805,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201810,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201810,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201811,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201811,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201812,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201812,1,eye_dist,400,set,600,BAWS Bipedal MT
+NpcThinkParam,30201812,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201813,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201813,1,eye_dist,100,set,150,BAWS Bipedal MT
+NpcThinkParam,30201813,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201814,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201814,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201822,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201822,1,eye_dist,400,set,600,BAWS Bipedal MT
+NpcThinkParam,30201822,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201830,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201830,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201830,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201831,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201831,1,eye_dist,350,set,525,BAWS Bipedal MT
+NpcThinkParam,30201831,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201832,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201832,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201832,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201833,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201833,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201833,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201834,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201834,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201834,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201835,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201835,1,eye_dist,200,set,300,BAWS Bipedal MT
+NpcThinkParam,30201835,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201900,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201900,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201900,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201901,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201901,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201901,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201902,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201902,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201902,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201903,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201903,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201903,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201904,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201904,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201904,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201905,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201905,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201905,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201906,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201906,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201906,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201907,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201907,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201907,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201908,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201908,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201908,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201909,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201909,1,eye_dist,250,set,375,BAWS Bipedal MT
+NpcThinkParam,30201909,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201991,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201991,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30201992,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30201992,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30201992,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30204000,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30204001,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30204100,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30204100,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30204100,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30204101,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30204200,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30204200,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30204200,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30204300,1,ear_dist,0.1,set,50,BAWS Bipedal MT
+NpcThinkParam,30204300,1,eye_dist,450,set,675,BAWS Bipedal MT
+NpcThinkParam,30204300,1,TeamAttackEffectivity,70,set,0,BAWS Bipedal MT
+NpcThinkParam,30500000,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500000,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500000,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500001,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500001,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500001,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500002,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500002,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500003,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500003,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500003,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500004,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500004,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500004,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500100,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500100,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500101,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500101,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500102,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500102,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500103,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500103,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500200,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500200,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500200,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500201,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500201,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500201,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500202,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500202,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500202,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500203,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500203,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500203,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500300,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500300,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500300,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500301,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500301,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500301,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500302,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500302,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500302,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500303,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500303,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500303,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500400,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500400,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500400,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500401,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500401,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500401,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500402,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500402,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500402,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30500403,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30500403,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30500403,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501000,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501000,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501000,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501002,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501002,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501020,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501020,1,eye_dist,250,set,375,PCA Subject Guard MT
+NpcThinkParam,30501020,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501030,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501030,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501031,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501031,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501032,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501032,1,eye_dist,700,set,1050,PCA Subject Guard MT
+NpcThinkParam,30501032,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501033,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501033,1,eye_dist,700,set,1050,PCA Subject Guard MT
+NpcThinkParam,30501033,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501034,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501034,1,eye_dist,400,set,600,PCA Subject Guard MT
+NpcThinkParam,30501034,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501037,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501040,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501040,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501040,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501041,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501041,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501041,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501042,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501042,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501042,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501043,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501043,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501044,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501044,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501044,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501045,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501045,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501045,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501046,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501046,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501046,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501048,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501048,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501048,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501049,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501049,1,eye_dist,400,set,600,PCA Subject Guard MT
+NpcThinkParam,30501049,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501051,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501051,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501052,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501052,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501052,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501053,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501053,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501053,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501054,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501054,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501055,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501055,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501055,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501056,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501056,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501057,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501057,1,eye_dist,250,set,375,PCA Subject Guard MT
+NpcThinkParam,30501057,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501058,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501058,1,eye_dist,250,set,375,PCA Subject Guard MT
+NpcThinkParam,30501058,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501101,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501101,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501102,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501102,1,eye_dist,400,set,600,PCA Subject Guard MT
+NpcThinkParam,30501102,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501200,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501200,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501200,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501202,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501202,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501203,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501203,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501204,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501204,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501205,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501205,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501205,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501206,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501206,1,eye_dist,350,set,525,PCA Subject Guard MT
+NpcThinkParam,30501206,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501208,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501208,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501208,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501209,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501209,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501209,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501210,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501210,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501210,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501211,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501211,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501211,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501213,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501213,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501213,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501214,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501214,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501214,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501215,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501215,1,eye_dist,250,set,375,PCA Subject Guard MT
+NpcThinkParam,30501215,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501216,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501216,1,eye_dist,250,set,375,PCA Subject Guard MT
+NpcThinkParam,30501216,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501221,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501221,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501300,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501300,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501300,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501301,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501301,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501301,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501303,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501303,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501303,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501304,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501304,1,eye_dist,250,set,375,PCA Subject Guard MT
+NpcThinkParam,30501304,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501305,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501305,1,eye_dist,250,set,375,PCA Subject Guard MT
+NpcThinkParam,30501305,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501306,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501306,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501306,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501321,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501321,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501400,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501400,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501400,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501401,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501401,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501401,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501402,1,eye_dist,250,set,375,PCA Subject Guard MT
+NpcThinkParam,30501402,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501403,1,eye_dist,150,set,225,PCA Subject Guard MT
+NpcThinkParam,30501403,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501404,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501404,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501405,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501405,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501406,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501406,1,eye_dist,400,set,600,PCA Subject Guard MT
+NpcThinkParam,30501406,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501407,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501407,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501408,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501408,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501901,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501901,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501901,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501904,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501904,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501904,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,30501905,1,ear_dist,0.1,set,50,PCA Subject Guard MT
+NpcThinkParam,30501905,1,eye_dist,450,set,650,PCA Subject Guard MT
+NpcThinkParam,30501905,1,TeamAttackEffectivity,70,set,0,PCA Subject Guard MT
+NpcThinkParam,31000000,1,ear_dist,0.1,set,50,Xylem Flying MT
+NpcThinkParam,31000000,1,eye_dist,450,set,675,Xylem Flying MT
+NpcThinkParam,31000000,1,TeamAttackEffectivity,70,set,0,Xylem Flying MT
+NpcThinkParam,31000001,1,ear_dist,0.1,set,50,Xylem Flying MT
+NpcThinkParam,31000001,1,eye_dist,450,set,675,Xylem Flying MT
+NpcThinkParam,31000001,1,TeamAttackEffectivity,70,set,0,Xylem Flying MT
+NpcThinkParam,31000100,1,ear_dist,0.1,set,50,Xylem Flying MT
+NpcThinkParam,31000100,1,eye_dist,450,set,675,Xylem Flying MT
+NpcThinkParam,31000100,1,TeamAttackEffectivity,70,set,0,Xylem Flying MT
+NpcThinkParam,31000101,1,ear_dist,0.1,set,50,Xylem Flying MT
+NpcThinkParam,31000101,1,eye_dist,450,set,675,Xylem Flying MT
+NpcThinkParam,31000101,1,TeamAttackEffectivity,70,set,0,Xylem Flying MT
+NpcThinkParam,31001005,1,ear_dist,0.1,set,50,Xylem Flying MT
+NpcThinkParam,31001005,1,eye_dist,800,set,1200,Xylem Flying MT
+NpcThinkParam,31001005,1,TeamAttackEffectivity,70,set,0,Xylem Flying MT
+NpcThinkParam,31001006,1,ear_dist,0.1,set,50,Xylem Flying MT
+NpcThinkParam,31001006,1,eye_dist,450,set,675,Xylem Flying MT
+NpcThinkParam,31001006,1,TeamAttackEffectivity,70,set,0,Xylem Flying MT
+NpcThinkParam,31001102,1,ear_dist,0.1,set,50,Xylem Flying MT
+NpcThinkParam,31001102,1,eye_dist,300,set,450,Xylem Flying MT
+NpcThinkParam,31001102,1,TeamAttackEffectivity,70,set,0,Xylem Flying MT
+NpcThinkParam,31001103,1,ear_dist,0.1,set,50,Xylem Flying MT
+NpcThinkParam,31001103,1,eye_dist,300,set,450,Xylem Flying MT
+NpcThinkParam,31001103,1,TeamAttackEffectivity,70,set,0,Xylem Flying MT
+NpcThinkParam,31500000,1,eye_dist,850,set,1275,JUGGERNAUT
+NpcThinkParam,31501010,1,eye_dist,850,set,1275,JUGGERNAUT
+NpcThinkParam,31501011,1,eye_dist,4000,set,6000,JUGGERNAUT
+NpcThinkParam,32000000,1,eye_dist,500,set,750,PCA SP EKDROMOI
+NpcThinkParam,32000001,1,eye_dist,350,set,525,PCA SP EKDROMOI
+NpcThinkParam,32000002,1,eye_dist,350,set,525,PCA SP EKDROMOI
+NpcThinkParam,32000100,1,eye_dist,500,set,750,PCA SP EKDROMOI
+NpcThinkParam,32000101,1,eye_dist,350,set,525,PCA SP EKDROMOI
+NpcThinkParam,32000102,1,eye_dist,350,set,525,PCA SP EKDROMOI
+NpcThinkParam,32000200,1,eye_dist,500,set,750,PCA SP EKDROMOI
+NpcThinkParam,32000201,1,eye_dist,350,set,525,PCA SP EKDROMOI
+NpcThinkParam,32000202,1,eye_dist,350,set,525,PCA SP EKDROMOI
+NpcThinkParam,32001001,1,eye_dist,350,set,525,PCA SP EKDROMOI
+NpcThinkParam,32001100,1,eye_dist,500,set,750,PCA SP EKDROMOI
+NpcThinkParam,32001200,1,eye_dist,500,set,750,PCA SP EKDROMOI
+NpcThinkParam,32001201,1,eye_dist,350,set,525,PCA SP EKDROMOI
+NpcThinkParam,32500000,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500000,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500001,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500001,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500005,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500005,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500100,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500100,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500100,1,TeamAttackEffectivity,70,set,0,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500103,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500103,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500400,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500400,1,eye_dist,1000,set,1500,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500401,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500401,1,eye_dist,1000,set,1500,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500600,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500600,1,eye_dist,800,set,1200,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500700,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500700,1,eye_dist,800,set,1200,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500910,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32500910,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501000,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501000,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501007,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501007,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501008,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501008,1,eye_dist,3000,set,4500,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501101,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501101,1,eye_dist,1000,set,1500,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501102,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501102,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501103,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501103,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501104,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501104,1,eye_dist,700,set,1050,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501105,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501105,1,eye_dist,350,set,525,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501106,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501106,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501107,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501107,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501108,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501108,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501109,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501109,1,eye_dist,3000,set,4500,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501110,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501110,1,eye_dist,500,set,750,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501200,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501200,1,eye_dist,2000,set,3000,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501400,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501400,1,eye_dist,800,set,1200,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501401,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501401,1,eye_dist,1000,set,1500,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501402,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501402,1,eye_dist,600,set,900,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501403,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501403,1,eye_dist,1000,set,1500,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501404,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501404,1,eye_dist,450,set,675,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501408,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501408,1,eye_dist,950,set,1425,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501411,1,eye_dist,9999,set,14998,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501412,1,eye_dist,9999,set,14998,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501413,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501413,1,eye_dist,800,set,1200,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501414,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501414,1,eye_dist,630,set,945,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501415,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501415,1,eye_dist,950,set,1425,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501416,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501416,1,eye_dist,700,set,1050,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501417,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501417,1,eye_dist,600,set,900,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501418,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501418,1,eye_dist,600,set,900,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501419,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501419,1,eye_dist,700,set,1050,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501420,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501420,1,eye_dist,950,set,1425,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501421,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501421,1,eye_dist,1000,set,1500,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501422,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501422,1,eye_dist,1200,set,1800,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501425,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501425,1,eye_dist,950,set,1425,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501426,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501426,1,eye_dist,1000,set,1500,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501600,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501600,1,eye_dist,800,set,1200,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501602,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501603,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501603,1,eye_dist,800,set,1200,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501700,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501700,1,eye_dist,3000,set,4500,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501701,1,ear_dist,0.1,set,50,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32501701,1,eye_dist,1000,set,1500,PCA LIGHT CAVALRY (LC)
+NpcThinkParam,32600000,1,ear_dist,0.1,set,50,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600000,1,eye_dist,500,set,750,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600000,1,TeamAttackEffectivity,70,set,0,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600001,1,ear_dist,0.1,set,50,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600001,1,eye_dist,500,set,750,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600001,1,TeamAttackEffectivity,70,set,0,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600100,1,ear_dist,0.1,set,50,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600100,1,eye_dist,500,set,750,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600100,1,TeamAttackEffectivity,70,set,0,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600101,1,ear_dist,0.1,set,50,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600101,1,eye_dist,500,set,750,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600101,1,TeamAttackEffectivity,70,set,0,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600300,1,ear_dist,0.1,set,50,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600300,1,eye_dist,500,set,750,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600300,1,TeamAttackEffectivity,70,set,0,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600301,1,ear_dist,0.1,set,50,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600301,1,eye_dist,500,set,750,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32600301,1,TeamAttackEffectivity,70,set,0,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601000,1,ear_dist,0.1,set,50,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601000,1,eye_dist,500,set,750,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601000,1,TeamAttackEffectivity,70,set,0,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601002,1,ear_dist,0.1,set,50,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601002,1,eye_dist,500,set,750,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601002,1,TeamAttackEffectivity,70,set,0,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601100,1,ear_dist,0.1,set,50,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601100,1,eye_dist,3000,set,4500,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601100,1,TeamAttackEffectivity,70,set,0,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601101,1,ear_dist,0.1,set,50,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601101,1,eye_dist,3000,set,4500,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601101,1,TeamAttackEffectivity,70,set,0,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601200,1,ear_dist,0.1,set,50,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601200,1,eye_dist,500,set,750,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601200,1,TeamAttackEffectivity,70,set,0,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601300,1,ear_dist,0.1,set,50,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601300,1,eye_dist,500,set,750,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601300,1,TeamAttackEffectivity,70,set,0,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601301,1,ear_dist,0.1,set,50,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,32601301,1,TeamAttackEffectivity,70,set,0,PCA HEAVY CAVALRY (HC)
+NpcThinkParam,33000000,1,ear_dist,0.1,set,50,Ghost MT
+NpcThinkParam,33000000,1,eye_dist,5000,set,7500,Ghost MT
+NpcThinkParam,33000100,1,ear_dist,0.1,set,50,Ghost MT
+NpcThinkParam,33000100,1,eye_dist,450,set,675,Ghost MT
+NpcThinkParam,33000200,1,ear_dist,0.1,set,50,Ghost MT
+NpcThinkParam,33000200,1,eye_dist,5000,set,7500,Ghost MT
+NpcThinkParam,33001000,1,ear_dist,0.1,set,50,Ghost MT
+NpcThinkParam,33001000,1,eye_dist,700,set,1050,Ghost MT
+NpcThinkParam,33001001,1,ear_dist,0.1,set,50,Ghost MT
+NpcThinkParam,33001003,1,ear_dist,0.1,set,50,Ghost MT
+NpcThinkParam,33001003,1,eye_dist,1500,set,2250,Ghost MT
+NpcThinkParam,33001005,1,ear_dist,0.1,set,50,Ghost MT
+NpcThinkParam,33001006,1,ear_dist,0.1,set,50,Ghost MT
+NpcThinkParam,33001006,1,eye_dist,1500,set,2250,Ghost MT
+NpcThinkParam,33001007,1,ear_dist,0.1,set,50,Ghost MT
+NpcThinkParam,33001007,1,eye_dist,5000,set,7500,Ghost MT
+NpcThinkParam,33001008,1,ear_dist,0.1,set,50,Ghost MT
+NpcThinkParam,33001008,1,eye_dist,5000,set,7500,Ghost MT
+NpcThinkParam,33001100,1,ear_dist,0.1,set,50,Ghost MT
+NpcThinkParam,33001100,1,eye_dist,450,set,675,Ghost MT
+NpcThinkParam,33001200,1,ear_dist,0.1,set,50,Ghost MT
+NpcThinkParam,33001200,1,eye_dist,5000,set,7500,Ghost MT
+NpcThinkParam,34000000,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000000,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000000,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000001,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000001,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000001,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000002,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000002,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000002,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000003,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000003,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000003,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000004,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000004,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000004,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000005,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000005,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000005,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000100,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000100,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000100,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000101,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000101,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000101,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000102,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000102,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000102,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000103,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000103,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000103,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000104,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000104,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000104,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000105,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000105,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000105,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000200,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000200,1,eye_dist,600,set,900,BAWS Tetrapod MT
+NpcThinkParam,34000200,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000201,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000201,1,eye_dist,600,set,900,BAWS Tetrapod MT
+NpcThinkParam,34000201,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000202,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000202,1,eye_dist,600,set,900,BAWS Tetrapod MT
+NpcThinkParam,34000202,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000203,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000203,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000300,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000300,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000300,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000301,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000301,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000301,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000302,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000302,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000302,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000303,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000303,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000303,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000304,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000304,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000304,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34000305,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34000305,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34000305,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001000,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001000,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34001000,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001001,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001001,1,eye_dist,500,set,750,BAWS Tetrapod MT
+NpcThinkParam,34001001,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001020,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001020,1,eye_dist,400,set,600,BAWS Tetrapod MT
+NpcThinkParam,34001020,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001023,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001023,1,eye_dist,250,set,375,BAWS Tetrapod MT
+NpcThinkParam,34001023,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001025,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001025,1,eye_dist,200,set,300,BAWS Tetrapod MT
+NpcThinkParam,34001025,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001027,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001027,1,eye_dist,250,set,375,BAWS Tetrapod MT
+NpcThinkParam,34001027,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001029,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001029,1,eye_dist,450,set,675,BAWS Tetrapod MT
+NpcThinkParam,34001029,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001031,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001031,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001105,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001105,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001107,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001107,1,eye_dist,450,set,675,BAWS Tetrapod MT
+NpcThinkParam,34001107,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001108,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001108,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001109,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001109,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001200,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001200,1,eye_dist,450,set,675,BAWS Tetrapod MT
+NpcThinkParam,34001200,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001201,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001201,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001202,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001203,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001203,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001204,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001204,1,eye_dist,400,set,600,BAWS Tetrapod MT
+NpcThinkParam,34001204,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001206,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001206,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001208,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001208,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001209,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001209,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001300,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001304,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001304,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001305,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001305,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001800,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001800,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001801,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001801,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001802,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001802,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34001803,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34001803,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34004000,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34004000,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,34004100,1,ear_dist,0.1,set,50,BAWS Tetrapod MT
+NpcThinkParam,34004100,1,TeamAttackEffectivity,70,set,0,BAWS Tetrapod MT
+NpcThinkParam,35000000,1,eye_dist,500,set,750,Institute MT
+NpcThinkParam,35000000,1,TeamAttackEffectivity,70,set,0,Institute MT
+NpcThinkParam,35000100,1,eye_dist,500,set,750,Institute MT
+NpcThinkParam,35000100,1,TeamAttackEffectivity,70,set,0,Institute MT
+NpcThinkParam,35000200,1,eye_dist,500,set,750,Institute MT
+NpcThinkParam,35000200,1,TeamAttackEffectivity,70,set,0,Institute MT
+NpcThinkParam,35001002,1,eye_dist,500,set,750,Institute MT
+NpcThinkParam,35001002,1,TeamAttackEffectivity,70,set,0,Institute MT
+NpcThinkParam,35001004,1,eye_dist,800,set,1200,Institute MT
+NpcThinkParam,35001004,1,TeamAttackEffectivity,70,set,0,Institute MT
+NpcThinkParam,35001006,1,eye_dist,500,set,750,Institute MT
+NpcThinkParam,35001006,1,TeamAttackEffectivity,70,set,0,Institute MT
+NpcThinkParam,35001200,1,eye_dist,800,set,1200,Institute MT
+NpcThinkParam,35001200,1,TeamAttackEffectivity,70,set,0,Institute MT
+NpcThinkParam,35001201,1,eye_dist,800,set,1200,Institute MT
+NpcThinkParam,35001201,1,TeamAttackEffectivity,70,set,0,Institute MT
+NpcThinkParam,35001202,1,eye_dist,600,set,900,Institute MT
+NpcThinkParam,35001202,1,TeamAttackEffectivity,70,set,0,Institute MT
+NpcThinkParam,36000000,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36000000,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36000000,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36000100,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36000100,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36000100,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36000190,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36000190,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36000200,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36000200,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36000200,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36000290,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36000290,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36000300,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36000300,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36000300,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001000,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001000,1,eye_dist,350,set,525,RaD Spider MT
+NpcThinkParam,36001000,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001001,1,eye_dist,350,set,525,RaD Spider MT
+NpcThinkParam,36001001,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001002,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001002,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001002,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001003,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001003,1,eye_dist,350,set,525,RaD Spider MT
+NpcThinkParam,36001003,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001004,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001004,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001004,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001005,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001005,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001005,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001007,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001007,1,eye_dist,200,set,300,RaD Spider MT
+NpcThinkParam,36001007,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001009,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001009,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001009,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001010,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001010,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001011,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001011,1,eye_dist,250,set,375,RaD Spider MT
+NpcThinkParam,36001011,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001012,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001013,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001013,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001013,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001014,1,eye_dist,350,set,525,RaD Spider MT
+NpcThinkParam,36001014,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001015,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001015,1,eye_dist,350,set,525,RaD Spider MT
+NpcThinkParam,36001015,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001016,1,eye_dist,350,set,525,RaD Spider MT
+NpcThinkParam,36001016,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001017,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001017,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001018,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001018,1,eye_dist,350,set,525,RaD Spider MT
+NpcThinkParam,36001018,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001019,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001019,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001020,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001020,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001020,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001100,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001100,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001100,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001101,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001101,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001101,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001102,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001102,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001102,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001103,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001103,1,eye_dist,200,set,300,RaD Spider MT
+NpcThinkParam,36001103,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001104,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001104,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001104,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001105,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001105,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001106,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001106,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001107,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001107,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001108,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001108,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001109,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001109,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001109,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001200,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001200,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001201,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001201,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001202,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001202,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001203,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001203,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001204,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001204,1,eye_dist,275,set,412,RaD Spider MT
+NpcThinkParam,36001204,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001205,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001205,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001208,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001208,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001209,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001209,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001209,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001210,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001210,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001211,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001211,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001212,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001212,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001212,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001213,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001213,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001214,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001214,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001215,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001215,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001216,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001216,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001290,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001290,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001291,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001291,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001300,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001300,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001300,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001301,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001301,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001302,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001302,1,eye_dist,450,set,675,RaD Spider MT
+NpcThinkParam,36001302,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,36001303,1,ear_dist,0.1,set,50,RaD Spider MT
+NpcThinkParam,36001303,1,TeamAttackEffectivity,70,set,0,RaD Spider MT
+NpcThinkParam,37000000,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37000000,1,eye_dist,450,set,675,PCA Drone MT
+NpcThinkParam,37000000,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37000100,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37000100,1,eye_dist,450,set,675,PCA Drone MT
+NpcThinkParam,37000100,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37000200,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37000200,1,eye_dist,450,set,675,PCA Drone MT
+NpcThinkParam,37000200,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37000300,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37000300,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001000,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001000,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001000,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001001,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001001,1,eye_dist,345,set,518,PCA Drone MT
+NpcThinkParam,37001001,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001002,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001002,1,eye_dist,390,set,585,PCA Drone MT
+NpcThinkParam,37001002,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001003,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001003,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001003,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001004,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001004,1,eye_dist,400,set,600,PCA Drone MT
+NpcThinkParam,37001004,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001005,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001005,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001006,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001006,1,eye_dist,200,set,300,PCA Drone MT
+NpcThinkParam,37001006,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001010,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001010,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001010,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001020,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001020,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001020,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001030,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001030,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001030,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001031,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001031,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001031,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001032,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001032,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001032,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001040,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001040,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001040,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001050,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001050,1,eye_dist,450,set,675,PCA Drone MT
+NpcThinkParam,37001050,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001051,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001051,1,eye_dist,450,set,675,PCA Drone MT
+NpcThinkParam,37001051,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001090,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001090,1,eye_dist,450,set,675,PCA Drone MT
+NpcThinkParam,37001090,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001100,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001100,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001100,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001101,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001101,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001101,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001102,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001102,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001104,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001104,1,eye_dist,300,set,450,PCA Drone MT
+NpcThinkParam,37001104,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001105,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001105,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001105,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001106,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001106,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001106,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001107,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001107,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001107,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001108,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001108,1,eye_dist,300,set,450,PCA Drone MT
+NpcThinkParam,37001108,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001110,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001110,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001110,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001120,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001120,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001120,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001121,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001121,1,eye_dist,250,set,375,PCA Drone MT
+NpcThinkParam,37001121,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001130,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001130,1,eye_dist,500,set,750,PCA Drone MT
+NpcThinkParam,37001130,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001131,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001131,1,eye_dist,500,set,750,PCA Drone MT
+NpcThinkParam,37001131,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001132,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001132,1,eye_dist,500,set,750,PCA Drone MT
+NpcThinkParam,37001132,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001190,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001190,1,eye_dist,450,set,675,PCA Drone MT
+NpcThinkParam,37001190,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001200,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001200,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001201,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001201,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001202,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001202,1,eye_dist,450,set,675,PCA Drone MT
+NpcThinkParam,37001202,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001203,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001203,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001204,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001204,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001205,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001205,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001206,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001206,1,eye_dist,400,set,600,PCA Drone MT
+NpcThinkParam,37001206,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001207,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001207,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001208,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001208,1,eye_dist,400,set,600,PCA Drone MT
+NpcThinkParam,37001208,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001210,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001210,1,eye_dist,450,set,675,PCA Drone MT
+NpcThinkParam,37001210,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001220,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001220,1,eye_dist,450,set,675,PCA Drone MT
+NpcThinkParam,37001220,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001230,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001230,1,eye_dist,400,set,600,PCA Drone MT
+NpcThinkParam,37001230,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001240,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001240,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001290,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001290,1,eye_dist,450,set,675,PCA Drone MT
+NpcThinkParam,37001290,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001300,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001300,1,eye_dist,500,set,750,PCA Drone MT
+NpcThinkParam,37001300,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001301,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001301,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001302,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001302,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,37001303,1,ear_dist,0.1,set,50,PCA Drone MT
+NpcThinkParam,37001303,1,eye_dist,300,set,450,PCA Drone MT
+NpcThinkParam,37001303,1,TeamAttackEffectivity,70,set,0,PCA Drone MT
+NpcThinkParam,40000100,1,TeamAttackEffectivity,70,set,0,PCA SP CATAPHRACT
+NpcThinkParam,41000000,1,TeamAttackEffectivity,70,set,0,PCA SP BALTEUS
+NpcThinkParam,41000100,1,TeamAttackEffectivity,70,set,0,PCA SP BALTEUS
+NpcThinkParam,41000200,1,TeamAttackEffectivity,70,set,0,PCA SP BALTEUS
+NpcThinkParam,41500000,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41500000,1,eye_dist,450,set,675,TOYBOX MT
+NpcThinkParam,41500000,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41500001,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41500001,1,eye_dist,450,set,675,TOYBOX MT
+NpcThinkParam,41500001,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41500100,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41500100,1,eye_dist,450,set,675,TOYBOX MT
+NpcThinkParam,41500100,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41500101,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41500101,1,eye_dist,450,set,675,TOYBOX MT
+NpcThinkParam,41500101,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41500102,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41500102,1,eye_dist,450,set,675,TOYBOX MT
+NpcThinkParam,41500102,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41500103,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41500103,1,eye_dist,450,set,675,TOYBOX MT
+NpcThinkParam,41500103,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41500200,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41500200,1,eye_dist,600,set,900,TOYBOX MT
+NpcThinkParam,41500200,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41500500,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41500500,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41501000,1,eye_dist,10,set,15,TOYBOX MT
+NpcThinkParam,41501000,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41501001,1,eye_dist,10,set,15,TOYBOX MT
+NpcThinkParam,41501001,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41501002,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41501002,1,eye_dist,450,set,675,TOYBOX MT
+NpcThinkParam,41501002,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41501003,1,eye_dist,10,set,15,TOYBOX MT
+NpcThinkParam,41501003,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41501004,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41501004,1,eye_dist,450,set,675,TOYBOX MT
+NpcThinkParam,41501004,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41501005,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41501005,1,eye_dist,300,set,450,TOYBOX MT
+NpcThinkParam,41501005,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41501006,1,eye_dist,10,set,15,TOYBOX MT
+NpcThinkParam,41501006,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41501007,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41501007,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41501008,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41501008,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41501009,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41501009,1,eye_dist,450,set,675,TOYBOX MT
+NpcThinkParam,41501009,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,41501010,1,ear_dist,0.1,set,50,TOYBOX MT
+NpcThinkParam,41501010,1,eye_dist,450,set,675,TOYBOX MT
+NpcThinkParam,41501010,1,TeamAttackEffectivity,70,set,0,TOYBOX MT
+NpcThinkParam,42000000,1,TeamAttackEffectivity,70,set,0,IB-07: SOL 644 / Ayre
+NpcThinkParam,42010000,1,TeamAttackEffectivity,70,set,0,ALLMIND (IB-07: SOL 644)
+NpcThinkParam,42100000,1,TeamAttackEffectivity,70,set,0,IB-07: SOL 644 / Ayre (Clone)
+NpcThinkParam,42500000,1,TeamAttackEffectivity,70,set,0,IB-01: CEL 240 (Ibis)
+NpcThinkParam,42600000,1,TeamAttackEffectivity,70,set,0,IB-01: CEL 240 (Ibis) Drones
+NpcThinkParam,50000000,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50000000,1,eye_dist,450,set,675,Helicopter Drone
+NpcThinkParam,50000001,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50000001,1,eye_dist,450,set,675,Helicopter Drone
+NpcThinkParam,50000200,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50000200,1,eye_dist,450,set,675,Helicopter Drone
+NpcThinkParam,50000201,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50000201,1,eye_dist,450,set,675,Helicopter Drone
+NpcThinkParam,50001000,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50001001,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50001001,1,eye_dist,250,set,375,Helicopter Drone
+NpcThinkParam,50001002,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50001002,1,eye_dist,300,set,450,Helicopter Drone
+NpcThinkParam,50001003,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50001003,1,eye_dist,350,set,525,Helicopter Drone
+NpcThinkParam,50001004,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50001004,1,eye_dist,150,set,225,Helicopter Drone
+NpcThinkParam,50001011,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50001011,1,eye_dist,350,set,525,Helicopter Drone
+NpcThinkParam,50001015,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50001015,1,eye_dist,350,set,525,Helicopter Drone
+NpcThinkParam,50001018,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50001018,1,eye_dist,450,set,675,Helicopter Drone
+NpcThinkParam,50001020,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50001020,1,eye_dist,450,set,675,Helicopter Drone
+NpcThinkParam,50001200,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50001200,1,eye_dist,350,set,525,Helicopter Drone
+NpcThinkParam,50001205,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50001205,1,eye_dist,450,set,675,Helicopter Drone
+NpcThinkParam,50001800,1,ear_dist,0.1,set,50,Helicopter Drone
+NpcThinkParam,50001800,1,eye_dist,450,set,675,Helicopter Drone
+NpcThinkParam,50100000,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50100000,1,eye_dist,450,set,675,Repair Drone
+NpcThinkParam,50100001,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50100001,1,eye_dist,450,set,675,Repair Drone
+NpcThinkParam,50100100,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50100100,1,eye_dist,450,set,675,Repair Drone
+NpcThinkParam,50100101,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50100101,1,eye_dist,450,set,675,Repair Drone
+NpcThinkParam,50100200,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50100200,1,eye_dist,450,set,675,Repair Drone
+NpcThinkParam,50100201,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50100201,1,eye_dist,450,set,675,Repair Drone
+NpcThinkParam,50100300,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50100300,1,eye_dist,450,set,675,Repair Drone
+NpcThinkParam,50100301,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50100301,1,eye_dist,450,set,675,Repair Drone
+NpcThinkParam,50101001,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50101001,1,eye_dist,150,set,225,Repair Drone
+NpcThinkParam,50101002,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50101002,1,eye_dist,450,set,675,Repair Drone
+NpcThinkParam,50101004,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50101004,1,eye_dist,450,set,675,Repair Drone
+NpcThinkParam,50101200,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50101200,1,eye_dist,350,set,525,Repair Drone
+NpcThinkParam,50101201,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50101201,1,eye_dist,150,set,225,Repair Drone
+NpcThinkParam,50101202,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50101202,1,eye_dist,150,set,225,Repair Drone
+NpcThinkParam,50101203,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50101203,1,eye_dist,350,set,525,Repair Drone
+NpcThinkParam,50101204,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50101204,1,eye_dist,200,set,300,Repair Drone
+NpcThinkParam,50101210,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50101210,1,eye_dist,450,set,675,Repair Drone
+NpcThinkParam,50101220,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50101220,1,eye_dist,450,set,675,Repair Drone
+NpcThinkParam,50101300,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50101300,1,eye_dist,150,set,225,Repair Drone
+NpcThinkParam,50101304,1,ear_dist,0.1,set,50,Repair Drone
+NpcThinkParam,50101304,1,eye_dist,150,set,225,Repair Drone
+NpcThinkParam,51000000,1,ear_dist,0.1,set,50,Transport Helicopter
+NpcThinkParam,51000000,1,TeamAttackEffectivity,70,set,0,Transport Helicopter
+NpcThinkParam,51000100,1,ear_dist,0.1,set,50,Transport Helicopter
+NpcThinkParam,51000100,1,eye_dist,250,set,375,Transport Helicopter
+NpcThinkParam,51000100,1,TeamAttackEffectivity,70,set,0,Transport Helicopter
+NpcThinkParam,51000101,1,ear_dist,0.1,set,50,Transport Helicopter
+NpcThinkParam,51000101,1,TeamAttackEffectivity,70,set,0,Transport Helicopter
+NpcThinkParam,51000102,1,ear_dist,0.1,set,50,Transport Helicopter
+NpcThinkParam,51000102,1,TeamAttackEffectivity,70,set,0,Transport Helicopter
+NpcThinkParam,51000103,1,ear_dist,0.1,set,50,Transport Helicopter
+NpcThinkParam,51000103,1,eye_dist,300,set,450,Transport Helicopter
+NpcThinkParam,51000103,1,TeamAttackEffectivity,70,set,0,Transport Helicopter
+NpcThinkParam,51001000,1,ear_dist,0.1,set,50,Transport Helicopter
+NpcThinkParam,51001000,1,eye_dist,250,set,375,Transport Helicopter
+NpcThinkParam,51001000,1,TeamAttackEffectivity,70,set,0,Transport Helicopter
+NpcThinkParam,51001001,1,ear_dist,0.1,set,50,Transport Helicopter
+NpcThinkParam,51001001,1,eye_dist,250,set,375,Transport Helicopter
+NpcThinkParam,51001001,1,TeamAttackEffectivity,70,set,0,Transport Helicopter
+NpcThinkParam,51001002,1,TeamAttackEffectivity,70,set,0,Transport Helicopter
+NpcThinkParam,51001003,1,ear_dist,0.1,set,50,Transport Helicopter
+NpcThinkParam,51001003,1,TeamAttackEffectivity,70,set,0,Transport Helicopter
+NpcThinkParam,51001004,1,TeamAttackEffectivity,70,set,0,Transport Helicopter
+NpcThinkParam,51001105,1,TeamAttackEffectivity,70,set,0,Transport Helicopter
+NpcThinkParam,51010000,1,ear_dist,0.1,set,50,Transport Helicopter
+NpcThinkParam,51010000,1,eye_dist,250,set,375,Transport Helicopter
+NpcThinkParam,51010000,1,TeamAttackEffectivity,70,set,0,Transport Helicopter
+NpcThinkParam,51011000,1,ear_dist,0.1,set,50,Transport Helicopter Gatling Gun
+NpcThinkParam,51011000,1,TeamAttackEffectivity,70,set,0,Transport Helicopter Gatling Gun
+NpcThinkParam,51011001,1,ear_dist,0.1,set,50,Transport Helicopter Gatling Gun
+NpcThinkParam,51011001,1,eye_dist,400,set,600,Transport Helicopter Gatling Gun
+NpcThinkParam,51011001,1,TeamAttackEffectivity,50,set,0,Transport Helicopter Gatling Gun
+NpcThinkParam,51011002,1,ear_dist,0.1,set,50,Transport Helicopter Gatling Gun
+NpcThinkParam,51011002,1,eye_dist,300,set,450,Transport Helicopter Gatling Gun
+NpcThinkParam,51011002,1,TeamAttackEffectivity,70,set,0,Transport Helicopter Gatling Gun
+NpcThinkParam,51200000,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51200010,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51200010,1,eye_dist,600,set,900,Quadcopter Drone
+NpcThinkParam,51200011,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51200011,1,eye_dist,600,set,900,Quadcopter Drone
+NpcThinkParam,51200012,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51200012,1,eye_dist,600,set,900,Quadcopter Drone
+NpcThinkParam,51200013,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51200013,1,eye_dist,600,set,900,Quadcopter Drone
+NpcThinkParam,51200900,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201101,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201101,1,eye_dist,400,set,600,Quadcopter Drone
+NpcThinkParam,51201102,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201104,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201104,1,eye_dist,600,set,900,Quadcopter Drone
+NpcThinkParam,51201105,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201105,1,eye_dist,600,set,900,Quadcopter Drone
+NpcThinkParam,51201108,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201109,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201109,1,eye_dist,500,set,750,Quadcopter Drone
+NpcThinkParam,51201110,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201110,1,eye_dist,155,set,232,Quadcopter Drone
+NpcThinkParam,51201111,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201111,1,eye_dist,600,set,900,Quadcopter Drone
+NpcThinkParam,51201112,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201112,1,eye_dist,500,set,750,Quadcopter Drone
+NpcThinkParam,51201113,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201113,1,eye_dist,500,set,750,Quadcopter Drone
+NpcThinkParam,51201114,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201114,1,eye_dist,500,set,750,Quadcopter Drone
+NpcThinkParam,51201115,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201116,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201117,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201117,1,eye_dist,600,set,900,Quadcopter Drone
+NpcThinkParam,51201119,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201119,1,eye_dist,400,set,600,Quadcopter Drone
+NpcThinkParam,51201120,1,ear_dist,0.1,set,50,Quadcopter Drone
+NpcThinkParam,51201120,1,eye_dist,400,set,600,Quadcopter Drone
+NpcThinkParam,51500000,1,ear_dist,0.1,set,50,Helicopter
+NpcThinkParam,51500000,1,eye_dist,450,set,675,Helicopter
+NpcThinkParam,51500001,1,ear_dist,0.1,set,50,Helicopter
+NpcThinkParam,51500001,1,eye_dist,450,set,675,Helicopter
+NpcThinkParam,51500200,1,ear_dist,0.1,set,50,Helicopter
+NpcThinkParam,51500200,1,eye_dist,450,set,675,Helicopter
+NpcThinkParam,51500201,1,ear_dist,0.1,set,50,Helicopter
+NpcThinkParam,51500201,1,eye_dist,450,set,675,Helicopter
+NpcThinkParam,51501001,1,ear_dist,0.1,set,50,Helicopter
+NpcThinkParam,51501001,1,eye_dist,250,set,375,Helicopter
+NpcThinkParam,51501002,1,ear_dist,0.1,set,50,Helicopter
+NpcThinkParam,51501002,1,eye_dist,300,set,450,Helicopter
+NpcThinkParam,51501003,1,ear_dist,0.1,set,50,Helicopter
+NpcThinkParam,51501003,1,eye_dist,450,set,675,Helicopter
+NpcThinkParam,51501004,1,ear_dist,0.1,set,50,Helicopter
+NpcThinkParam,51501004,1,eye_dist,450,set,675,Helicopter
+NpcThinkParam,51501013,1,ear_dist,0.1,set,50,Helicopter
+NpcThinkParam,51501013,1,eye_dist,150,set,225,Helicopter
+NpcThinkParam,51501017,1,ear_dist,0.1,set,50,Helicopter
+NpcThinkParam,51501017,1,eye_dist,400,set,600,Helicopter
+NpcThinkParam,51501018,1,ear_dist,0.1,set,50,Helicopter
+NpcThinkParam,51501021,1,ear_dist,0.1,set,50,Helicopter
+NpcThinkParam,51501021,1,eye_dist,300,set,450,Helicopter
+NpcThinkParam,51501100,1,ear_dist,0.1,set,50,Helicopter
+NpcThinkParam,51501100,1,eye_dist,250,set,375,Helicopter
+NpcThinkParam,52000000,1,ear_dist,0.1,set,50,Artillery Vehicle
+NpcThinkParam,52000000,1,eye_dist,450,set,675,Artillery Vehicle
+NpcThinkParam,52001001,1,ear_dist,0.1,set,50,Artillery Vehicle
+NpcThinkParam,52001001,1,eye_dist,400,set,600,Artillery Vehicle
+NpcThinkParam,52001099,1,ear_dist,0.1,set,50,Artillery Vehicle
+NpcThinkParam,52001099,1,eye_dist,400,set,600,Artillery Vehicle
+NpcThinkParam,52500000,1,TeamAttackEffectivity,70,set,0,HELIANTHUS Wheel
+NpcThinkParam,52501000,1,TeamAttackEffectivity,70,set,0,HELIANTHUS Wheel
+NpcThinkParam,52501001,1,TeamAttackEffectivity,70,set,0,HELIANTHUS Wheel
+NpcThinkParam,53000000,1,eye_dist,500,set,750,Suicide Squid Drone
+NpcThinkParam,53000000,1,TeamAttackEffectivity,70,set,0,Suicide Squid Drone
+NpcThinkParam,53000999,1,TeamAttackEffectivity,70,set,0,Suicide Squid Drone
+NpcThinkParam,53001000,1,TeamAttackEffectivity,70,set,0,Suicide Squid Drone
+NpcThinkParam,53001001,1,TeamAttackEffectivity,40,set,0,Suicide Squid Drone
+NpcThinkParam,53001002,1,eye_dist,400,set,600,Suicide Squid Drone
+NpcThinkParam,53001002,1,TeamAttackEffectivity,70,set,0,Suicide Squid Drone
+NpcThinkParam,53001003,1,TeamAttackEffectivity,70,set,0,Suicide Squid Drone
+NpcThinkParam,53001004,1,TeamAttackEffectivity,70,set,0,Suicide Squid Drone
+NpcThinkParam,53001005,1,eye_dist,300,set,450,Suicide Squid Drone
+NpcThinkParam,53001005,1,TeamAttackEffectivity,70,set,0,Suicide Squid Drone
+NpcThinkParam,53001006,1,eye_dist,300,set,450,Suicide Squid Drone
+NpcThinkParam,53001006,1,TeamAttackEffectivity,70,set,0,Suicide Squid Drone
+NpcThinkParam,53001007,1,eye_dist,300,set,450,Suicide Squid Drone
+NpcThinkParam,53001007,1,TeamAttackEffectivity,70,set,0,Suicide Squid Drone
+NpcThinkParam,53001008,1,TeamAttackEffectivity,70,set,0,Suicide Squid Drone
+NpcThinkParam,53001009,1,TeamAttackEffectivity,70,set,0,
+NpcThinkParam,53001900,1,TeamAttackEffectivity,70,set,0,Suicide Squid Drone
+NpcThinkParam,55000000,1,eye_dist,450,set,675,Coral Mealworm
+NpcThinkParam,55000000,1,TeamAttackEffectivity,25,set,0,Coral Mealworm
+NpcThinkParam,55001000,1,eye_dist,10,set,15,Coral Mealworm
+NpcThinkParam,55001000,1,TeamAttackEffectivity,10,set,0,Coral Mealworm
+NpcThinkParam,55001001,1,eye_dist,10,set,15,Coral Mealworm
+NpcThinkParam,55001001,1,TeamAttackEffectivity,10,set,0,Coral Mealworm
+NpcThinkParam,55001002,1,eye_dist,70,set,105,Coral Mealworm
+NpcThinkParam,55001002,1,TeamAttackEffectivity,10,set,0,Coral Mealworm
+NpcThinkParam,55001003,1,TeamAttackEffectivity,10,set,0,Coral Mealworm
+NpcThinkParam,55001010,1,eye_dist,10,set,15,Coral Mealworm
+NpcThinkParam,55001010,1,TeamAttackEffectivity,10,set,0,Coral Mealworm
+NpcThinkParam,60500000,1,TeamAttackEffectivity,70,set,0,PCA Heavy Combat Helicopter
+NpcThinkParam,60500100,1,TeamAttackEffectivity,70,set,0,PCA Heavy Combat Helicopter
+NpcThinkParam,60501000,1,TeamAttackEffectivity,70,set,0,PCA Heavy Combat Helicopter
+NpcThinkParam,60501010,1,TeamAttackEffectivity,70,set,0,PCA Heavy Combat Helicopter
+NpcThinkParam,60501100,1,TeamAttackEffectivity,70,set,0,PCA Heavy Combat Helicopter
+NpcThinkParam,61000000,1,TeamAttackEffectivity,70,set,0,SEA SPIDER
+NpcThinkParam,61000099,1,TeamAttackEffectivity,70,set,0,SEA SPIDER
+NpcThinkParam,61010000,1,TeamAttackEffectivity,70,set,0,SEA SPIDER (Turret)
+NpcThinkParam,61010099,1,TeamAttackEffectivity,70,set,0,SEA SPIDER (Turret)
+NpcThinkParam,62500000,1,TeamAttackEffectivity,70,set,0,ICE WORM
+NpcThinkParam,62501000,1,TeamAttackEffectivity,70,set,0,ICE WORM
+NpcThinkParam,72300000,1,ear_dist,0.1,set,50,Artillery - Shielded Cannon
+NpcThinkParam,72300001,1,ear_dist,0.1,set,50,Artillery - Shielded Cannon
+NpcThinkParam,72301003,1,ear_dist,0.1,set,50,Artillery - Shielded Cannon
+NpcThinkParam,72301003,1,eye_dist,460,set,690,Artillery - Shielded Cannon
+NpcThinkParam,72301005,1,ear_dist,0.1,set,50,Artillery - Shielded Cannon
+NpcThinkParam,72301005,1,eye_dist,300,set,450,Artillery - Shielded Cannon
+NpcThinkParam,72301006,1,ear_dist,0.1,set,50,Artillery - Shielded Cannon
+NpcThinkParam,72301006,1,eye_dist,200,set,300,Artillery - Shielded Cannon
+NpcThinkParam,72301008,1,ear_dist,0.1,set,50,Artillery - Shielded Cannon
+NpcThinkParam,72301009,1,ear_dist,0.1,set,50,Artillery - Shielded Cannon
+NpcThinkParam,72301010,1,ear_dist,0.1,set,50,Artillery - Shielded Cannon
+NpcThinkParam,72309000,1,ear_dist,0.1,set,50,Artillery - Shielded Cannon
+NpcThinkParam,72309000,1,eye_dist,100,set,300,Artillery - Shielded Cannon
+NpcThinkParam,72400000,1,ear_dist,0.1,set,50,Artillery - Cannon
+NpcThinkParam,72400001,1,ear_dist,0.1,set,50,Artillery - Cannon
+NpcThinkParam,72401001,1,ear_dist,0.1,set,50,Artillery - Cannon
+NpcThinkParam,72401002,1,ear_dist,0.1,set,50,Artillery - Cannon
+NpcThinkParam,72401003,1,ear_dist,0.1,set,50,Artillery - Cannon
+NpcThinkParam,72401004,1,ear_dist,0.1,set,50,Artillery - Cannon
+NpcThinkParam,72409000,1,ear_dist,0.1,set,50,Artillery - Cannon
+NpcThinkParam,72409000,1,eye_dist,100,set,300,Artillery - Cannon
+NpcThinkParam,72500000,1,ear_dist,0.1,set,50,Artillery - Four Gatling Guns
+NpcThinkParam,72500001,1,ear_dist,0.1,set,50,Artillery - Four Gatling Guns
+NpcThinkParam,72501000,1,ear_dist,0.1,set,50,Artillery - Four Gatling Guns
+NpcThinkParam,72501001,1,ear_dist,0.1,set,50,Artillery - Four Gatling Guns
+NpcThinkParam,72501005,1,ear_dist,0.1,set,50,Artillery - Four Gatling Guns
+NpcThinkParam,72501006,1,ear_dist,0.1,set,50,Artillery - Four Gatling Guns
+NpcThinkParam,72501007,1,ear_dist,0.1,set,50,Artillery - Four Gatling Guns
+NpcThinkParam,72501009,1,ear_dist,0.1,set,50,Artillery - Four Gatling Guns
+NpcThinkParam,72501013,1,ear_dist,0.1,set,50,Artillery - Four Gatling Guns
+NpcThinkParam,72501016,1,ear_dist,0.1,set,50,Artillery - Four Gatling Guns
+NpcThinkParam,72509000,1,ear_dist,0.1,set,50,Artillery - Four Gatling Guns
+NpcThinkParam,72509000,1,eye_dist,100,set,300,Artillery - Four Gatling Guns
+NpcThinkParam,72600000,1,ear_dist,0.1,set,50,Artillery - Angled Missile Array
+NpcThinkParam,72600001,1,ear_dist,0.1,set,50,Artillery - Angled Missile Array
+NpcThinkParam,72601001,1,ear_dist,0.1,set,50,Artillery - Angled Missile Array
+NpcThinkParam,72601004,1,ear_dist,0.1,set,50,Artillery - Angled Missile Array
+NpcThinkParam,72601005,1,ear_dist,0.1,set,50,Artillery - Angled Missile Array
+NpcThinkParam,72601006,1,ear_dist,0.1,set,50,Artillery - Angled Missile Array
+NpcThinkParam,72601007,1,ear_dist,0.1,set,50,Artillery - Angled Missile Array
+NpcThinkParam,72609000,1,ear_dist,0.1,set,50,Artillery - Angled Missile Array
+NpcThinkParam,72610000,1,ear_dist,0.1,set,50,Artillery - Vertical Missile Array
+NpcThinkParam,72610001,1,ear_dist,0.1,set,50,Artillery - Vertical Missile Array
+NpcThinkParam,72610100,1,ear_dist,0.1,set,50,Artillery - Vertical Missile Array
+NpcThinkParam,72611001,1,ear_dist,0.1,set,50,Artillery - Vertical Missile Array
+NpcThinkParam,72611003,1,ear_dist,0.1,set,50,Artillery - Vertical Missile Array
+NpcThinkParam,72611005,1,ear_dist,0.1,set,50,Artillery - Vertical Missile Array
+NpcThinkParam,72611008,1,ear_dist,0.1,set,50,Artillery - Vertical Missile Array
+NpcThinkParam,72611009,1,ear_dist,0.1,set,50,Artillery - Vertical Missile Array
+NpcThinkParam,72611010,1,ear_dist,0.1,set,50,Artillery - Vertical Missile Array
+NpcThinkParam,72611011,1,ear_dist,0.1,set,50,Artillery - Vertical Missile Array
+NpcThinkParam,72611012,1,ear_dist,0.1,set,50,Artillery - Vertical Missile Array
+NpcThinkParam,72619000,1,ear_dist,0.1,set,50,Artillery - Vertical Missile Array
+NpcThinkParam,72620000,1,ear_dist,0.1,set,50,Artillery - Frontal Missile Array
+NpcThinkParam,72620001,1,ear_dist,0.1,set,50,Artillery - Frontal Missile Array
+NpcThinkParam,72621000,1,ear_dist,0.1,set,50,Artillery - Frontal Missile Array
+NpcThinkParam,72629000,1,ear_dist,0.1,set,50,Artillery - Frontal Missile Array
+NpcThinkParam,72700001,1,ear_dist,0.1,set,50,Artillery - Autocannon
+NpcThinkParam,72701004,1,ear_dist,0.1,set,50,Artillery - Autocannon
+NpcThinkParam,72701005,1,ear_dist,0.1,set,50,Artillery - Autocannon
+NpcThinkParam,72701006,1,ear_dist,0.1,set,50,Artillery - Autocannon
+NpcThinkParam,72800000,1,ear_dist,0.1,set,50,Artillery - Laser Cannon
+NpcThinkParam,72800001,1,ear_dist,0.1,set,50,Artillery - Laser Cannon
+NpcThinkParam,72801000,1,ear_dist,0.1,set,50,Artillery - Laser Cannon
+NpcThinkParam,72801001,1,ear_dist,0.1,set,50,Artillery - Laser Cannon
+NpcThinkParam,72809000,1,ear_dist,0.1,set,50,Artillery - Laser Cannon
+NpcThinkParam,72900000,1,ear_dist,0.1,set,50,Artillery - Watchpoint Delta
+NpcThinkParam,72900001,1,ear_dist,0.1,set,50,Artillery - Watchpoint Delta
+NpcThinkParam,72901001,1,ear_dist,0.1,set,50,Artillery - Watchpoint Delta
+NpcThinkParam,72901002,1,ear_dist,0.1,set,50,Artillery - Watchpoint Delta
+NpcThinkParam,72909000,1,ear_dist,0.1,set,50,Artillery - Watchpoint Delta
+NpcThinkParam,72909000,1,eye_dist,100,set,300,Artillery - Watchpoint Delta
+NpcThinkParam,73000000,1,ear_dist,0.1,set,50,Artillery - Pulse Gun
+NpcThinkParam,73000001,1,ear_dist,0.1,set,50,Artillery - Pulse Gun
+NpcThinkParam,73001000,1,ear_dist,0.1,set,50,Artillery - Pulse Gun
+NpcThinkParam,73001000,1,eye_dist,300,set,450,Artillery - Pulse Gun
+NpcThinkParam,73009000,1,ear_dist,0.1,set,50,Artillery - Pulse Gun
+NpcThinkParam,73009000,1,eye_dist,100,set,300,Artillery - Pulse Gun
+NpcThinkParam,73100000,1,ear_dist,0.1,set,50,Artillery - Plasma Gun
+NpcThinkParam,73100001,1,ear_dist,0.1,set,50,Artillery - Plasma Gun
+NpcThinkParam,73101000,1,ear_dist,0.1,set,50,Artillery - Plasma Gun
+NpcThinkParam,73109000,1,ear_dist,0.1,set,50,Artillery - Plasma Gun
+NpcThinkParam,73109000,1,eye_dist,100,set,300,Artillery - Plasma Gun
+NpcThinkParam,73200000,1,ear_dist,0.1,set,50,Artillery - Three-Barrelled Cannon
+NpcThinkParam,73200001,1,ear_dist,0.1,set,50,Artillery - Three-Barrelled Cannon
+NpcThinkParam,73201000,1,ear_dist,0.1,set,50,Artillery - Three-Barrelled Cannon
+NpcThinkParam,73201001,1,ear_dist,0.1,set,50,Artillery - Three-Barrelled Cannon
+NpcThinkParam,73201002,1,ear_dist,0.1,set,50,Artillery - Three-Barrelled Cannon
+NpcThinkParam,73209000,1,ear_dist,0.1,set,50,Artillery - Three-Barrelled Cannon
+NpcThinkParam,73209000,1,eye_dist,100,set,300,Artillery - Three-Barrelled Cannon
+NpcThinkParam,74100000,1,eye_dist,450,set,675,PCA Warship Drone
+NpcThinkParam,74100001,1,eye_dist,450,set,675,PCA Warship Drone
+NpcThinkParam,74100002,1,eye_dist,450,set,675,PCA Warship Drone
+NpcThinkParam,74100003,1,eye_dist,450,set,675,PCA Warship Drone
+NpcThinkParam,74101002,1,eye_dist,400,set,600,PCA Warship Drone
+NpcThinkParam,74101003,1,eye_dist,400,set,600,PCA Warship Drone
+NpcThinkParam,74101006,1,eye_dist,400,set,600,PCA Warship Drone
+NpcThinkParam,74101007,1,TeamAttackEffectivity,30,set,0,PCA Warship Drone
+NpcThinkParam,92030000,1,TeamAttackEffectivity,25,set,0,
+NpcThinkParam,92040000,1,TeamAttackEffectivity,25,set,0,
+NpcThinkParam,93500000,1,TeamAttackEffectivity,70,set,0,
+NpcThinkParam,93500001,1,TeamAttackEffectivity,70,set,0,
+NpcThinkParam,93500002,1,TeamAttackEffectivity,70,set,0,
+NpcThinkParam,93500010,1,TeamAttackEffectivity,70,set,0,
+NpcThinkParam,93500020,1,TeamAttackEffectivity,70,set,0,
+NpcThinkParam,93500100,1,TeamAttackEffectivity,70,set,0,
+NpcThinkParam,93500101,1,TeamAttackEffectivity,70,set,0,
+NpcThinkParam,93500200,1,TeamAttackEffectivity,70,set,0,
+NpcThinkParam,93500300,1,TeamAttackEffectivity,70,set,0,

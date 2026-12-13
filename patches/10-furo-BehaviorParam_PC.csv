@@ -1,0 +1,120 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+BehaviorParam_PC,110000000,1,numContinueShoot,1,set,3,BURST RIFLE - MA-J-200 RANSETSU-RF
+BehaviorParam_PC,110000000,1,reloadTimeSecond,0.7,set,1,BURST RIFLE - MA-J-200 RANSETSU-RF
+BehaviorParam_PC,110000000,1,shootInterval,0,set,0.06,BURST RIFLE - MA-J-200 RANSETSU-RF
+BehaviorParam_PC,110000000,1,variationId,10000,set,100001,BURST RIFLE - MA-J-200 RANSETSU-RF
+BehaviorParam_PC,110010000,1,recoilBlurAddVal,19,set,24,LINEAR RIFLE - LR-036 CURTIS
+BehaviorParam_PC,110010000,1,reloadTimeSecond,0.4,set,0.9,LINEAR RIFLE - LR-036 CURTIS
+BehaviorParam_PC,110020000,1,reloadTimeSecond,0.8,set,1.3,LINEAR RIFLE - LR-037 HARRIS
+BehaviorParam_PC,110100000,1,reloadTimeSecond,0.8,set,0.5,BURST ASSAULT RIFLE - MA-J-201 RANSETSU-AR
+BehaviorParam_PC,110100000,1,shootInterval,0.09,set,0.08,BURST ASSAULT RIFLE - MA-J-201 RANSETSU-AR
+BehaviorParam_PC,110110000,1,recoilBlurAddVal,13,set,17,ASSAULT RIFLE - RF-024 TURNER
+BehaviorParam_PC,110110000,1,reloadTimeSecond,0.3,set,0.2,ASSAULT RIFLE - RF-024 TURNER
+BehaviorParam_PC,110120000,1,recoilBlurAddVal,15,set,19,ASSAULT RIFLE - RF-025 SCUDDER
+BehaviorParam_PC,110120000,1,reloadTimeSecond,0.35,set,0.3,ASSAULT RIFLE - RF-025 SCUDDER
+BehaviorParam_PC,110200000,1,recoilBlurAddVal,3,set,5,BURST MACHINE GUN - MA-E-210 ETSUJIN
+BehaviorParam_PC,110210000,1,reloadTimeSecond,0.1,set,0.067,MACHINE GUN - MG-014 LUDLOW
+BehaviorParam_PC,110220000,1,recoilBlurAddVal,5,set,11,MACHINE GUN - DF-MG-02 CHANG-CHEN
+BehaviorParam_PC,110220000,1,reloadTimeSecond,0.1,set,0.08,MACHINE GUN - DF-MG-02 CHANG-CHEN
+BehaviorParam_PC,110230000,1,recoilBlurAddVal,7,set,17,HEAVY MACHINE GUN - WR-0555 ATTACHE
+BehaviorParam_PC,110230000,1,reloadTimeSecond,0.2,set,0.12,HEAVY MACHINE GUN - WR-0555 ATTACHE
+BehaviorParam_PC,110300000,1,recoilBlurAddVal,5,set,10,GATLING GUN - DF-GA-08 HU-BEN
+BehaviorParam_PC,110300000,1,reloadTimeSecond,0.05,set,0.01,GATLING GUN - DF-GA-08 HU-BEN
+BehaviorParam_PC,110500000,1,shootInterval,0,set,0.03,SHOTGUN - WR-0777 SWEET SIXTEEN
+BehaviorParam_PC,110500000,1,shotgunBaseDist,75,set,120,SHOTGUN - WR-0777 SWEET SIXTEEN
+BehaviorParam_PC,110510000,1,reloadTimeSecond,0.1,set,0.7,SHOTGUN - SG-026 HALDEMAN
+BehaviorParam_PC,110520000,1,reloadTimeSecond,0.1,set,0.7,SHOTGUN - SG-027 ZIMMERMAN
+BehaviorParam_PC,110520000,1,shotgunBaseDist,140,set,200,SHOTGUN - SG-027 ZIMMERMAN
+BehaviorParam_PC,110720000,1,reloadTimeSecond,0.4,set,0.3,HANDGUN - HG-003 COQUILLETT
+BehaviorParam_PC,110730000,1,recoilBlurAddVal,49,set,30,HANDGUN - HG-004 DUCKETT
+BehaviorParam_PC,110730000,1,reloadTimeSecond,0.6,set,0.4,HANDGUN - HG-004 DUCKETT
+BehaviorParam_PC,110900000,1,lockTimeSec,0.4,set,0.2,MISSILE LAUNCHER - HML-G2/P19MLT-04
+BehaviorParam_PC,110900000,1,reloadTimeSecond,3,set,2,MISSILE LAUNCHER - HML-G2/P19MLT-04
+BehaviorParam_PC,111000000,1,recoilBlurAddVal,88,set,60,GRENADE LAUNCHER - IRIDIUM
+BehaviorParam_PC,111100000,1,numContinueShoot,1,set,2,LASER HANDGUN - VP-66LH
+BehaviorParam_PC,111100000,1,recoilBlurAddVal,17,set,5,LASER HANDGUN - VP-66LH
+BehaviorParam_PC,111100000,1,shootInterval,0,set,0.06,LASER HANDGUN - VP-66LH
+BehaviorParam_PC,111100100,1,heat_AddValue,90,set,350,LASER HANDGUN - VP-66LH (Charged)
+BehaviorParam_PC,111100100,1,numContinueShoot,6,set,3,LASER HANDGUN - VP-66LH (Charged)
+BehaviorParam_PC,111200100,1,shotgunBaseDist,30,set,90,PLASMA RIFLE - Vvc-760PR (Charged)
+BehaviorParam_PC,111210000,1,heat_AddValue,105,set,120,MULTI ENERGY RIFLE - 44-142 KRSV
+BehaviorParam_PC,111210000,1,reloadTimeSecond,0.3,set,0.6,MULTI ENERGY RIFLE - 44-142 KRSV
+BehaviorParam_PC,111210100,1,consumeBulletNum,8,set,4,MULTI ENERGY RIFLE - 44-142 KRSV (Charged)
+BehaviorParam_PC,111210100,1,heat_AddValue,420,set,320,MULTI ENERGY RIFLE - 44-142 KRSV (Charged)
+BehaviorParam_PC,111210110,1,consumeBulletNum,20,set,10,MULTI ENERGY RIFLE - 44-142 KRSV (Full Charged)
+BehaviorParam_PC,111210110,1,heat_AddValue,1000,set,600,MULTI ENERGY RIFLE - 44-142 KRSV (Full Charged)
+BehaviorParam_PC,121000000,1,shotgunBaseDist,50,set,150,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU
+BehaviorParam_PC,121000001,1,shotgunBaseDist,50,set,150,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU
+BehaviorParam_PC,121000002,1,shotgunBaseDist,50,set,150,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU
+BehaviorParam_PC,121000003,1,shotgunBaseDist,50,set,150,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU
+BehaviorParam_PC,121000004,1,shotgunBaseDist,50,set,150,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU
+BehaviorParam_PC,121000005,1,shotgunBaseDist,50,set,150,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU
+BehaviorParam_PC,121000006,1,shotgunBaseDist,50,set,150,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU
+BehaviorParam_PC,121000100,1,shotgunBaseDist,50,set,150,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU (Charged)
+BehaviorParam_PC,121000101,1,shotgunBaseDist,50,set,150,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU (Charged)
+BehaviorParam_PC,121000102,1,shotgunBaseDist,50,set,150,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU (Charged)
+BehaviorParam_PC,121000103,1,shotgunBaseDist,50,set,150,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU (Charged)
+BehaviorParam_PC,121000104,1,shotgunBaseDist,50,set,150,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU (Charged)
+BehaviorParam_PC,130200000,1,reloadTimeSecond,4,set,4,MISSILE LAUNCHER - BML-G2/P03MLT-06 (Right)
+BehaviorParam_PC,130200000,1,shootInterval,0.08,set,0.04,MISSILE LAUNCHER - BML-G2/P03MLT-06 (Right)
+BehaviorParam_PC,130205000,1,reloadTimeSecond,4,set,4,MISSILE LAUNCHER - BML-G2/P03MLT-06 (Left)
+BehaviorParam_PC,130205000,1,shootInterval,0.08,set,0.04,MISSILE LAUNCHER - BML-G2/P03MLT-06 (Left)
+BehaviorParam_PC,130210000,1,lockTimeSec,0.3,set,0.2,MISSILE LAUNCHER - BML-G1/P20MLT-04 (Right)
+BehaviorParam_PC,130210000,1,reloadTimeSecond,3.8,set,2,MISSILE LAUNCHER - BML-G1/P20MLT-04 (Right)
+BehaviorParam_PC,130210000,1,shootInterval,0.05,set,0.02,MISSILE LAUNCHER - BML-G1/P20MLT-04 (Right)
+BehaviorParam_PC,130215000,1,lockTimeSec,0.3,set,0.2,MISSILE LAUNCHER - BML-G1/P20MLT-04 (Left)
+BehaviorParam_PC,130215000,1,reloadTimeSecond,3.8,set,2,MISSILE LAUNCHER - BML-G1/P20MLT-04 (Left)
+BehaviorParam_PC,130215000,1,shootInterval,0.05,set,0.02,MISSILE LAUNCHER - BML-G1/P20MLT-04 (Left)
+BehaviorParam_PC,130220000,1,reloadTimeSecond,6.4,set,6,MISSILE LAUNCHER - BML-G2/P05MLT-10 (Right)
+BehaviorParam_PC,130220000,1,shootInterval,0.16,set,0.08,MISSILE LAUNCHER - BML-G2/P05MLT-10 (Right)
+BehaviorParam_PC,130225000,1,reloadTimeSecond,6.4,set,6,MISSILE LAUNCHER - BML-G2/P05MLT-10 (Left)
+BehaviorParam_PC,130225000,1,shootInterval,0.16,set,0.08,MISSILE LAUNCHER - BML-G2/P05MLT-10 (Left)
+BehaviorParam_PC,130400000,1,shootInterval,0.15,set,0.075,VERTICAL MISSILE LAUNCHER - BML-G1/P07VTC-12
+BehaviorParam_PC,130410000,1,shootInterval,0.1,set,0.05,VERTICAL MISSILE LAUNCHER - BML-G1/P03VTC-08
+BehaviorParam_PC,130420000,1,shootInterval,0.05,set,0.025,VERTICAL MISSILE LAUNCHER - BML-G1/P01VTC-04
+BehaviorParam_PC,130500000,1,chargeDelayTimeSec,4.2,set,3.7,DETONATING MISSILE LAUNCHER - 45-091 JVLN BETA
+BehaviorParam_PC,130500000,1,reloadTimeSecond,4.1,set,3.6,DETONATING MISSILE LAUNCHER - 45-091 JVLN BETA
+BehaviorParam_PC,130800000,1,chargeDelayTimeSec,3.6,set,4.4,DUAL MISSILE LAUNCHER - BML-G1/P32DUO-03
+BehaviorParam_PC,130800000,1,reloadTimeSecond,3.5,set,3,DUAL MISSILE LAUNCHER - BML-G1/P32DUO-03
+BehaviorParam_PC,130800000,1,shootInterval,0.08,set,0.04,DUAL MISSILE LAUNCHER - BML-G1/P32DUO-03
+BehaviorParam_PC,130810000,1,chargeDelayTimeSec,5.5,set,5.9,DUAL MISSILE LAUNCHER - BML-G2/P08DUO-03
+BehaviorParam_PC,130810000,1,lockTimeSec,0.75,set,0.6,DUAL MISSILE LAUNCHER - BML-G2/P08DUO-03
+BehaviorParam_PC,130810000,1,reloadTimeSecond,5.4,set,5.8,DUAL MISSILE LAUNCHER - BML-G2/P08DUO-03
+BehaviorParam_PC,130810000,1,shootInterval,0.2,set,0.06,DUAL MISSILE LAUNCHER - BML-G2/P08DUO-03
+BehaviorParam_PC,130820000,1,chargeDelayTimeSec,3.2,set,3.6,DUAL MISSILE LAUNCHER - BML-G1/P31DUO-02
+BehaviorParam_PC,130820000,1,lockTimeSec,0.3,set,0.2,DUAL MISSILE LAUNCHER - BML-G1/P31DUO-02
+BehaviorParam_PC,130820000,1,reloadTimeSecond,3.1,set,2,DUAL MISSILE LAUNCHER - BML-G1/P31DUO-02
+BehaviorParam_PC,130820000,1,shootInterval,0.08,set,0.04,DUAL MISSILE LAUNCHER - BML-G1/P31DUO-02
+BehaviorParam_PC,130900000,1,lockTimeSec,1,set,0.6,SPLIT MISSILE LAUNCHER - BML-G2/P19SPL-12
+BehaviorParam_PC,130910000,1,chargeDelayTimeSec,4.6,set,5.2,SPLIT MISSILE LAUNCHER - BML-G2/P16SPL-08
+BehaviorParam_PC,130910000,1,lockTimeSec,0.8,set,0.6,SPLIT MISSILE LAUNCHER - BML-G2/P16SPL-08
+BehaviorParam_PC,130910000,1,reloadTimeSecond,4.5,set,5.1,SPLIT MISSILE LAUNCHER - BML-G2/P16SPL-08
+BehaviorParam_PC,130920000,1,lockTimeSec,1.4,set,1.2,SPLIT MISSILE LAUNCHER - BML-G2/P17SPL-16
+BehaviorParam_PC,131100000,1,lockTimeSec,4.2,set,0,NEEDLE MISSILE LAUNCHER - EL-PW-01 TRUENO
+BehaviorParam_PC,131100000,1,maxMissileLockNum,1,set,2,NEEDLE MISSILE LAUNCHER - EL-PW-01 TRUENO
+BehaviorParam_PC,131100000,1,shootInterval,0.12,set,0.2,NEEDLE MISSILE LAUNCHER - EL-PW-01 TRUENO
+BehaviorParam_PC,131510000,1,reloadTimeSecond,1.2,set,0.6,LASER TURRET - VP-60LT
+BehaviorParam_PC,132000000,1,shotgunBaseDist,80,set,400,SPREAD BAZOOKA - SB-033M MORLEY
+BehaviorParam_PC,132100000,1,bTargetAutoOffset,0,set,1,GRENADE CANNON - EARSHOT
+BehaviorParam_PC,132100000,1,shootAngleXZ,0,set,20,GRENADE CANNON - EARSHOT
+BehaviorParam_PC,132500000,1,heat_AddValue,320,set,640,LASER CANNON - VP-60LCS
+BehaviorParam_PC,132600000,1,heat_AddValue,440,set,400,DIFFUSE LASER CANNON - VP-60LCD
+BehaviorParam_PC,132600000,1,reloadTimeSecond,1.8,set,1,DIFFUSE LASER CANNON - VP-60LCD
+BehaviorParam_PC,132600000,1,shotgunBaseDist,40,set,60,DIFFUSE LASER CANNON - VP-60LCD
+BehaviorParam_PC,133000000,1,continueShootAddHeatMaxValue,1000,set,0,BULLET ORBIT - BO-044 HUXLEY
+BehaviorParam_PC,133000000,1,heat_AddValue,0,set,50,BULLET ORBIT - BO-044 HUXLEY
+BehaviorParam_PC,133000000,1,numContinueShoot,8,set,1,BULLET ORBIT - BO-044 HUXLEY
+BehaviorParam_PC,133000000,1,reloadTimeSecond,0.8,set,0.2,BULLET ORBIT - BO-044 HUXLEY
+BehaviorParam_PC,133000000,1,shootInterval,0.1,set,0,BULLET ORBIT - BO-044 HUXLEY
+BehaviorParam_PC,133000090,1,continueShootAddHeatMaxValue,1000,set,0,BULLET ORBIT - BO-044 HUXLEY (Unk)
+BehaviorParam_PC,133010000,1,continueShootAddHeatMaxValue,1000,set,0,LASER ORBIT - 45-091 ORBT
+BehaviorParam_PC,133010000,1,heat_AddValue,0,set,100,LASER ORBIT - 45-091 ORBT
+BehaviorParam_PC,133010000,1,numContinueShoot,3,set,1,LASER ORBIT - 45-091 ORBT
+BehaviorParam_PC,133010000,1,reloadTimeSecond,2,set,0.7,LASER ORBIT - 45-091 ORBT
+BehaviorParam_PC,133010000,1,shootInterval,0.6,set,0,LASER ORBIT - 45-091 ORBT
+BehaviorParam_PC,133010090,1,continueShootAddHeatMaxValue,1000,set,0,LASER ORBIT - 45-091 ORBT (Unk)
+BehaviorParam_PC,133500000,1,maxMissileLockNum,4,set,6,LIGHT WAVE CANNON - IA-C01W3: AURORA (Right)
+BehaviorParam_PC,133505000,1,maxMissileLockNum,4,set,6,LIGHT WAVE CANNON - IA-C01W3: AURORA (Left)
+BehaviorParam_PC,134000000,1,heat_AddValue,37,set,30,GATLING CANNON - DF-GA-09 SHAO-WEI
+BehaviorParam_PC,134000000,1,recoilBlurAddVal,3,set,5,GATLING CANNON - DF-GA-09 SHAO-WEI
+BehaviorParam_PC,134000000,1,reloadTimeSecond,0.07,set,0.046,GATLING CANNON - DF-GA-09 SHAO-WEI

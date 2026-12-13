@@ -1,0 +1,1048 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+AtkParam_Pc,10,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,101,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,700,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,701,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,702,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,703,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,704,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,705,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,706,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,707,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,708,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,709,1,damageLevelConvId_Friend,0,set,100000,Biped Legs: Assault Boost Crash
+AtkParam_Pc,710,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,711,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,712,1,damageLevelConvId_Friend,0,set,100000,Biped Legs: Kick
+AtkParam_Pc,729,1,damageLevelConvId_Friend,0,set,100000,Reverse Joint Legs: Assault Boost Crash
+AtkParam_Pc,732,1,damageLevelConvId_Friend,0,set,100000,Reverse Joint Legs: Kick
+AtkParam_Pc,740,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,741,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,742,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,743,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,744,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,745,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,746,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,747,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,748,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,749,1,damageLevelConvId_Friend,0,set,100000,Tetrapod Legs: Assault Boost Crash
+AtkParam_Pc,750,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,751,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,752,1,damageLevelConvId_Friend,0,set,100000,Tetrapod Legs: Kick
+AtkParam_Pc,760,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,761,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,762,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,763,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,764,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,765,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,766,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,767,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,768,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,769,1,damageLevelConvId_Friend,0,set,100000,Tank Legs: Assault Boost Crash
+AtkParam_Pc,770,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,771,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,772,1,damageLevelConvId_Friend,0,set,100000,Tank Legs: Kick
+AtkParam_Pc,773,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,998,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,999,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1010,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1020,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1030,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1040,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1050,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1060,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1070,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1075,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1100,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1110,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1150,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1200,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1220,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1230,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1240,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1260,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1400,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1410,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1500,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1700,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1701,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1702,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1703,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1710,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1790,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1791,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1792,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1793,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1795,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1800,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1810,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1990,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2010,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2020,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2030,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2100,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2200,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2300,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2310,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2400,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2500,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2600,1,damageLevelConvId_Friend,32100,set,100000,
+AtkParam_Pc,2601,1,damageLevelConvId_Friend,32100,set,100000,
+AtkParam_Pc,2700,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2710,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2720,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2800,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2900,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2901,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2910,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,2911,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3100,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3101,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3110,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3111,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3120,1,damageLevelConvId_Friend,30200,set,100000,
+AtkParam_Pc,3121,1,damageLevelConvId_Friend,30200,set,100000,
+AtkParam_Pc,3130,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3131,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3140,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3141,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3150,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3151,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3160,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3161,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,4000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,5900,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,5910,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,5920,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,5921,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,7000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,7001,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,8000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9100,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9101,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9200,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9201,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9300,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9901,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9902,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9903,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9904,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9905,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9990,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9991,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,9992,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,100600,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,1111090,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,3000000,1,damageLevelConvId_Friend,20000,set,100000,
+AtkParam_Pc,3000010,1,damageLevelConvId_Friend,20000,set,100000,
+AtkParam_Pc,3000100,1,damageLevelConvId_Friend,20010,set,100000,
+AtkParam_Pc,3100000,1,damageLevelConvId_Friend,20000,set,100000,
+AtkParam_Pc,3100010,1,damageLevelConvId_Friend,20000,set,100000,
+AtkParam_Pc,3100020,1,damageLevelConvId_Friend,20000,set,100000,
+AtkParam_Pc,3100100,1,damageLevelConvId_Friend,20010,set,100000,
+AtkParam_Pc,3200000,1,damageLevelConvId_Friend,20700,set,100000,
+AtkParam_Pc,3200010,1,damageLevelConvId_Friend,20700,set,100000,
+AtkParam_Pc,3200100,1,damageLevelConvId_Friend,20700,set,100000,
+AtkParam_Pc,3300000,1,damageLevelConvId_Friend,20800,set,100000,
+AtkParam_Pc,3300100,1,damageLevelConvId_Friend,20810,set,100000,
+AtkParam_Pc,3300101,1,damageLevelConvId_Friend,20810,set,100000,
+AtkParam_Pc,3310000,1,damageLevelConvId_Friend,20800,set,100000,
+AtkParam_Pc,3310100,1,damageLevelConvId_Friend,20810,set,100000,
+AtkParam_Pc,3310101,1,damageLevelConvId_Friend,20810,set,100000,
+AtkParam_Pc,3310102,1,damageLevelConvId_Friend,20810,set,100000,
+AtkParam_Pc,3400000,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,3400010,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,3400020,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,3400030,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,3400040,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,3400100,1,damageLevelConvId_Friend,20110,set,100000,
+AtkParam_Pc,3400110,1,damageLevelConvId_Friend,20110,set,100000,
+AtkParam_Pc,3400120,1,damageLevelConvId_Friend,20110,set,100000,
+AtkParam_Pc,3500000,1,damageLevelConvId_Friend,20200,set,100000,
+AtkParam_Pc,3500010,1,damageLevelConvId_Friend,20200,set,100000,
+AtkParam_Pc,3500020,1,damageLevelConvId_Friend,20200,set,100000,
+AtkParam_Pc,3500100,1,damageLevelConvId_Friend,20210,set,100000,
+AtkParam_Pc,3600000,1,damageLevelConvId_Friend,20300,set,100000,
+AtkParam_Pc,3600010,1,damageLevelConvId_Friend,20300,set,100000,
+AtkParam_Pc,3600020,1,damageLevelConvId_Friend,20300,set,100000,
+AtkParam_Pc,3600030,1,damageLevelConvId_Friend,20300,set,100000,
+AtkParam_Pc,3600100,1,damageLevelConvId_Friend,20310,set,100000,
+AtkParam_Pc,3600110,1,damageLevelConvId_Friend,20311,set,100000,
+AtkParam_Pc,3600120,1,damageLevelConvId_Friend,20311,set,100000,
+AtkParam_Pc,3700000,1,damageLevelConvId_Friend,20400,set,100000,
+AtkParam_Pc,3700010,1,damageLevelConvId_Friend,20400,set,100000,
+AtkParam_Pc,3700020,1,damageLevelConvId_Friend,20400,set,100000,
+AtkParam_Pc,3700100,1,damageLevelConvId_Friend,20410,set,100000,
+AtkParam_Pc,3800000,1,damageLevelConvId_Friend,20500,set,100000,
+AtkParam_Pc,3800010,1,damageLevelConvId_Friend,20510,set,100000,
+AtkParam_Pc,3800020,1,damageLevelConvId_Friend,20500,set,100000,
+AtkParam_Pc,3800100,1,damageLevelConvId_Friend,20510,set,100000,
+AtkParam_Pc,3900000,1,damageLevelConvId_Friend,20600,set,100000,
+AtkParam_Pc,3900010,1,damageLevelConvId_Friend,20610,set,100000,
+AtkParam_Pc,3900020,1,damageLevelConvId_Friend,20600,set,100000,
+AtkParam_Pc,3900100,1,damageLevelConvId_Friend,20610,set,100000,
+AtkParam_Pc,4000000,1,damageLevelConvId_Friend,20400,set,100000,
+AtkParam_Pc,4000010,1,damageLevelConvId_Friend,20400,set,100000,
+AtkParam_Pc,4000020,1,damageLevelConvId_Friend,20400,set,100000,
+AtkParam_Pc,4000030,1,damageLevelConvId_Friend,20400,set,100000,
+AtkParam_Pc,4000100,1,damageLevelConvId_Friend,20410,set,100000,
+AtkParam_Pc,4100000,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,4100010,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,4100020,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,4100030,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,4100040,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,4100100,1,damageLevelConvId_Friend,20110,set,100000,
+AtkParam_Pc,4100110,1,damageLevelConvId_Friend,20110,set,100000,
+AtkParam_Pc,4100120,1,damageLevelConvId_Friend,20110,set,100000,
+AtkParam_Pc,5000000,1,damageLevelConvId_Friend,10000,set,100000,
+AtkParam_Pc,5010000,1,damageLevelConvId_Friend,10100,set,100000,
+AtkParam_Pc,5020000,1,damageLevelConvId_Friend,10200,set,100000,
+AtkParam_Pc,5030000,1,damageLevelConvId_Friend,10300,set,100000,
+AtkParam_Pc,5040000,1,damageLevelConvId_Friend,10400,set,100000,
+AtkParam_Pc,5040010,1,damageLevelConvId_Friend,10400,set,100000,
+AtkParam_Pc,5050000,1,damageLevelConvId_Friend,10500,set,100000,
+AtkParam_Pc,5060000,1,damageLevelConvId_Friend,10900,set,100000,
+AtkParam_Pc,5070000,1,damageLevelConvId_Friend,11000,set,100000,
+AtkParam_Pc,5070010,1,damageLevelConvId_Friend,11000,set,100000,
+AtkParam_Pc,5080000,1,damageLevelConvId_Friend,10600,set,100000,
+AtkParam_Pc,5080010,1,damageLevelConvId_Friend,10600,set,100000,
+AtkParam_Pc,5090000,1,damageLevelConvId_Friend,11100,set,100000,
+AtkParam_Pc,5090100,1,damageLevelConvId_Friend,11101,set,100000,
+AtkParam_Pc,5100000,1,damageLevelConvId_Friend,11200,set,100000,
+AtkParam_Pc,5100010,1,damageLevelConvId_Friend,11200,set,100000,
+AtkParam_Pc,5110000,1,damageLevelConvId_Friend,10700,set,100000,
+AtkParam_Pc,5120000,1,damageLevelConvId_Friend,10710,set,100000,
+AtkParam_Pc,5130000,1,damageLevelConvId_Friend,11300,set,100000,
+AtkParam_Pc,5140000,1,damageLevelConvId_Friend,11600,set,100000,
+AtkParam_Pc,5140001,1,damageLevelConvId_Friend,11600,set,100000,
+AtkParam_Pc,5150000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,5160000,1,damageLevelConvId_Friend,10000,set,100000,
+AtkParam_Pc,5170000,1,damageLevelConvId_Friend,10000,set,100000,
+AtkParam_Pc,5180000,1,damageLevelConvId_Friend,10000,set,100000,
+AtkParam_Pc,5180100,1,damageLevelConvId_Friend,10001,set,100000,
+AtkParam_Pc,5600000,1,damageLevelConvId_Friend,30400,set,100000,
+AtkParam_Pc,5600001,1,damageLevelConvId_Friend,30400,set,100000,
+AtkParam_Pc,5600002,1,damageLevelConvId_Friend,30400,set,100000,
+AtkParam_Pc,5601000,1,damageLevelConvId_Friend,30400,set,100000,
+AtkParam_Pc,5601001,1,damageLevelConvId_Friend,30400,set,100000,
+AtkParam_Pc,5601002,1,damageLevelConvId_Friend,30400,set,100000,
+AtkParam_Pc,5602000,1,damageLevelConvId_Friend,30400,set,100000,
+AtkParam_Pc,5602001,1,damageLevelConvId_Friend,30400,set,100000,
+AtkParam_Pc,5602002,1,damageLevelConvId_Friend,30400,set,100000,
+AtkParam_Pc,5603000,1,damageLevelConvId_Friend,30400,set,100000,
+AtkParam_Pc,5603001,1,damageLevelConvId_Friend,30400,set,100000,
+AtkParam_Pc,5603002,1,damageLevelConvId_Friend,30400,set,100000,
+AtkParam_Pc,5900000,1,damageLevelConvId_Friend,10000,set,100000,
+AtkParam_Pc,5900100,1,damageLevelConvId_Friend,10000,set,100000,
+AtkParam_Pc,5910000,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,5910010,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,5910100,1,damageLevelConvId_Friend,20110,set,100000,
+AtkParam_Pc,5910110,1,damageLevelConvId_Friend,20110,set,100000,
+AtkParam_Pc,6010000,1,damageLevelConvId_Friend,10200,set,100000,
+AtkParam_Pc,6010001,1,damageLevelConvId_Friend,10200,set,100000,
+AtkParam_Pc,6011005,1,damageLevelConvId_Friend,10400,set,100000,
+AtkParam_Pc,6011006,1,damageLevelConvId_Friend,10400,set,100000,
+AtkParam_Pc,6015000,1,damageLevelConvId_Friend,10200,set,100000,
+AtkParam_Pc,6015001,1,damageLevelConvId_Friend,10200,set,100000,
+AtkParam_Pc,6016005,1,damageLevelConvId_Friend,10400,set,100000,
+AtkParam_Pc,6016006,1,damageLevelConvId_Friend,10400,set,100000,
+AtkParam_Pc,6020000,1,damageLevelConvId_Friend,10200,set,100000,
+AtkParam_Pc,6020001,1,damageLevelConvId_Friend,10200,set,100000,
+AtkParam_Pc,6021005,1,damageLevelConvId_Friend,10400,set,100000,
+AtkParam_Pc,6021006,1,damageLevelConvId_Friend,10400,set,100000,
+AtkParam_Pc,6025000,1,damageLevelConvId_Friend,10200,set,100000,
+AtkParam_Pc,6025001,1,damageLevelConvId_Friend,10200,set,100000,
+AtkParam_Pc,6026005,1,damageLevelConvId_Friend,10400,set,100000,
+AtkParam_Pc,6026006,1,damageLevelConvId_Friend,10400,set,100000,
+AtkParam_Pc,7900000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,7901000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,7902000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,7903000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,7904000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,7905000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,7910000,1,damageLevelConvId_Friend,10200,set,100000,
+AtkParam_Pc,7911000,1,damageLevelConvId_Friend,11300,set,100000,
+AtkParam_Pc,7912000,1,damageLevelConvId_Friend,10700,set,100000,
+AtkParam_Pc,7913000,1,damageLevelConvId_Friend,11200,set,100000,
+AtkParam_Pc,7913005,1,damageLevelConvId_Friend,11200,set,100000,
+AtkParam_Pc,7914000,1,damageLevelConvId_Friend,10000,set,100000,
+AtkParam_Pc,7914100,1,damageLevelConvId_Friend,10000,set,100000,
+AtkParam_Pc,7915000,1,damageLevelConvId_Friend,11100,set,100000,
+AtkParam_Pc,7915100,1,damageLevelConvId_Friend,11101,set,100000,
+AtkParam_Pc,7916000,1,damageLevelConvId_Friend,10400,set,100000,
+AtkParam_Pc,7917000,1,damageLevelConvId_Friend,10500,set,100000,
+AtkParam_Pc,7918000,1,damageLevelConvId_Friend,10600,set,100000,
+AtkParam_Pc,7918005,1,damageLevelConvId_Friend,10600,set,100000,
+AtkParam_Pc,7919000,1,damageLevelConvId_Friend,32000,set,100000,
+AtkParam_Pc,7924000,1,damageLevelConvId_Friend,10000,set,100000,
+AtkParam_Pc,7924100,1,damageLevelConvId_Friend,10000,set,100000,
+AtkParam_Pc,7925000,1,damageLevelConvId_Friend,11100,set,100000,
+AtkParam_Pc,7925100,1,damageLevelConvId_Friend,11101,set,100000,
+AtkParam_Pc,7926000,1,damageLevelConvId_Friend,10400,set,100000,
+AtkParam_Pc,7927000,1,damageLevelConvId_Friend,10500,set,100000,
+AtkParam_Pc,7928000,1,damageLevelConvId_Friend,10600,set,100000,
+AtkParam_Pc,7928005,1,damageLevelConvId_Friend,10600,set,100000,
+AtkParam_Pc,7929000,1,damageLevelConvId_Friend,32000,set,100000,
+AtkParam_Pc,7930000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7930100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7931000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7931100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7932000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7932100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7933000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7933010,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7933100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7933110,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7934000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7934010,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7934100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7934110,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7935000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7935010,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7935100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7935110,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7940000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7940100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7941000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7941100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7942000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7942100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7943000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7943010,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7943100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7943110,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7944000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7944010,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7944100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7944110,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7945000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7945010,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7945100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7945110,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7950000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7950100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7951000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7951100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7952000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7952100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7953000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7953010,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7953100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7953110,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7954000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7954010,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7954100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7954110,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7955000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7955010,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7955100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7955110,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7960000,1,damageLevelConvId_Friend,10100,set,100000,
+AtkParam_Pc,7961000,1,damageLevelConvId_Friend,10100,set,100000,
+AtkParam_Pc,7962000,1,damageLevelConvId_Friend,10100,set,100000,
+AtkParam_Pc,7963000,1,damageLevelConvId_Friend,10100,set,100000,
+AtkParam_Pc,7970000,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,7970010,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,7970100,1,damageLevelConvId_Friend,20110,set,100000,
+AtkParam_Pc,7970110,1,damageLevelConvId_Friend,20110,set,100000,
+AtkParam_Pc,7970800,1,damageLevelConvId_Friend,20111,set,100000,
+AtkParam_Pc,7980000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7980009,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7981000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7981009,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7982000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7982009,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7983000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7983009,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7983100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7984000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7984009,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7984100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7985000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7985009,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7985100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7986000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7986009,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,7986100,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,10000000,1,damageLevelConvId_Friend,100040,set,100000,BURST RIFLE - MA-J-200 RANSETSU-RF
+AtkParam_Pc,10000000,1,impactPower,245,set,150,BURST RIFLE - MA-J-200 RANSETSU-RF
+AtkParam_Pc,10000000,1,residualImpactPower,91,set,68,BURST RIFLE - MA-J-200 RANSETSU-RF
+AtkParam_Pc,10000000,1,staggerCriticalRate_Phys,120,set,36,BURST RIFLE - MA-J-200 RANSETSU-RF
+AtkParam_Pc,10000100,1,damageLevelConvId_Friend,100040,set,100000,BURST RIFLE - MA-J-200 RANSETSU-RF (Charged)
+AtkParam_Pc,10000100,1,impactPower,245,set,150,BURST RIFLE - MA-J-200 RANSETSU-RF (Charged)
+AtkParam_Pc,10000100,1,isAssaultBoostBonusAttack,0,set,1,BURST RIFLE - MA-J-200 RANSETSU-RF (Charged)
+AtkParam_Pc,10000100,1,residualImpactPower,91,set,68,BURST RIFLE - MA-J-200 RANSETSU-RF (Charged)
+AtkParam_Pc,10000100,1,staggerCriticalRate_Phys,120,set,36,BURST RIFLE - MA-J-200 RANSETSU-RF (Charged)
+AtkParam_Pc,10010000,1,damageLevelConvId_Friend,100040,set,100000,LINEAR RIFLE - LR-036 CURTIS
+AtkParam_Pc,10010000,1,staggerCriticalRate_Phys,120,set,36,LINEAR RIFLE - LR-036 CURTIS
+AtkParam_Pc,10010100,1,damageLevelConvId_Friend,100050,set,100000,LINEAR RIFLE - LR-036 CURTIS (Charged)
+AtkParam_Pc,10010100,1,impactPower,850,set,425,LINEAR RIFLE - LR-036 CURTIS (Charged)
+AtkParam_Pc,10010100,1,residualImpactPower,260,set,120,LINEAR RIFLE - LR-036 CURTIS (Charged)
+AtkParam_Pc,10010100,1,shooterFlyKnockbackMPS,35,set,0,LINEAR RIFLE - LR-036 CURTIS (Charged)
+AtkParam_Pc,10010100,1,shooterKnockbackMPS,40,set,0,LINEAR RIFLE - LR-036 CURTIS (Charged)
+AtkParam_Pc,10010100,1,staggerCriticalRate_Phys,120,set,36,LINEAR RIFLE - LR-036 CURTIS (Charged)
+AtkParam_Pc,10020000,1,damageLevelConvId_Friend,100040,set,100000,LINEAR RIFLE - LR-037 HARRIS
+AtkParam_Pc,10020000,1,residualImpactPower,109,set,10,LINEAR RIFLE - LR-037 HARRIS
+AtkParam_Pc,10020000,1,staggerCriticalRate_Phys,120,set,36,LINEAR RIFLE - LR-037 HARRIS
+AtkParam_Pc,10020100,1,atkPhysCorrection,977,set,777,LINEAR RIFLE - LR-037 HARRIS (Charged)
+AtkParam_Pc,10020100,1,damageLevelConvId_Friend,100050,set,100000,LINEAR RIFLE - LR-037 HARRIS (Charged)
+AtkParam_Pc,10020100,1,impactPower,1250,set,625,LINEAR RIFLE - LR-037 HARRIS (Charged)
+AtkParam_Pc,10020100,1,residualImpactPower,380,set,200,LINEAR RIFLE - LR-037 HARRIS (Charged)
+AtkParam_Pc,10020100,1,shooterFlyKnockbackMPS,35,set,0,LINEAR RIFLE - LR-037 HARRIS (Charged)
+AtkParam_Pc,10020100,1,shooterKnockbackMPS,40,set,0,LINEAR RIFLE - LR-037 HARRIS (Charged)
+AtkParam_Pc,10020100,1,staggerCriticalRate_Phys,120,set,36,LINEAR RIFLE - LR-037 HARRIS (Charged)
+AtkParam_Pc,10100000,1,atkPhysCorrection,77,set,80,BURST ASSAULT RIFLE - MA-J-201 RANSETSU-AR
+AtkParam_Pc,10100000,1,damageLevelConvId_Friend,100040,set,100000,BURST ASSAULT RIFLE - MA-J-201 RANSETSU-AR
+AtkParam_Pc,10100000,1,impactPower,64,set,75,BURST ASSAULT RIFLE - MA-J-201 RANSETSU-AR
+AtkParam_Pc,10100000,1,residualImpactPower,25,set,30,BURST ASSAULT RIFLE - MA-J-201 RANSETSU-AR
+AtkParam_Pc,10100000,1,staggerCriticalRate_Phys,85,set,26,BURST ASSAULT RIFLE - MA-J-201 RANSETSU-AR
+AtkParam_Pc,10110000,1,damageLevelConvId_Friend,100040,set,100000,ASSAULT RIFLE - RF-024 TURNER
+AtkParam_Pc,10110000,1,residualImpactPower,28,set,25,ASSAULT RIFLE - RF-024 TURNER
+AtkParam_Pc,10110000,1,staggerCriticalRate_Phys,85,set,26,ASSAULT RIFLE - RF-024 TURNER
+AtkParam_Pc,10120000,1,damageLevelConvId_Friend,100040,set,100000,ASSAULT RIFLE - RF-025 SCUDDER
+AtkParam_Pc,10120000,1,residualImpactPower,39,set,35,ASSAULT RIFLE - RF-025 SCUDDER
+AtkParam_Pc,10120000,1,staggerCriticalRate_Phys,85,set,26,ASSAULT RIFLE - RF-025 SCUDDER
+AtkParam_Pc,10200000,1,atkObjDamage_Hp,94,set,98,BURST MACHINE GUN - MA-E-210 ETSUJIN
+AtkParam_Pc,10200000,1,atkPa,44,set,48,BURST MACHINE GUN - MA-E-210 ETSUJIN
+AtkParam_Pc,10200000,1,atkPhysCorrection,45,set,54,BURST MACHINE GUN - MA-E-210 ETSUJIN
+AtkParam_Pc,10200000,1,damageLevelConvId_Friend,100040,set,100000,BURST MACHINE GUN - MA-E-210 ETSUJIN
+AtkParam_Pc,10200000,1,impactPower,44,set,48,BURST MACHINE GUN - MA-E-210 ETSUJIN
+AtkParam_Pc,10200000,1,residualImpactPower,20,set,22,BURST MACHINE GUN - MA-E-210 ETSUJIN
+AtkParam_Pc,10200000,1,staggerCriticalRate_Phys,80,set,28,BURST MACHINE GUN - MA-E-210 ETSUJIN
+AtkParam_Pc,10210000,1,atkObjDamage_Hp,91,set,92,MACHINE GUN - MG-014 LUDLOW
+AtkParam_Pc,10210000,1,atkPhysCorrection,42,set,40,MACHINE GUN - MG-014 LUDLOW
+AtkParam_Pc,10210000,1,damageLevelConvId_Friend,100040,set,100000,MACHINE GUN - MG-014 LUDLOW
+AtkParam_Pc,10210000,1,impactPower,41,set,30,MACHINE GUN - MG-014 LUDLOW
+AtkParam_Pc,10210000,1,staggerCriticalRate_Phys,95,set,28,MACHINE GUN - MG-014 LUDLOW
+AtkParam_Pc,10220000,1,atkObjDamage_Hp,90,set,89,MACHINE GUN - DF-MG-02 CHANG-CHEN
+AtkParam_Pc,10220000,1,atkPa,40,set,60,MACHINE GUN - DF-MG-02 CHANG-CHEN
+AtkParam_Pc,10220000,1,atkPhysCorrection,39,set,60,MACHINE GUN - DF-MG-02 CHANG-CHEN
+AtkParam_Pc,10220000,1,damageLevelConvId_Friend,100040,set,100000,MACHINE GUN - DF-MG-02 CHANG-CHEN
+AtkParam_Pc,10220000,1,impactPower,40,set,50,MACHINE GUN - DF-MG-02 CHANG-CHEN
+AtkParam_Pc,10220000,1,residualImpactPower,18,set,28,MACHINE GUN - DF-MG-02 CHANG-CHEN
+AtkParam_Pc,10220000,1,staggerCriticalRate_Phys,95,set,28,MACHINE GUN - DF-MG-02 CHANG-CHEN
+AtkParam_Pc,10230000,1,atkPa,62,set,70,HEAVY MACHINE GUN - WR-0555 ATTACHE
+AtkParam_Pc,10230000,1,atkPhysCorrection,62,set,70,HEAVY MACHINE GUN - WR-0555 ATTACHE
+AtkParam_Pc,10230000,1,damageLevelConvId_Friend,100040,set,100000,HEAVY MACHINE GUN - WR-0555 ATTACHE
+AtkParam_Pc,10230000,1,staggerCriticalRate_Phys,95,set,26,HEAVY MACHINE GUN - WR-0555 ATTACHE
+AtkParam_Pc,10300000,1,atkPa,25,set,50,GATLING GUN - DF-GA-08 HU-BEN
+AtkParam_Pc,10300000,1,damageLevelConvId_Friend,100040,set,100000,GATLING GUN - DF-GA-08 HU-BEN
+AtkParam_Pc,10300000,1,impactPower,25,set,30,GATLING GUN - DF-GA-08 HU-BEN
+AtkParam_Pc,10300000,1,staggerCriticalRate_Phys,115,set,34,GATLING GUN - DF-GA-08 HU-BEN
+AtkParam_Pc,10400000,1,damageLevelConvId_Friend,100050,set,100000,BAZOOKA - LITTLE GEM
+AtkParam_Pc,10400005,1,atkFireCorrection,819,set,700,BAZOOKA - LITTLE GEM (Blast)
+AtkParam_Pc,10400005,1,damageLevelConvId_Friend,100050,set,100000,BAZOOKA - LITTLE GEM (Blast)
+AtkParam_Pc,10400005,1,impactPower,910,set,500,BAZOOKA - LITTLE GEM (Blast)
+AtkParam_Pc,10400005,1,residualImpactPower,670,set,470,BAZOOKA - LITTLE GEM (Blast)
+AtkParam_Pc,10400005,1,staggerCriticalRate_Fire,80,set,24,BAZOOKA - LITTLE GEM (Blast)
+AtkParam_Pc,10410000,1,damageLevelConvId_Friend,100050,set,100000,BAZOOKA - MAJESTIC
+AtkParam_Pc,10410005,1,atkFireCorrection,1109,set,900,BAZOOKA - MAJESTIC (Blast)
+AtkParam_Pc,10410005,1,damageLevelConvId_Friend,100050,set,100000,BAZOOKA - MAJESTIC (Blast)
+AtkParam_Pc,10410005,1,impactPower,1090,set,700,BAZOOKA - MAJESTIC (Blast)
+AtkParam_Pc,10410005,1,residualImpactPower,850,set,675,BAZOOKA - MAJESTIC (Blast)
+AtkParam_Pc,10410005,1,staggerCriticalRate_Fire,90,set,27,BAZOOKA - MAJESTIC (Blast)
+AtkParam_Pc,10420000,1,damageLevelConvId_Friend,100050,set,100000,BAZOOKA - DF-BA-06 XUAN-GE
+AtkParam_Pc,10420005,1,atkFireCorrection,895,set,700,BAZOOKA - DF-BA-06 XUAN-GE (Blast)
+AtkParam_Pc,10420005,1,damageLevelConvId_Friend,100050,set,100000,BAZOOKA - DF-BA-06 XUAN-GE (Blast)
+AtkParam_Pc,10420005,1,impactPower,980,set,640,BAZOOKA - DF-BA-06 XUAN-GE (Blast)
+AtkParam_Pc,10420005,1,residualImpactPower,765,set,550,BAZOOKA - DF-BA-06 XUAN-GE (Blast)
+AtkParam_Pc,10420005,1,staggerCriticalRate_Fire,85,set,26,BAZOOKA - DF-BA-06 XUAN-GE (Blast)
+AtkParam_Pc,10500000,1,damageLevelConvId_Friend,100050,set,100000,SHOTGUN - WR-0777 SWEET SIXTEEN
+AtkParam_Pc,10500000,1,staggerCriticalRate_Phys,105,set,32,SHOTGUN - WR-0777 SWEET SIXTEEN
+AtkParam_Pc,10510000,1,damageLevelConvId_Friend,100050,set,100000,SHOTGUN - SG-026 HALDEMAN
+AtkParam_Pc,10510000,1,impactPower,45,set,60,SHOTGUN - SG-026 HALDEMAN
+AtkParam_Pc,10510000,1,staggerCriticalRate_Phys,90,set,27,SHOTGUN - SG-026 HALDEMAN
+AtkParam_Pc,10520000,1,atkObjDamage_Hp,81,set,95,SHOTGUN - SG-027 ZIMMERMAN
+AtkParam_Pc,10520000,1,atkPhysCorrection,40,set,35,SHOTGUN - SG-027 ZIMMERMAN
+AtkParam_Pc,10520000,1,damageLevelConvId_Friend,100050,set,100000,SHOTGUN - SG-027 ZIMMERMAN
+AtkParam_Pc,10520000,1,impactPower,31,set,30,SHOTGUN - SG-027 ZIMMERMAN
+AtkParam_Pc,10520000,1,staggerCriticalRate_Phys,80,set,24,SHOTGUN - SG-027 ZIMMERMAN
+AtkParam_Pc,10600000,1,atkFireCorrection,1450,set,1750,GRENADE LAUNCHER - DF-GR-07 GOU-CHEN
+AtkParam_Pc,10600000,1,damageLevelConvId_Friend,100050,set,100000,GRENADE LAUNCHER - DF-GR-07 GOU-CHEN
+AtkParam_Pc,10600000,1,staggerCriticalRate_Fire,40,set,12,GRENADE LAUNCHER - DF-GR-07 GOU-CHEN
+AtkParam_Pc,10600005,1,atkFireCorrection,1450,set,1750,GRENADE LAUNCHER - DF-GR-07 GOU-CHEN (Blast)
+AtkParam_Pc,10600005,1,damageLevelConvId_Friend,100050,set,100000,GRENADE LAUNCHER - DF-GR-07 GOU-CHEN (Blast)
+AtkParam_Pc,10600005,1,staggerCriticalRate_Fire,40,set,12,GRENADE LAUNCHER - DF-GR-07 GOU-CHEN (Blast)
+AtkParam_Pc,10610000,1,atkFireCorrection,1650,set,2150,GRENADE LAUNCHER - DIZZY
+AtkParam_Pc,10610000,1,damageLevelConvId_Friend,100050,set,100000,GRENADE LAUNCHER - DIZZY
+AtkParam_Pc,10610000,1,impactPower,1278,set,1598,GRENADE LAUNCHER - DIZZY
+AtkParam_Pc,10610000,1,residualImpactPower,1003,set,1153,GRENADE LAUNCHER - DIZZY
+AtkParam_Pc,10610000,1,staggerCriticalRate_Fire,45,set,14,GRENADE LAUNCHER - DIZZY
+AtkParam_Pc,10610005,1,atkFireCorrection,1650,set,2150,GRENADE LAUNCHER - DIZZY (Blast)
+AtkParam_Pc,10610005,1,damageLevelConvId_Friend,100050,set,100000,GRENADE LAUNCHER - DIZZY (Blast)
+AtkParam_Pc,10610005,1,impactPower,1023,set,1279,GRENADE LAUNCHER - DIZZY (Blast)
+AtkParam_Pc,10610005,1,residualImpactPower,803,set,953,GRENADE LAUNCHER - DIZZY (Blast)
+AtkParam_Pc,10610005,1,staggerCriticalRate_Fire,45,set,14,GRENADE LAUNCHER - DIZZY (Blast)
+AtkParam_Pc,10700000,1,atkObjDamage_Hp,225,set,245,NEEDLE GUN - EL-PW-00 VIENTO
+AtkParam_Pc,10700000,1,atkPa,175,set,195,NEEDLE GUN - EL-PW-00 VIENTO
+AtkParam_Pc,10700000,1,damageLevelConvId_Friend,100040,set,100000,NEEDLE GUN - EL-PW-00 VIENTO
+AtkParam_Pc,10700000,1,impactPower,175,set,195,NEEDLE GUN - EL-PW-00 VIENTO
+AtkParam_Pc,10700000,1,residualImpactPower,117,set,127,NEEDLE GUN - EL-PW-00 VIENTO
+AtkParam_Pc,10700000,1,staggerCriticalRate_Phys,30,set,9,NEEDLE GUN - EL-PW-00 VIENTO
+AtkParam_Pc,10700005,1,damageLevelConvId_Friend,100040,set,100000,NEEDLE GUN - EL-PW-00 VIENTO
+AtkParam_Pc,10710000,1,damageLevelConvId_Friend,100040,set,100000,BURST HANDGUN - MA-E-211 SAMPU
+AtkParam_Pc,10710000,1,staggerCriticalRate_Phys,25,set,8,BURST HANDGUN - MA-E-211 SAMPU
+AtkParam_Pc,10720000,1,atkPhysCorrection,166,set,180,HANDGUN - HG-003 COQUILLETT
+AtkParam_Pc,10720000,1,damageLevelConvId_Friend,100040,set,100000,HANDGUN - HG-003 COQUILLETT
+AtkParam_Pc,10720000,1,impactPower,235,set,250,HANDGUN - HG-003 COQUILLETT
+AtkParam_Pc,10720000,1,residualImpactPower,149,set,150,HANDGUN - HG-003 COQUILLETT
+AtkParam_Pc,10720000,1,staggerCriticalRate_Phys,25,set,8,HANDGUN - HG-003 COQUILLETT
+AtkParam_Pc,10730000,1,atkObjDamage_Hp,365,set,350,HANDGUN - HG-004 DUCKETT
+AtkParam_Pc,10730000,1,atkPa,315,set,300,HANDGUN - HG-004 DUCKETT
+AtkParam_Pc,10730000,1,atkPhysCorrection,249,set,235,HANDGUN - HG-004 DUCKETT
+AtkParam_Pc,10730000,1,damageLevelConvId_Friend,100040,set,100000,HANDGUN - HG-004 DUCKETT
+AtkParam_Pc,10730000,1,impactPower,315,set,300,HANDGUN - HG-004 DUCKETT
+AtkParam_Pc,10730000,1,residualImpactPower,160,set,155,HANDGUN - HG-004 DUCKETT
+AtkParam_Pc,10730000,1,staggerCriticalRate_Phys,25,set,8,HANDGUN - HG-004 DUCKETT
+AtkParam_Pc,10810000,1,damageLevelConvId_Friend,100050,set,100000,NAPALM BOMB LAUNCHER - MA-T-222 KYORAI
+AtkParam_Pc,10810005,1,damageLevelConvId_Friend,100030,set,100000,NAPALM BOMB LAUNCHER - MA-T-222 KYORAI
+AtkParam_Pc,10810005,1,staggerCriticalRate_Fire,70,set,21,NAPALM BOMB LAUNCHER - MA-T-222 KYORAI
+AtkParam_Pc,10810006,1,atkFireCorrection,138,set,121,NAPALM BOMB LAUNCHER - MA-T-222 KYORAI
+AtkParam_Pc,10810006,1,damageLevelConvId_Friend,100030,set,100000,NAPALM BOMB LAUNCHER - MA-T-222 KYORAI
+AtkParam_Pc,10810006,1,staggerCriticalRate_Fire,15,set,4,NAPALM BOMB LAUNCHER - MA-T-222 KYORAI
+AtkParam_Pc,10810100,1,damageLevelConvId_Friend,100050,set,100000,NAPALM BOMB LAUNCHER - MA-T-222 KYORAI (Charged)
+AtkParam_Pc,10820000,1,damageLevelConvId_Friend,100040,set,100000,STUN BOMB LAUNCHER - WS-1200 THERAPIST
+AtkParam_Pc,10820005,1,atkMagCorrection,141,set,92,STUN BOMB LAUNCHER - WS-1200 THERAPIST (Blast)
+AtkParam_Pc,10820005,1,damageLevelConvId_Friend,100040,set,100000,STUN BOMB LAUNCHER - WS-1200 THERAPIST (Blast)
+AtkParam_Pc,10820005,1,staggerCriticalRate_Mag,30,set,9,STUN BOMB LAUNCHER - WS-1200 THERAPIST (Blast)
+AtkParam_Pc,10820100,1,damageLevelConvId_Friend,100040,set,100000,STUN BOMB LAUNCHER - WS-1200 THERAPIST (Charged)
+AtkParam_Pc,10820105,1,atkMagCorrection,141,set,92,STUN BOMB LAUNCHER - WS-1200 THERAPIST (Charged Blast)
+AtkParam_Pc,10820105,1,damageLevelConvId_Friend,100040,set,100000,STUN BOMB LAUNCHER - WS-1200 THERAPIST (Charged Blast)
+AtkParam_Pc,10820105,1,staggerCriticalRate_Mag,30,set,9,STUN BOMB LAUNCHER - WS-1200 THERAPIST (Charged Blast)
+AtkParam_Pc,10900000,1,damageLevelConvId_Friend,100040,set,100000,MISSILE LAUNCHER - HML-G2/P19MLT-04
+AtkParam_Pc,10900000,1,residualImpactPower,105,set,123,MISSILE LAUNCHER - HML-G2/P19MLT-04
+AtkParam_Pc,10900000,1,staggerCriticalRate_Fire,55,set,16,MISSILE LAUNCHER - HML-G2/P19MLT-04
+AtkParam_Pc,10900005,1,damageLevelConvId_Friend,100040,set,100000,MISSILE LAUNCHER - HML-G2/P19MLT-04
+AtkParam_Pc,10910000,1,damageLevelConvId_Friend,100040,set,100000,SPLIT MISSILE LAUNCHER - HML-G3/P08SPL-06
+AtkParam_Pc,10910000,1,staggerCriticalRate_Fire,45,set,14,SPLIT MISSILE LAUNCHER - HML-G3/P08SPL-06
+AtkParam_Pc,10910005,1,damageLevelConvId_Friend,100040,set,100000,SPLIT MISSILE LAUNCHER - HML-G3/P08SPL-06
+AtkParam_Pc,11000000,1,atkFireCorrection,1090,set,1500,GRENADE LAUNCHER - IRIDIUM
+AtkParam_Pc,11000000,1,damageLevelConvId_Friend,100050,set,100000,GRENADE LAUNCHER - IRIDIUM
+AtkParam_Pc,11000000,1,staggerCriticalRate_Fire,40,set,12,GRENADE LAUNCHER - IRIDIUM
+AtkParam_Pc,11000005,1,atkFireCorrection,1090,set,1200,GRENADE LAUNCHER - IRIDIUM (Blast)
+AtkParam_Pc,11000005,1,damageLevelConvId_Friend,100050,set,100000,GRENADE LAUNCHER - IRIDIUM (Blast)
+AtkParam_Pc,11000005,1,staggerCriticalRate_Fire,40,set,12,GRENADE LAUNCHER - IRIDIUM (Blast)
+AtkParam_Pc,11100000,1,damageLevelConvId_Friend,100040,set,100000,LASER HANDGUN - VP-66LH
+AtkParam_Pc,11100000,1,staggerCriticalRate_Mag,40,set,12,LASER HANDGUN - VP-66LH
+AtkParam_Pc,11100100,1,atkMagCorrection,220,set,380,LASER HANDGUN - VP-66LH (Charged)
+AtkParam_Pc,11100100,1,damageLevelConvId_Friend,100040,set,100000,LASER HANDGUN - VP-66LH (Charged)
+AtkParam_Pc,11100100,1,impactPower,95,set,125,LASER HANDGUN - VP-66LH (Charged)
+AtkParam_Pc,11100100,1,isAssaultBoostBonusAttack,0,set,1,LASER HANDGUN - VP-66LH (Charged)
+AtkParam_Pc,11100100,1,residualImpactPower,39,set,50,LASER HANDGUN - VP-66LH (Charged)
+AtkParam_Pc,11100100,1,staggerCriticalRate_Mag,40,set,12,LASER HANDGUN - VP-66LH (Charged)
+AtkParam_Pc,11110000,1,atkMagCorrection,261,set,256,LASER RIFLE - VP-66LR
+AtkParam_Pc,11110000,1,atkObjDamage_Hp,185,set,155,LASER RIFLE - VP-66LR
+AtkParam_Pc,11110000,1,atkPa,135,set,105,LASER RIFLE - VP-66LR
+AtkParam_Pc,11110000,1,damageLevelConvId_Friend,100040,set,100000,LASER RIFLE - VP-66LR
+AtkParam_Pc,11110000,1,impactPower,135,set,105,LASER RIFLE - VP-66LR
+AtkParam_Pc,11110000,1,residualImpactPower,59,set,46,LASER RIFLE - VP-66LR
+AtkParam_Pc,11110000,1,staggerCriticalRate_Mag,40,set,12,LASER RIFLE - VP-66LR
+AtkParam_Pc,11110100,1,damageLevelConvId_Friend,100050,set,100000,LASER RIFLE - VP-66LR (Charged)
+AtkParam_Pc,11110100,1,staggerCriticalRate_Mag,40,set,12,LASER RIFLE - VP-66LR (Charged)
+AtkParam_Pc,11111000,1,damageLevelConvId_Friend,100040,set,100000,
+AtkParam_Pc,11111000,1,staggerCriticalRate_Mag,40,set,12,
+AtkParam_Pc,11111100,1,damageLevelConvId_Friend,100050,set,100000,
+AtkParam_Pc,11111100,1,staggerCriticalRate_Mag,40,set,12,
+AtkParam_Pc,11120000,1,atkObjDamage_Hp,154,set,132,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,atkPa,118,set,96,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,atkThunCorrection,355,set,436,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,damageLevelConvId_Friend,100040,set,100000,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,impactPower,98,set,80,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,PulseSpAtkBonusImpact_Guard,20,set,16,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,PulseSpAtkBonusImpact_JustGuard,20,set,16,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,residualImpactPower,98,set,80,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,staggerCriticalRate_Thun,90,set,27,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120005,1,atkObjDamage_Hp,78,set,80,CORAL RIFLE - IB-C03W1: WLT 011 (Blast)
+AtkParam_Pc,11120005,1,atkPa,42,set,44,CORAL RIFLE - IB-C03W1: WLT 011 (Blast)
+AtkParam_Pc,11120005,1,atkThunCorrection,25,set,46,CORAL RIFLE - IB-C03W1: WLT 011 (Blast)
+AtkParam_Pc,11120005,1,damageLevelConvId_Friend,100040,set,100000,CORAL RIFLE - IB-C03W1: WLT 011 (Blast)
+AtkParam_Pc,11120005,1,impactPower,35,set,36,CORAL RIFLE - IB-C03W1: WLT 011 (Blast)
+AtkParam_Pc,11120005,1,residualImpactPower,35,set,36,CORAL RIFLE - IB-C03W1: WLT 011 (Blast)
+AtkParam_Pc,11120005,1,staggerCriticalRate_Thun,90,set,27,CORAL RIFLE - IB-C03W1: WLT 011 (Blast)
+AtkParam_Pc,11120100,1,atkThunCorrection,965,set,1254,CORAL RIFLE - IB-C03W1: WLT 011 (Charged)
+AtkParam_Pc,11120100,1,damageLevelConvId_Friend,100050,set,100000,CORAL RIFLE - IB-C03W1: WLT 011 (Charged)
+AtkParam_Pc,11120100,1,impactPower,720,set,700,CORAL RIFLE - IB-C03W1: WLT 011 (Charged)
+AtkParam_Pc,11120100,1,staggerCriticalRate_Thun,90,set,27,CORAL RIFLE - IB-C03W1: WLT 011 (Charged)
+AtkParam_Pc,11120105,1,atkThunCorrection,156,set,203,CORAL RIFLE - IB-C03W1: WLT 011 (Charged Blast)
+AtkParam_Pc,11120105,1,damageLevelConvId_Friend,100050,set,100000,CORAL RIFLE - IB-C03W1: WLT 011 (Charged Blast)
+AtkParam_Pc,11120105,1,impactPower,56,set,40,CORAL RIFLE - IB-C03W1: WLT 011 (Charged Blast)
+AtkParam_Pc,11120105,1,staggerCriticalRate_Thun,90,set,27,CORAL RIFLE - IB-C03W1: WLT 011 (Charged Blast)
+AtkParam_Pc,11120110,1,atkThunCorrection,315,set,500,CORAL RIFLE - IB-C03W1: WLT 011 (Full Charged)
+AtkParam_Pc,11120110,1,damageLevelConvId_Friend,100050,set,100000,CORAL RIFLE - IB-C03W1: WLT 011 (Full Charged)
+AtkParam_Pc,11120110,1,impactPower,450,set,380,CORAL RIFLE - IB-C03W1: WLT 011 (Full Charged)
+AtkParam_Pc,11120110,1,residualImpactPower,450,set,380,CORAL RIFLE - IB-C03W1: WLT 011 (Full Charged)
+AtkParam_Pc,11120110,1,staggerCriticalRate_Thun,90,set,27,CORAL RIFLE - IB-C03W1: WLT 011 (Full Charged)
+AtkParam_Pc,11120120,1,atkThunCorrection,830,set,1079,CORAL RIFLE - IB-C03W1: WLT 011 (Full Charged)
+AtkParam_Pc,11120120,1,damageLevelConvId_Friend,100050,set,100000,CORAL RIFLE - IB-C03W1: WLT 011 (Full Charged)
+AtkParam_Pc,11120120,1,impactPower,450,set,380,CORAL RIFLE - IB-C03W1: WLT 011 (Full Charged)
+AtkParam_Pc,11120120,1,residualImpactPower,450,set,380,CORAL RIFLE - IB-C03W1: WLT 011 (Full Charged)
+AtkParam_Pc,11120120,1,staggerCriticalRate_Thun,90,set,27,CORAL RIFLE - IB-C03W1: WLT 011 (Full Charged)
+AtkParam_Pc,11130000,1,atkMagCorrection,443,set,466,LASER RIFLE - VE-66LRA
+AtkParam_Pc,11130000,1,damageLevelConvId_Friend,100040,set,100000,LASER RIFLE - VE-66LRA
+AtkParam_Pc,11130000,1,staggerCriticalRate_Mag,40,set,12,LASER RIFLE - VE-66LRA
+AtkParam_Pc,11130100,1,damageLevelConvId_Friend,100050,set,100000,LASER RIFLE - VE-66LRA (Charged)
+AtkParam_Pc,11130100,1,staggerCriticalRate_Mag,40,set,12,LASER RIFLE - VE-66LRA (Charged)
+AtkParam_Pc,11200000,1,damageLevelConvId_Friend,100030,set,100000,PLASMA RIFLE - Vvc-760PR
+AtkParam_Pc,11200005,1,damageLevelConvId_Friend,100030,set,100000,PLASMA RIFLE - Vvc-760PR (Blast)
+AtkParam_Pc,11200005,1,staggerCriticalRate_Mag,25,set,8,PLASMA RIFLE - Vvc-760PR (Blast)
+AtkParam_Pc,11200100,1,damageLevelConvId_Friend,100030,set,100000,PLASMA RIFLE - Vvc-760PR (Charged)
+AtkParam_Pc,11200105,1,damageLevelConvId_Friend,100030,set,100000,PLASMA RIFLE - Vvc-760PR (Charged Blast)
+AtkParam_Pc,11200105,1,staggerCriticalRate_Mag,25,set,8,PLASMA RIFLE - Vvc-760PR (Charged Blast)
+AtkParam_Pc,11210000,1,damageLevelConvId_Friend,100030,set,100000,MULTI ENERGY RIFLE - 44-142 KRSV
+AtkParam_Pc,11210000,1,knockbackMPS,85,set,120,MULTI ENERGY RIFLE - 44-142 KRSV
+AtkParam_Pc,11210005,1,atkObjDamage_Hp,86,set,78,MULTI ENERGY RIFLE - 44-142 KRSV (Blast)
+AtkParam_Pc,11210005,1,atkPa,36,set,28,MULTI ENERGY RIFLE - 44-142 KRSV (Blast)
+AtkParam_Pc,11210005,1,damageLevelConvId_Friend,100030,set,100000,MULTI ENERGY RIFLE - 44-142 KRSV (Blast)
+AtkParam_Pc,11210005,1,impactPower,36,set,28,MULTI ENERGY RIFLE - 44-142 KRSV (Blast)
+AtkParam_Pc,11210005,1,knockbackMPS,20,set,120,MULTI ENERGY RIFLE - 44-142 KRSV (Blast)
+AtkParam_Pc,11210005,1,residualImpactPower,25,set,19,MULTI ENERGY RIFLE - 44-142 KRSV (Blast)
+AtkParam_Pc,11210005,1,staggerCriticalRate_Mag,25,set,8,MULTI ENERGY RIFLE - 44-142 KRSV (Blast)
+AtkParam_Pc,11210100,1,atkMagCorrection,1098,set,1980,MULTI ENERGY RIFLE - 44-142 KRSV (Charged)
+AtkParam_Pc,11210100,1,damageLevelConvId_Friend,100050,set,100000,MULTI ENERGY RIFLE - 44-142 KRSV (Charged)
+AtkParam_Pc,11210100,1,knockbackMPS,85,set,120,MULTI ENERGY RIFLE - 44-142 KRSV (Charged)
+AtkParam_Pc,11210100,1,staggerCriticalRate_Mag,40,set,12,MULTI ENERGY RIFLE - 44-142 KRSV (Charged)
+AtkParam_Pc,11210110,1,atkMagCorrection,1370,set,1980,MULTI ENERGY RIFLE - 44-142 KRSV (Full Charged)
+AtkParam_Pc,11210110,1,damageLevelConvId_Friend,100050,set,100000,MULTI ENERGY RIFLE - 44-142 KRSV (Full Charged)
+AtkParam_Pc,11210110,1,knockbackMPS,85,set,120,MULTI ENERGY RIFLE - 44-142 KRSV (Full Charged)
+AtkParam_Pc,11210110,1,staggerCriticalRate_Mag,45,set,14,MULTI ENERGY RIFLE - 44-142 KRSV (Full Charged)
+AtkParam_Pc,11210111,1,damageLevelConvId_Friend,100040,set,100000,MULTI ENERGY RIFLE - 44-142 KRSV (Full Charged) (Unk)
+AtkParam_Pc,11210115,1,atkMagCorrection,144,set,400,MULTI ENERGY RIFLE - 44-142 KRSV (Full Charged Blast)
+AtkParam_Pc,11210115,1,damageLevelConvId,100040,set,100050,MULTI ENERGY RIFLE - 44-142 KRSV (Full Charged Blast)
+AtkParam_Pc,11210115,1,damageLevelConvId_Friend,100040,set,100000,MULTI ENERGY RIFLE - 44-142 KRSV (Full Charged Blast)
+AtkParam_Pc,11210115,1,knockbackMPS,20,set,120,MULTI ENERGY RIFLE - 44-142 KRSV (Full Charged Blast)
+AtkParam_Pc,11210115,1,staggerCriticalRate_Mag,25,set,12,MULTI ENERGY RIFLE - 44-142 KRSV (Full Charged Blast)
+AtkParam_Pc,11300000,1,damageLevelConvId_Friend,100040,set,100000,PULSE GUN - HI-16: GU-Q1
+AtkParam_Pc,11300000,1,staggerCriticalRate_Mag,40,set,12,PULSE GUN - HI-16: GU-Q1
+AtkParam_Pc,11310000,1,damageLevelConvId_Friend,100040,set,100000,PULSE GUN - HI-18: GU-A2
+AtkParam_Pc,11310000,1,staggerCriticalRate_Mag,50,set,15,PULSE GUN - HI-18: GU-A2
+AtkParam_Pc,11400000,1,damageLevelConvId_Friend,100040,set,100000,LASER RIFLE - VE-66LRB
+AtkParam_Pc,11400000,1,staggerCriticalRate_Mag,45,set,14,LASER RIFLE - VE-66LRB
+AtkParam_Pc,11400100,1,damageLevelConvId_Friend,100050,set,100000,LASER RIFLE - VE-66LRB (Charged)
+AtkParam_Pc,11400100,1,staggerCriticalRate_Mag,45,set,14,LASER RIFLE - VE-66LRB (Charged)
+AtkParam_Pc,11500000,1,damageLevelConvId_Friend,100040,set,100000,LASER SHOTGUN - WUERGER/66E
+AtkParam_Pc,11500000,1,staggerCriticalRate_Mag,45,set,14,LASER SHOTGUN - WUERGER/66E
+AtkParam_Pc,11500100,1,atkMagCorrection,1820,set,1459,LASER SHOTGUN - WUERGER/66E (Charged)
+AtkParam_Pc,11500100,1,damageLevelConvId_Friend,100050,set,100000,LASER SHOTGUN - WUERGER/66E (Charged)
+AtkParam_Pc,11500100,1,staggerCriticalRate_Mag,95,set,28,LASER SHOTGUN - WUERGER/66E (Charged)
+AtkParam_Pc,11510000,1,damageLevelConvId_Friend,100040,set,100000,LASER SHOTGUN - VP-66LS
+AtkParam_Pc,11510000,1,staggerCriticalRate_Mag,45,set,14,LASER SHOTGUN - VP-66LS
+AtkParam_Pc,11510100,1,damageLevelConvId_Friend,100050,set,100000,LASER SHOTGUN - VP-66LS (Charged)
+AtkParam_Pc,11510100,1,residualImpactPower,488,set,460,LASER SHOTGUN - VP-66LS (Charged)
+AtkParam_Pc,11510100,1,staggerCriticalRate_Mag,60,set,18,LASER SHOTGUN - VP-66LS (Charged)
+AtkParam_Pc,11510105,1,damageLevelConvId_Friend,100050,set,100000,LASER SHOTGUN - VP-66LS (Charged Blast)
+AtkParam_Pc,11510105,1,residualImpactPower,488,set,460,LASER SHOTGUN - VP-66LS (Charged Blast)
+AtkParam_Pc,11510105,1,staggerCriticalRate_Mag,60,set,18,LASER SHOTGUN - VP-66LS (Charged Blast)
+AtkParam_Pc,11520000,1,damageLevelConvId_Friend,100030,set,100000,PLASMA RIFLE - IA-C01W1: NEBULA
+AtkParam_Pc,11520005,1,damageLevelConvId_Friend,100030,set,100000,PLASMA RIFLE - IA-C01W1: NEBULA (Blast)
+AtkParam_Pc,11520005,1,staggerCriticalRate_Mag,25,set,8,PLASMA RIFLE - IA-C01W1: NEBULA (Blast)
+AtkParam_Pc,11520100,1,damageLevelConvId_Friend,100030,set,100000,PLASMA RIFLE - IA-C01W1: NEBULA (Charged Blast)
+AtkParam_Pc,11520105,1,damageLevelConvId_Friend,100030,set,100000,PLASMA RIFLE - IA-C01W1: NEBULA (Charged Blast)
+AtkParam_Pc,11520105,1,staggerCriticalRate_Mag,25,set,8,PLASMA RIFLE - IA-C01W1: NEBULA (Charged Blast)
+AtkParam_Pc,11530000,1,damageLevelConvId_Friend,100030,set,100000,CORAL RIFLE - IA-C01W6: NB-REDSHIFT
+AtkParam_Pc,11530000,1,staggerCriticalRate_Thun,90,set,27,CORAL RIFLE - IA-C01W6: NB-REDSHIFT
+AtkParam_Pc,11530005,1,damageLevelConvId_Friend,100030,set,100000,CORAL RIFLE - IA-C01W6: NB-REDSHIFT (Blast)
+AtkParam_Pc,11530005,1,staggerCriticalRate_Thun,90,set,27,CORAL RIFLE - IA-C01W6: NB-REDSHIFT (Blast)
+AtkParam_Pc,11530100,1,damageLevelConvId_Friend,100030,set,100000,CORAL RIFLE - IA-C01W6: NB-REDSHIFT (Charged)
+AtkParam_Pc,11530100,1,staggerCriticalRate_Thun,90,set,27,CORAL RIFLE - IA-C01W6: NB-REDSHIFT (Charged)
+AtkParam_Pc,11530105,1,damageLevelConvId_Friend,100030,set,100000,CORAL RIFLE - IA-C01W6: NB-REDSHIFT (Charged Blast)
+AtkParam_Pc,11530105,1,staggerCriticalRate_Thun,90,set,27,CORAL RIFLE - IA-C01W6: NB-REDSHIFT (Charged Blast)
+AtkParam_Pc,11600000,1,staggerCriticalRate_Fire,15,set,4,FLAMETHROWER - WB-0000 BAD COOK
+AtkParam_Pc,11700000,1,damageLevelConvId,100040,set,100050,DETONATING BAZOOKA - 44-141 JVLN ALPHA
+AtkParam_Pc,11700000,1,damageLevelConvId_Friend,100040,set,100000,DETONATING BAZOOKA - 44-141 JVLN ALPHA
+AtkParam_Pc,11700000,1,knockbackMPS,20,set,120,DETONATING BAZOOKA - 44-141 JVLN ALPHA
+AtkParam_Pc,11700005,1,atkFireCorrection,275,set,150,DETONATING BAZOOKA - 44-141 JVLN ALPHA (Blast)
+AtkParam_Pc,11700005,1,damageLevelConvId,100040,set,100050,DETONATING BAZOOKA - 44-141 JVLN ALPHA (Blast)
+AtkParam_Pc,11700005,1,damageLevelConvId_Friend,100040,set,100000,DETONATING BAZOOKA - 44-141 JVLN ALPHA (Blast)
+AtkParam_Pc,11700005,1,impactPower,750,set,400,DETONATING BAZOOKA - 44-141 JVLN ALPHA (Blast)
+AtkParam_Pc,11700005,1,residualImpactPower,425,set,105,DETONATING BAZOOKA - 44-141 JVLN ALPHA (Blast)
+AtkParam_Pc,11700005,1,staggerCriticalRate_Fire,120,set,50,DETONATING BAZOOKA - 44-141 JVLN ALPHA (Blast)
+AtkParam_Pc,11700006,1,atkFireCorrection,275,set,150,DETONATING BAZOOKA - 44-141 JVLN ALPHA (Blast)
+AtkParam_Pc,11700006,1,damageLevelConvId,100040,set,100050,DETONATING BAZOOKA - 44-141 JVLN ALPHA (Blast)
+AtkParam_Pc,11700006,1,damageLevelConvId_Friend,100040,set,100000,DETONATING BAZOOKA - 44-141 JVLN ALPHA (Blast)
+AtkParam_Pc,11700006,1,knockbackMPS,20,set,120,DETONATING BAZOOKA - 44-141 JVLN ALPHA (Blast)
+AtkParam_Pc,11700006,1,staggerCriticalRate_Fire,120,set,50,DETONATING BAZOOKA - 44-141 JVLN ALPHA (Blast)
+AtkParam_Pc,11800000,1,damageLevelConvId_Friend,100040,set,100000,STUN GUN - VP-66EG
+AtkParam_Pc,11800000,1,staggerCriticalRate_Phys,95,set,28,STUN GUN - VP-66EG
+AtkParam_Pc,11800005,1,damageLevelConvId_Friend,100040,set,100000,STUN GUN - VP-66EG (Interval)
+AtkParam_Pc,11800005,1,staggerCriticalRate_Mag,30,set,9,STUN GUN - VP-66EG (Interval)
+AtkParam_Pc,11900000,1,damageLevelConvId_Friend,100040,set,100000,SIEGE MISSILE LAUNCHER - WS-5000 APERITIF
+AtkParam_Pc,11900000,1,staggerCriticalRate_Fire,55,set,16,SIEGE MISSILE LAUNCHER - WS-5000 APERITIF
+AtkParam_Pc,11900005,1,damageLevelConvId_Friend,100040,set,100000,SIEGE MISSILE LAUNCHER - WS-5000 APERITIF
+AtkParam_Pc,12000000,1,damageLevelConvId_Friend,100040,set,100000,MACHINE GUN - MG-014 LUDLOW (Escape Mission Variant)
+AtkParam_Pc,12200000,1,staggerCriticalRate_Phys,50,set,15,
+AtkParam_Pc,12200001,1,staggerCriticalRate_Phys,50,set,15,
+AtkParam_Pc,12300000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,12300000,1,staggerCriticalRate_Phys,100,set,30,
+AtkParam_Pc,12400000,1,damageLevelConvId_Friend,9,set,100000,
+AtkParam_Pc,12400000,1,staggerCriticalRate_Phys,40,set,12,
+AtkParam_Pc,12500000,1,damageLevelConvId_Friend,100040,set,100000,
+AtkParam_Pc,12500000,1,staggerCriticalRate_Phys,50,set,15,
+AtkParam_Pc,12510000,1,damageLevelConvId_Friend,100040,set,100000,
+AtkParam_Pc,12510000,1,staggerCriticalRate_Phys,40,set,12,
+AtkParam_Pc,13000000,1,staggerCriticalRate_Mag,45,set,14,PULSE MISSILE LAUNCHER - PFAU/66D
+AtkParam_Pc,13000005,1,staggerCriticalRate_Mag,45,set,14,PULSE MISSILE LAUNCHER - PFAU/66D
+AtkParam_Pc,13000100,1,staggerCriticalRate_Mag,45,set,14,PULSE MISSILE LAUNCHER - PFAU/66D
+AtkParam_Pc,13000105,1,staggerCriticalRate_Mag,45,set,14,PULSE MISSILE LAUNCHER - PFAU/66D
+AtkParam_Pc,20000000,1,damageLevelConvId_Friend,100040,set,100000,
+AtkParam_Pc,20000000,1,staggerCriticalRate_Mag,200,set,60,
+AtkParam_Pc,20000010,1,damageLevelConvId_Friend,100040,set,100000,
+AtkParam_Pc,20000010,1,staggerCriticalRate_Mag,200,set,60,
+AtkParam_Pc,20000100,1,damageLevelConvId_Friend,100050,set,100000,
+AtkParam_Pc,20000100,1,staggerCriticalRate_Mag,200,set,60,
+AtkParam_Pc,20010000,1,atkThunCorrection,1460,set,1755,CORAL OSCILLATOR - IB-C03W2: WLT 101
+AtkParam_Pc,20010000,1,damageLevelConvId_Friend,100040,set,100000,CORAL OSCILLATOR - IB-C03W2: WLT 101
+AtkParam_Pc,20010010,1,atkThunCorrection,1750,set,2275,CORAL OSCILLATOR - IB-C03W2: WLT 101 (Unk)
+AtkParam_Pc,20010010,1,damageLevelConvId_Friend,100040,set,100000,CORAL OSCILLATOR - IB-C03W2: WLT 101 (Unk)
+AtkParam_Pc,20010100,1,atkThunCorrection,1950,set,2535,CORAL OSCILLATOR - IB-C03W2: WLT 101 (Charged)
+AtkParam_Pc,20010100,1,damageLevelConvId_Friend,100050,set,100000,CORAL OSCILLATOR - IB-C03W2: WLT 101 (Charged)
+AtkParam_Pc,20020000,1,damageLevelConvId_Friend,100040,set,100000,LIGHT WAVE BLADE - IA-C01W2: MOONLIGHT (Attack 1)
+AtkParam_Pc,20020010,1,damageLevelConvId_Friend,100050,set,100000,LIGHT WAVE BLADE - IA-C01W2: MOONLIGHT (Attack 2)
+AtkParam_Pc,20020100,1,atkMagCorrection,2310,set,2010,LIGHT WAVE BLADE - IA-C01W2: MOONLIGHT (Charged)
+AtkParam_Pc,20020100,1,damageLevelConvId_Friend,100050,set,100000,LIGHT WAVE BLADE - IA-C01W2: MOONLIGHT (Charged)
+AtkParam_Pc,20030000,1,damageLevelConvId_Friend,100040,set,100000,CORAL OSCILLATOR - IA-C01W7: ML-REDSHIFT (Attack 1)
+AtkParam_Pc,20030010,1,damageLevelConvId_Friend,100050,set,100000,CORAL OSCILLATOR - IA-C01W7: ML-REDSHIFT (Attack 2)
+AtkParam_Pc,20030100,1,damageLevelConvId_Friend,100050,set,100000,CORAL OSCILLATOR - IA-C01W7: ML-REDSHIFT (Charged)
+AtkParam_Pc,20100000,1,damageLevelConvId_Friend,100040,set,100000,PULSE BLADE - HI-32: BU-TT/A (Attack 1)
+AtkParam_Pc,20100010,1,damageLevelConvId_Friend,100050,set,100000,PULSE BLADE - HI-32: BU-TT/A (Attack 2)
+AtkParam_Pc,20100100,1,damageLevelConvId_Friend,100050,set,100000,PULSE BLADE - HI-32: BU-TT/A (Charged)
+AtkParam_Pc,20100110,1,damageLevelConvId_Friend,100050,set,100000,PULSE BLADE - HI-32: BU-TT/A (Unk)
+AtkParam_Pc,20100200,1,damageLevelConvId_Friend,100040,set,100000,PULSE BLADE - HI-32: BU-TT/A (Unk)
+AtkParam_Pc,20100300,1,damageLevelConvId_Friend,100050,set,100000,PULSE BLADE - HI-32: BU-TT/A (Unk)
+AtkParam_Pc,20200000,1,addEndPermanentStunValue,600,set,1000,LASER BLADE - Vvc-770LB
+AtkParam_Pc,20200000,1,damageLevelConvId_Friend,100040,set,100000,LASER BLADE - Vvc-770LB
+AtkParam_Pc,20200100,1,atkMagCorrection,1450,set,1170,LASER BLADE - Vvc-770LB (Charged 1)
+AtkParam_Pc,20200100,1,damageLevelConvId_Friend,100040,set,100000,LASER BLADE - Vvc-770LB (Charged 1)
+AtkParam_Pc,20200100,1,residualImpactPower,360,set,280,LASER BLADE - Vvc-770LB (Charged 1)
+AtkParam_Pc,20200110,1,atkMagCorrection,1450,set,1170,LASER BLADE - Vvc-770LB (Charged 2)
+AtkParam_Pc,20200110,1,damageLevelConvId_Friend,100050,set,100000,LASER BLADE - Vvc-770LB (Charged 2)
+AtkParam_Pc,20200110,1,residualImpactPower,360,set,280,LASER BLADE - Vvc-770LB (Charged 2)
+AtkParam_Pc,20300000,1,damageLevelConvId_Friend,100040,set,100000,LASER SLICER - Vvc-774LS (Attack 1- Charge Rush)
+AtkParam_Pc,20300010,1,damageLevelConvId_Friend,100040,set,100000,LASER SLICER - Vvc-774LS (Attack 2)
+AtkParam_Pc,20300020,1,damageLevelConvId_Friend,100040,set,100000,LASER SLICER - Vvc-774LS (Unk)
+AtkParam_Pc,20300030,1,damageLevelConvId_Friend,100040,set,100000,LASER SLICER - Vvc-774LS (Unk)
+AtkParam_Pc,20300100,1,damageLevelConvId_Friend,100050,set,100000,LASER SLICER - Vvc-774LS (Charged)
+AtkParam_Pc,20300110,1,damageLevelConvId_Friend,100050,set,100000,LASER SLICER - Vvc-774LS (Unk)
+AtkParam_Pc,20300120,1,damageLevelConvId_Friend,100050,set,100000,LASER SLICER - Vvc-774LS (Unk)
+AtkParam_Pc,20400000,1,damageLevelConvId_Friend,100040,set,100000,LASER DAGGER - VP-67LD (Attack 1)
+AtkParam_Pc,20400010,1,damageLevelConvId_Friend,100040,set,100000,LASER DAGGER - VP-67LD (Attack 2)
+AtkParam_Pc,20400020,1,damageLevelConvId_Friend,100050,set,100000,LASER DAGGER - VP-67LD (Attack 3)
+AtkParam_Pc,20400100,1,damageLevelConvId_Friend,100050,set,100000,LASER DAGGER - VP-67LD (Charged Late)
+AtkParam_Pc,20400101,1,damageLevelConvId_Friend,100050,set,100000,LASER DAGGER - VP-67LD (Charged Early)
+AtkParam_Pc,20400200,1,atkObjDamage_Hp,1,set,360,LASER DAGGER - VP-67LD (Unk)
+AtkParam_Pc,20400200,1,atkPa,700,set,310,LASER DAGGER - VP-67LD (Unk)
+AtkParam_Pc,20400200,1,damageLevelConvId_Friend,100040,set,100000,LASER DAGGER - VP-67LD (Unk)
+AtkParam_Pc,20400200,1,impactPower,700,set,310,LASER DAGGER - VP-67LD (Unk)
+AtkParam_Pc,20400200,1,residualImpactPower,560,set,120,LASER DAGGER - VP-67LD (Unk)
+AtkParam_Pc,20400300,1,atkObjDamage_Hp,1,set,1300,LASER DAGGER - VP-67LD (Unk)
+AtkParam_Pc,20400300,1,atkPa,1380,set,1250,LASER DAGGER - VP-67LD (Unk)
+AtkParam_Pc,20400300,1,damageLevelConvId_Friend,100050,set,100000,LASER DAGGER - VP-67LD (Unk)
+AtkParam_Pc,20400300,1,impactPower,1380,set,1250,LASER DAGGER - VP-67LD (Unk)
+AtkParam_Pc,20400300,1,residualImpactPower,1104,set,375,LASER DAGGER - VP-67LD (Unk)
+AtkParam_Pc,20500000,1,atkObjDamage_Hp,1145,set,1087,LASER LANCE - VE-67LLA
+AtkParam_Pc,20500000,1,atkPa,1104,set,1048,LASER LANCE - VE-67LLA
+AtkParam_Pc,20500000,1,damageLevelConvId_Friend,100060,set,100000,LASER LANCE - VE-67LLA
+AtkParam_Pc,20500000,1,PulseSpAtkBonusImpact_Guard,304,set,248,LASER LANCE - VE-67LLA
+AtkParam_Pc,20500000,1,PulseSpAtkBonusImpact_JustGuard,304,set,248,LASER LANCE - VE-67LLA
+AtkParam_Pc,20500100,1,atkObjDamage_Hp,331,set,301,LASER LANCE - VE-67LLA (Charged 1)
+AtkParam_Pc,20500100,1,atkPa,290,set,262,LASER LANCE - VE-67LLA (Charged 1)
+AtkParam_Pc,20500100,1,damageLevelConvId_Friend,100040,set,100000,LASER LANCE - VE-67LLA (Charged 1)
+AtkParam_Pc,20500100,1,impactPower,210,set,200,LASER LANCE - VE-67LLA (Charged 1)
+AtkParam_Pc,20500100,1,PulseSpAtkBonusImpact_Guard,80,set,62,LASER LANCE - VE-67LLA (Charged 1)
+AtkParam_Pc,20500100,1,PulseSpAtkBonusImpact_JustGuard,80,set,62,LASER LANCE - VE-67LLA (Charged 1)
+AtkParam_Pc,20500100,1,residualImpactPower,104,set,100,LASER LANCE - VE-67LLA (Charged 1)
+AtkParam_Pc,20500101,1,atkObjDamage_Hp,1173,set,1087,LASER LANCE - VE-67LLA (Charged 2)
+AtkParam_Pc,20500101,1,atkPa,1132,set,1048,LASER LANCE - VE-67LLA (Charged 2)
+AtkParam_Pc,20500101,1,damageLevelConvId_Friend,100060,set,100000,LASER LANCE - VE-67LLA (Charged 2)
+AtkParam_Pc,20500101,1,impactPower,820,set,800,LASER LANCE - VE-67LLA (Charged 2)
+AtkParam_Pc,20500101,1,PulseSpAtkBonusImpact_Guard,312,set,248,LASER LANCE - VE-67LLA (Charged 2)
+AtkParam_Pc,20500101,1,PulseSpAtkBonusImpact_JustGuard,312,set,248,LASER LANCE - VE-67LLA (Charged 2)
+AtkParam_Pc,20500101,1,residualImpactPower,440,set,400,LASER LANCE - VE-67LLA (Charged 2)
+AtkParam_Pc,20600000,1,damageLevelConvId_Friend,100040,set,100000,CHAINSAW - WB-0010 DOUBLE TROUBLE (Attack 1)
+AtkParam_Pc,20600010,1,damageLevelConvId_Friend,100040,set,100000,CHAINSAW - WB-0010 DOUBLE TROUBLE (Attack 2)
+AtkParam_Pc,20600020,1,damageLevelConvId_Friend,100030,set,100000,CHAINSAW - WB-0010 DOUBLE TROUBLE (Hold)
+AtkParam_Pc,20600100,1,damageLevelConvId_Friend,100040,set,100000,CHAINSAW - WB-0010 DOUBLE TROUBLE (Charged)
+AtkParam_Pc,20600101,1,damageLevelConvId_Friend,100060,set,100000,CHAINSAW - WB-0010 DOUBLE TROUBLE (Charged Finisher)
+AtkParam_Pc,20700000,1,atkObjDamage_Hp,1022,set,1193,PLASMA THROWER - 44-143 HMMR (Attack 1)
+AtkParam_Pc,20700000,1,atkPa,980,set,1151,PLASMA THROWER - 44-143 HMMR (Attack 1)
+AtkParam_Pc,20700000,1,atkPhysCorrection,1208,set,1381,PLASMA THROWER - 44-143 HMMR (Attack 1)
+AtkParam_Pc,20700000,1,damageLevelConvId_Friend,100040,set,100000,PLASMA THROWER - 44-143 HMMR (Attack 1)
+AtkParam_Pc,20700000,1,impactPower,690,set,810,PLASMA THROWER - 44-143 HMMR (Attack 1)
+AtkParam_Pc,20700000,1,PulseSpAtkBonusImpact_Guard,290,set,341,PLASMA THROWER - 44-143 HMMR (Attack 1)
+AtkParam_Pc,20700000,1,PulseSpAtkBonusImpact_JustGuard,290,set,341,PLASMA THROWER - 44-143 HMMR (Attack 1)
+AtkParam_Pc,20700000,1,residualImpactPower,440,set,520,PLASMA THROWER - 44-143 HMMR (Attack 1)
+AtkParam_Pc,20700001,1,atkObjDamage_Hp,1022,set,1193,PLASMA THROWER - 44-143 HMMR (Attack 2)
+AtkParam_Pc,20700001,1,atkPa,980,set,1151,PLASMA THROWER - 44-143 HMMR (Attack 2)
+AtkParam_Pc,20700001,1,atkPhysCorrection,1208,set,1381,PLASMA THROWER - 44-143 HMMR (Attack 2)
+AtkParam_Pc,20700001,1,damageLevelConvId_Friend,100050,set,100000,PLASMA THROWER - 44-143 HMMR (Attack 2)
+AtkParam_Pc,20700001,1,impactPower,690,set,810,PLASMA THROWER - 44-143 HMMR (Attack 2)
+AtkParam_Pc,20700001,1,PulseSpAtkBonusImpact_Guard,290,set,341,PLASMA THROWER - 44-143 HMMR (Attack 2)
+AtkParam_Pc,20700001,1,PulseSpAtkBonusImpact_JustGuard,290,set,341,PLASMA THROWER - 44-143 HMMR (Attack 2)
+AtkParam_Pc,20700001,1,residualImpactPower,440,set,520,PLASMA THROWER - 44-143 HMMR (Attack 2)
+AtkParam_Pc,20700009,1,damageLevelConvId_Friend,100040,set,100000,PLASMA THROWER - 44-143 HMMR (String)
+AtkParam_Pc,20700010,1,damageLevelConvId_Friend,100030,set,100000,PLASMA THROWER - 44-143 HMMR (Hold)
+AtkParam_Pc,20700100,1,damageLevelConvId_Friend,100050,set,100000,PLASMA THROWER - 44-143 HMMR (Charged)
+AtkParam_Pc,20700101,1,damageLevelConvId_Friend,100040,set,100000,PLASMA THROWER - 44-143 HMMR (Charged Bullet)
+AtkParam_Pc,20700102,1,damageLevelConvId_Friend,100040,set,100000,PLASMA THROWER - 44-143 HMMR (Charged Blast)
+AtkParam_Pc,20700109,1,damageLevelConvId_Friend,100040,set,100000,PLASMA THROWER - 44-143 HMMR (Charged String)
+AtkParam_Pc,20800000,1,damageLevelConvId_Friend,100050,set,100000,PILE BUNKER - PB-033M ASHMEAD
+AtkParam_Pc,20800100,1,damageLevelConvId_Friend,100060,set,100000,PILE BUNKER - PB-033M ASHMEAD (Charged Major)
+AtkParam_Pc,20800101,1,damageLevelConvId_Friend,100050,set,100000,PILE BUNKER - PB-033M ASHMEAD (Charged Minor)
+AtkParam_Pc,20900000,1,atkPhysCorrection,293,set,229,STUN BATON - VP-67EB (Attack 1)
+AtkParam_Pc,20900000,1,damageLevelConvId_Friend,100030,set,100000,STUN BATON - VP-67EB (Attack 1)
+AtkParam_Pc,20900010,1,atkPhysCorrection,293,set,229,STUN BATON - VP-67EB (Attack 2-1)
+AtkParam_Pc,20900010,1,damageLevelConvId_Friend,100030,set,100000,STUN BATON - VP-67EB (Attack 2-1)
+AtkParam_Pc,20900011,1,atkPhysCorrection,293,set,229,STUN BATON - VP-67EB (Attack 2-2)
+AtkParam_Pc,20900011,1,damageLevelConvId_Friend,100040,set,100000,STUN BATON - VP-67EB (Attack 2-2)
+AtkParam_Pc,20900020,1,atkPhysCorrection,293,set,229,STUN BATON - VP-67EB (Attack 3-1)
+AtkParam_Pc,20900020,1,damageLevelConvId_Friend,100040,set,100000,STUN BATON - VP-67EB (Attack 3-1)
+AtkParam_Pc,20900021,1,atkPhysCorrection,293,set,229,STUN BATON - VP-67EB (Attack 3-2)
+AtkParam_Pc,20900021,1,damageLevelConvId_Friend,100040,set,100000,STUN BATON - VP-67EB (Attack 3-2)
+AtkParam_Pc,20900022,1,atkPhysCorrection,293,set,229,STUN BATON - VP-67EB (Attack 3-3)
+AtkParam_Pc,20900022,1,damageLevelConvId_Friend,100050,set,100000,STUN BATON - VP-67EB (Attack 3-3)
+AtkParam_Pc,20900100,1,atkPhysCorrection,1731,set,1221,STUN BATON - VP-67EB (Charged)
+AtkParam_Pc,20900100,1,damageLevelConvId_Friend,100040,set,100000,STUN BATON - VP-67EB (Charged)
+AtkParam_Pc,20900110,1,damageLevelConvId_Friend,100050,set,100000,STUN BATON - VP-67EB (Charged Bullet)
+AtkParam_Pc,20900111,1,damageLevelConvId_Friend,100050,set,100000,STUN BATON - VP-67EB (Charged Attach)
+AtkParam_Pc,20900115,1,damageLevelConvId_Friend,100050,set,100000,STUN BATON - VP-67EB (Charged Blast)
+AtkParam_Pc,21000000,1,damageLevelConvId_Friend,100050,set,100000,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU
+AtkParam_Pc,21000005,1,damageLevelConvId_Friend,100050,set,100000,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU (Blast)
+AtkParam_Pc,21000100,1,damageLevelConvId_Friend,100050,set,100000,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU (Charged)
+AtkParam_Pc,21000105,1,damageLevelConvId_Friend,100050,set,100000,EXPLOSIVE THROWER - DF-ET-09 TAI-YANG-SHOU (Charged Blast)
+AtkParam_Pc,30000000,1,damageLevelConvId_Friend,100040,set,100000,PLASMA MISSILE LAUNCHER - Vvc-703PM
+AtkParam_Pc,30000005,1,damageLevelConvId_Friend,100040,set,100000,PLASMA MISSILE LAUNCHER - Vvc-703PM (Blast)
+AtkParam_Pc,30000005,1,staggerCriticalRate_Mag,25,set,8,PLASMA MISSILE LAUNCHER - Vvc-703PM (Blast)
+AtkParam_Pc,30010000,1,damageLevelConvId_Friend,100040,set,100000,PLASMA MISSILE LAUNCHER - Vvc-70VPM
+AtkParam_Pc,30010005,1,damageLevelConvId_Friend,100040,set,100000,PLASMA MISSILE LAUNCHER - Vvc-70VPM (Blast)
+AtkParam_Pc,30010005,1,staggerCriticalRate_Mag,25,set,8,PLASMA MISSILE LAUNCHER - Vvc-70VPM (Blast)
+AtkParam_Pc,30020000,1,damageLevelConvId_Friend,100040,set,100000,PLASMA MISSILE LAUNCHER - Vvc-706PM
+AtkParam_Pc,30020005,1,damageLevelConvId_Friend,100040,set,100000,PLASMA MISSILE LAUNCHER - Vvc-706PM (Blast)
+AtkParam_Pc,30020005,1,staggerCriticalRate_Mag,25,set,8,PLASMA MISSILE LAUNCHER - Vvc-706PM (Blast)
+AtkParam_Pc,30100000,1,damageLevelConvId_Friend,100040,set,100000,ACTIVE HOMING MISSILE LAUNCHER - BML-G3/P05ACT-02
+AtkParam_Pc,30100000,1,staggerCriticalRate_Fire,65,set,20,ACTIVE HOMING MISSILE LAUNCHER - BML-G3/P05ACT-02
+AtkParam_Pc,30100005,1,damageLevelConvId_Friend,100040,set,100000,ACTIVE HOMING MISSILE LAUNCHER - BML-G3/P05ACT-02 (Blast)
+AtkParam_Pc,30100005,1,staggerCriticalRate_Fire,65,set,20,ACTIVE HOMING MISSILE LAUNCHER - BML-G3/P05ACT-02 (Blast)
+AtkParam_Pc,30110000,1,damageLevelConvId_Friend,100040,set,100000,ACTIVE HOMING MISSILE LAUNCHER - BML-G3/P04ACT-01
+AtkParam_Pc,30110000,1,staggerCriticalRate_Fire,65,set,20,ACTIVE HOMING MISSILE LAUNCHER - BML-G3/P04ACT-01
+AtkParam_Pc,30110005,1,damageLevelConvId_Friend,100040,set,100000,ACTIVE HOMING MISSILE LAUNCHER - BML-G3/P04ACT-01 (Blast)
+AtkParam_Pc,30110005,1,staggerCriticalRate_Fire,65,set,20,ACTIVE HOMING MISSILE LAUNCHER - BML-G3/P04ACT-01 (Blast)
+AtkParam_Pc,30200000,1,damageLevelConvId_Friend,100040,set,100000,MISSILE LAUNCHER - BML-G2/P03MLT-06
+AtkParam_Pc,30200000,1,staggerCriticalRate_Fire,45,set,14,MISSILE LAUNCHER - BML-G2/P03MLT-06
+AtkParam_Pc,30200005,1,damageLevelConvId_Friend,100040,set,100000,MISSILE LAUNCHER - BML-G2/P03MLT-06 (Blast)
+AtkParam_Pc,30210000,1,damageLevelConvId_Friend,100040,set,100000,MISSILE LAUNCHER - BML-G1/P20MLT-04
+AtkParam_Pc,30210000,1,staggerCriticalRate_Fire,45,set,14,MISSILE LAUNCHER - BML-G1/P20MLT-04
+AtkParam_Pc,30210005,1,damageLevelConvId_Friend,100040,set,100000,MISSILE LAUNCHER - BML-G1/P20MLT-04 (Blast)
+AtkParam_Pc,30220000,1,damageLevelConvId_Friend,100040,set,100000,MISSILE LAUNCHER - BML-G2/P05MLT-10
+AtkParam_Pc,30220000,1,staggerCriticalRate_Fire,45,set,14,MISSILE LAUNCHER - BML-G2/P05MLT-10
+AtkParam_Pc,30220005,1,damageLevelConvId_Friend,100040,set,100000,MISSILE LAUNCHER - BML-G2/P05MLT-10 (Blast)
+AtkParam_Pc,30300000,1,damageLevelConvId_Friend,100050,set,100000,CORAL MISSILE LAUNCHER - IB-C03W3: NGI 006
+AtkParam_Pc,30300000,1,staggerCriticalRate_Thun,65,set,20,CORAL MISSILE LAUNCHER - IB-C03W3: NGI 006
+AtkParam_Pc,30300005,1,damageLevelConvId_Friend,100050,set,100000,CORAL MISSILE LAUNCHER - IB-C03W3: NGI 006 (Blast)
+AtkParam_Pc,30300005,1,staggerCriticalRate_Thun,65,set,20,CORAL MISSILE LAUNCHER - IB-C03W3: NGI 006 (Blast)
+AtkParam_Pc,30300600,1,damageLevelConvId_Friend,100050,set,100000,CORAL MISSILE LAUNCHER - IB-C03W3: NGI 006 (Charged)
+AtkParam_Pc,30300600,1,staggerCriticalRate_Thun,65,set,20,CORAL MISSILE LAUNCHER - IB-C03W3: NGI 006 (Charged)
+AtkParam_Pc,30300601,1,damageLevelConvId_Friend,100050,set,100000,CORAL MISSILE LAUNCHER - IB-C03W3: NGI 006 (Charged Offshooter)
+AtkParam_Pc,30300602,1,damageLevelConvId_Friend,100050,set,100000,CORAL MISSILE LAUNCHER - IB-C03W3: NGI 006 (Charged)
+AtkParam_Pc,30300602,1,staggerCriticalRate_Thun,65,set,20,CORAL MISSILE LAUNCHER - IB-C03W3: NGI 006 (Charged)
+AtkParam_Pc,30300605,1,damageLevelConvId_Friend,100050,set,100000,CORAL MISSILE LAUNCHER - IB-C03W3: NGI 006 (Charged Blast)
+AtkParam_Pc,30300605,1,staggerCriticalRate_Thun,65,set,20,CORAL MISSILE LAUNCHER - IB-C03W3: NGI 006 (Charged Blast)
+AtkParam_Pc,30300606,1,damageLevelConvId_Friend,100040,set,100000,CORAL MISSILE LAUNCHER - IB-C03W3: NGI 006 (Charged Offshoot)
+AtkParam_Pc,30300606,1,staggerCriticalRate_Thun,65,set,20,CORAL MISSILE LAUNCHER - IB-C03W3: NGI 006 (Charged Offshoot)
+AtkParam_Pc,30400000,1,damageLevelConvId_Friend,100040,set,100000,VERTICAL MISSILE LAUNCHER - BML-G1/P07VTC-12 (Ascending)
+AtkParam_Pc,30400000,1,impactPower,0,set,89,VERTICAL MISSILE LAUNCHER - BML-G1/P07VTC-12 (Ascending)
+AtkParam_Pc,30400000,1,residualImpactPower,0,set,55,VERTICAL MISSILE LAUNCHER - BML-G1/P07VTC-12 (Ascending)
+AtkParam_Pc,30400001,1,damageLevelConvId_Friend,100040,set,100000,VERTICAL MISSILE LAUNCHER - BML-G1/P07VTC-12 (Descending)
+AtkParam_Pc,30400001,1,staggerCriticalRate_Fire,50,set,15,VERTICAL MISSILE LAUNCHER - BML-G1/P07VTC-12 (Descending)
+AtkParam_Pc,30400005,1,damageLevelConvId_Friend,100040,set,100000,VERTICAL MISSILE LAUNCHER - BML-G1/P07VTC-12 (Blast)
+AtkParam_Pc,30410000,1,damageLevelConvId_Friend,100040,set,100000,VERTICAL MISSILE LAUNCHER - BML-G1/P03VTC-08 (Ascending)
+AtkParam_Pc,30410000,1,impactPower,0,set,89,VERTICAL MISSILE LAUNCHER - BML-G1/P03VTC-08 (Ascending)
+AtkParam_Pc,30410000,1,residualImpactPower,0,set,55,VERTICAL MISSILE LAUNCHER - BML-G1/P03VTC-08 (Ascending)
+AtkParam_Pc,30410001,1,damageLevelConvId_Friend,100040,set,100000,VERTICAL MISSILE LAUNCHER - BML-G1/P03VTC-08 (Descending)
+AtkParam_Pc,30410001,1,staggerCriticalRate_Fire,50,set,15,VERTICAL MISSILE LAUNCHER - BML-G1/P03VTC-08 (Descending)
+AtkParam_Pc,30410005,1,damageLevelConvId_Friend,100040,set,100000,VERTICAL MISSILE LAUNCHER - BML-G1/P03VTC-08 (Blast)
+AtkParam_Pc,30420000,1,damageLevelConvId_Friend,100040,set,100000,VERTICAL MISSILE LAUNCHER - BML-G1/P01VTC-04 (Ascending)
+AtkParam_Pc,30420000,1,impactPower,0,set,89,VERTICAL MISSILE LAUNCHER - BML-G1/P01VTC-04 (Ascending)
+AtkParam_Pc,30420000,1,residualImpactPower,0,set,55,VERTICAL MISSILE LAUNCHER - BML-G1/P01VTC-04 (Ascending)
+AtkParam_Pc,30420001,1,damageLevelConvId_Friend,100040,set,100000,VERTICAL MISSILE LAUNCHER - BML-G1/P01VTC-04 (Descending)
+AtkParam_Pc,30420001,1,staggerCriticalRate_Fire,50,set,15,VERTICAL MISSILE LAUNCHER - BML-G1/P01VTC-04 (Descending)
+AtkParam_Pc,30420005,1,damageLevelConvId_Friend,100040,set,100000,VERTICAL MISSILE LAUNCHER - BML-G1/P01VTC-04 (Blast)
+AtkParam_Pc,30500000,1,damageLevelConvId_Friend,100040,set,100000,DETONATING MISSILE LAUNCHER - 45-091 JVLN BETA (Main)
+AtkParam_Pc,30500002,1,damageLevelConvId_Friend,100030,set,100000,DETONATING MISSILE LAUNCHER - 45-091 JVLN BETA (Trail)
+AtkParam_Pc,30500005,1,damageLevelConvId_Friend,100030,set,100000,DETONATING MISSILE LAUNCHER - 45-091 JVLN BETA (Blast)
+AtkParam_Pc,30500005,1,staggerCriticalRate_Fire,65,set,20,DETONATING MISSILE LAUNCHER - 45-091 JVLN BETA (Blast)
+AtkParam_Pc,30500010,1,damageLevelConvId_Friend,100030,set,100000,DETONATING MISSILE LAUNCHER - 45-091 JVLN BETA (Unk)
+AtkParam_Pc,30500010,1,staggerCriticalRate_Fire,20,set,6,DETONATING MISSILE LAUNCHER - 45-091 JVLN BETA (Unk)
+AtkParam_Pc,30500010,1,staggerCriticalRate_Mag,1,set,0,DETONATING MISSILE LAUNCHER - 45-091 JVLN BETA (Unk)
+AtkParam_Pc,30500010,1,staggerCriticalRate_Phys,1,set,0,DETONATING MISSILE LAUNCHER - 45-091 JVLN BETA (Unk)
+AtkParam_Pc,30500010,1,staggerCriticalRate_Thun,1,set,0,DETONATING MISSILE LAUNCHER - 45-091 JVLN BETA (Unk)
+AtkParam_Pc,30600000,1,damageLevelConvId_Friend,100050,set,100000,
+AtkParam_Pc,30600005,1,damageLevelConvId_Friend,100050,set,100000,
+AtkParam_Pc,30600005,1,staggerCriticalRate_Fire,50,set,15,
+AtkParam_Pc,30700000,1,damageLevelConvId_Friend,100040,set,100000,SCATTER MISSILE LAUNCHER - WS-5001 SOUP
+AtkParam_Pc,30700000,1,staggerCriticalRate_Fire,45,set,14,SCATTER MISSILE LAUNCHER - WS-5001 SOUP
+AtkParam_Pc,30700005,1,damageLevelConvId_Friend,100040,set,100000,SCATTER MISSILE LAUNCHER - WS-5001 SOUP (Blast)
+AtkParam_Pc,30800000,1,damageLevelConvId_Friend,100030,set,100000,DUAL MISSILE LAUNCHER - BML-G1/P32DUO-03
+AtkParam_Pc,30800000,1,staggerCriticalRate_Fire,50,set,15,DUAL MISSILE LAUNCHER - BML-G1/P32DUO-03
+AtkParam_Pc,30800001,1,damageLevelConvId_Friend,100030,set,100000,DUAL MISSILE LAUNCHER - BML-G1/P32DUO-03 (Active)
+AtkParam_Pc,30800001,1,staggerCriticalRate_Fire,50,set,15,DUAL MISSILE LAUNCHER - BML-G1/P32DUO-03 (Active)
+AtkParam_Pc,30800005,1,damageLevelConvId_Friend,100030,set,100000,DUAL MISSILE LAUNCHER - BML-G1/P32DUO-03 (Blast)
+AtkParam_Pc,30810000,1,damageLevelConvId_Friend,100030,set,100000,DUAL MISSILE LAUNCHER - BML-G2/P08DUO-03
+AtkParam_Pc,30810000,1,staggerCriticalRate_Fire,50,set,15,DUAL MISSILE LAUNCHER - BML-G2/P08DUO-03
+AtkParam_Pc,30810001,1,damageLevelConvId_Friend,100030,set,100000,DUAL MISSILE LAUNCHER - BML-G2/P08DUO-03 (Active)
+AtkParam_Pc,30810001,1,staggerCriticalRate_Fire,50,set,15,DUAL MISSILE LAUNCHER - BML-G2/P08DUO-03 (Active)
+AtkParam_Pc,30810005,1,damageLevelConvId_Friend,100030,set,100000,DUAL MISSILE LAUNCHER - BML-G2/P08DUO-03 (Blast)
+AtkParam_Pc,30820000,1,damageLevelConvId_Friend,100030,set,100000,DUAL MISSILE LAUNCHER - BML-G1/P31DUO-02
+AtkParam_Pc,30820000,1,staggerCriticalRate_Fire,50,set,15,DUAL MISSILE LAUNCHER - BML-G1/P31DUO-02
+AtkParam_Pc,30820001,1,damageLevelConvId_Friend,100030,set,100000,DUAL MISSILE LAUNCHER - BML-G1/P31DUO-02 (Active)
+AtkParam_Pc,30820001,1,staggerCriticalRate_Fire,50,set,15,DUAL MISSILE LAUNCHER - BML-G1/P31DUO-02 (Active)
+AtkParam_Pc,30820005,1,damageLevelConvId_Friend,100030,set,100000,DUAL MISSILE LAUNCHER - BML-G1/P31DUO-02 (Blast)
+AtkParam_Pc,30900000,1,damageLevelConvId_Friend,100040,set,100000,SPLIT MISSILE LAUNCHER - BML-G2/P19SPL-12
+AtkParam_Pc,30900000,1,staggerCriticalRate_Fire,40,set,12,SPLIT MISSILE LAUNCHER - BML-G2/P19SPL-12
+AtkParam_Pc,30900005,1,damageLevelConvId_Friend,100040,set,100000,SPLIT MISSILE LAUNCHER - BML-G2/P19SPL-12 (Blast)
+AtkParam_Pc,30910000,1,damageLevelConvId_Friend,100040,set,100000,SPLIT MISSILE LAUNCHER - BML-G2/P16SPL-08
+AtkParam_Pc,30910000,1,staggerCriticalRate_Fire,40,set,12,SPLIT MISSILE LAUNCHER - BML-G2/P16SPL-08
+AtkParam_Pc,30910005,1,damageLevelConvId_Friend,100040,set,100000,SPLIT MISSILE LAUNCHER - BML-G2/P16SPL-08 (Blast)
+AtkParam_Pc,30920000,1,damageLevelConvId_Friend,100040,set,100000,SPLIT MISSILE LAUNCHER - BML-G2/P17SPL-16
+AtkParam_Pc,30920000,1,staggerCriticalRate_Fire,40,set,12,SPLIT MISSILE LAUNCHER - BML-G2/P17SPL-16
+AtkParam_Pc,30920005,1,damageLevelConvId_Friend,100040,set,100000,SPLIT MISSILE LAUNCHER - BML-G2/P17SPL-16 (Blast)
+AtkParam_Pc,31000000,1,damageLevelConvId_Friend,100050,set,100000,GRENADE CANNON - SONGBIRDS
+AtkParam_Pc,31000000,1,staggerCriticalRate_Fire,40,set,12,GRENADE CANNON - SONGBIRDS
+AtkParam_Pc,31000005,1,damageLevelConvId_Friend,100050,set,100000,GRENADE CANNON - SONGBIRDS (Blast)
+AtkParam_Pc,31000005,1,staggerCriticalRate_Fire,40,set,12,GRENADE CANNON - SONGBIRDS (Blast)
+AtkParam_Pc,31100000,1,damageLevelConvId_Friend,100040,set,100000,NEEDLE MISSILE LAUNCHER - EL-PW-01 TRUENO
+AtkParam_Pc,31100000,1,staggerCriticalRate_Phys,115,set,34,NEEDLE MISSILE LAUNCHER - EL-PW-01 TRUENO
+AtkParam_Pc,31100005,1,damageLevelConvId_Friend,100040,set,100000,NEEDLE MISSILE LAUNCHER - EL-PW-01 TRUENO (Blast)
+AtkParam_Pc,31200000,1,damageLevelConvId_Friend,100040,set,100000,CONTAINER MISSILE LAUNCHER - BML-G1/P29CNT (Container Moving)
+AtkParam_Pc,31200000,1,staggerCriticalRate_Fire,65,set,20,CONTAINER MISSILE LAUNCHER - BML-G1/P29CNT (Container Moving)
+AtkParam_Pc,31200001,1,damageLevelConvId_Friend,100040,set,100000,CONTAINER MISSILE LAUNCHER - BML-G1/P29CNT (Container Firing)
+AtkParam_Pc,31200001,1,staggerCriticalRate_Fire,40,set,12,CONTAINER MISSILE LAUNCHER - BML-G1/P29CNT (Container Firing)
+AtkParam_Pc,31200002,1,damageLevelConvId_Friend,100040,set,100000,CONTAINER MISSILE LAUNCHER - BML-G1/P29CNT (Missiles)
+AtkParam_Pc,31200002,1,staggerCriticalRate_Fire,40,set,12,CONTAINER MISSILE LAUNCHER - BML-G1/P29CNT (Missiles)
+AtkParam_Pc,31200005,1,damageLevelConvId_Friend,100040,set,100000,CONTAINER MISSILE LAUNCHER - BML-G1/P29CNT (Container Blast)
+AtkParam_Pc,31200006,1,damageLevelConvId_Friend,100040,set,100000,CONTAINER MISSILE LAUNCHER - BML-G1/P29CNT (Missile Blast)
+AtkParam_Pc,31300000,1,damageLevelConvId_Friend,100040,set,100000,CLUSTER MISSILE LAUNCHER - WR-0999 DELIVERY BOY
+AtkParam_Pc,31300000,1,staggerCriticalRate_Fire,75,set,22,CLUSTER MISSILE LAUNCHER - WR-0999 DELIVERY BOY
+AtkParam_Pc,31300001,1,damageLevelConvId_Friend,100040,set,100000,CLUSTER MISSILE LAUNCHER - WR-0999 DELIVERY BOY (Final Fire)
+AtkParam_Pc,31300002,1,damageLevelConvId_Friend,100040,set,100000,CLUSTER MISSILE LAUNCHER - WR-0999 DELIVERY BOY (Cluster Missiles)
+AtkParam_Pc,31300005,1,damageLevelConvId_Friend,100040,set,100000,CLUSTER MISSILE LAUNCHER - WR-0999 DELIVERY BOY (Blast)
+AtkParam_Pc,31300005,1,staggerCriticalRate_Fire,75,set,22,CLUSTER MISSILE LAUNCHER - WR-0999 DELIVERY BOY (Blast)
+AtkParam_Pc,31300006,1,damageLevelConvId_Friend,100040,set,100000,CLUSTER MISSILE LAUNCHER - WR-0999 DELIVERY BOY (Cluster Missile Blast)
+AtkParam_Pc,31300006,1,staggerCriticalRate_Fire,75,set,22,CLUSTER MISSILE LAUNCHER - WR-0999 DELIVERY BOY (Cluster Missile Blast)
+AtkParam_Pc,31410000,1,damageLevelConvId_Friend,100040,set,100000,LASER DRONE - Vvc-700LD
+AtkParam_Pc,31410001,1,damageLevelConvId_Friend,100040,set,100000,LASER DRONE - Vvc-700LD
+AtkParam_Pc,31410010,1,damageLevelConvId_Friend,100040,set,100000,LASER DRONE - Vvc-700LD (Laser)
+AtkParam_Pc,31410010,1,staggerCriticalRate_Mag,35,set,10,LASER DRONE - Vvc-700LD (Laser)
+AtkParam_Pc,31410100,1,damageLevelConvId_Friend,100040,set,100000,LASER DRONE - Vvc-700LD (Charged)
+AtkParam_Pc,31410101,1,damageLevelConvId_Friend,100040,set,100000,LASER DRONE - Vvc-700LD (Charged)
+AtkParam_Pc,31410102,1,damageLevelConvId_Friend,100040,set,100000,LASER DRONE - Vvc-700LD (Charged)
+AtkParam_Pc,31410110,1,damageLevelConvId_Friend,100040,set,100000,LASER DRONE - Vvc-700LD (Charged Laser)
+AtkParam_Pc,31410110,1,staggerCriticalRate_Mag,35,set,10,LASER DRONE - Vvc-700LD (Charged Laser)
+AtkParam_Pc,31510000,1,damageLevelConvId_Friend,100030,set,100000,LASER TURRET - VP-60LT
+AtkParam_Pc,31510010,1,damageLevelConvId_Friend,100030,set,100000,LASER TURRET - VP-60LT (Laser)
+AtkParam_Pc,31510010,1,staggerCriticalRate_Mag,35,set,10,LASER TURRET - VP-60LT (Laser)
+AtkParam_Pc,32000000,1,damageLevelConvId_Friend,100050,set,100000,SPREAD BAZOOKA - SB-033M MORLEY
+AtkParam_Pc,32000000,1,shooterKnockbackMPS,75,set,50,SPREAD BAZOOKA - SB-033M MORLEY
+AtkParam_Pc,32000005,1,atkFireCorrection,282,set,272,SPREAD BAZOOKA - SB-033M MORLEY (Blast)
+AtkParam_Pc,32000005,1,damageLevelConvId_Friend,100050,set,100000,SPREAD BAZOOKA - SB-033M MORLEY (Blast)
+AtkParam_Pc,32000005,1,staggerCriticalRate_Fire,90,set,27,SPREAD BAZOOKA - SB-033M MORLEY (Blast)
+AtkParam_Pc,32100000,1,damageLevelConvId_Friend,100050,set,100000,GRENADE CANNON - EARSHOT
+AtkParam_Pc,32100000,1,staggerCriticalRate_Fire,45,set,14,GRENADE CANNON - EARSHOT
+AtkParam_Pc,32100005,1,damageLevelConvId_Friend,100050,set,100000,GRENADE CANNON - EARSHOT (Blast)
+AtkParam_Pc,32100005,1,staggerCriticalRate_Fire,45,set,14,GRENADE CANNON - EARSHOT (Blast)
+AtkParam_Pc,32200000,1,damageLevelConvId_Friend,100040,set,100000,LASER CANNON - VE-60LCA
+AtkParam_Pc,32200000,1,staggerCriticalRate_Mag,45,set,14,LASER CANNON - VE-60LCA
+AtkParam_Pc,32200100,1,damageLevelConvId_Friend,100050,set,100000,LASER CANNON - VE-60LCA (Charged)
+AtkParam_Pc,32200100,1,staggerCriticalRate_Mag,45,set,14,LASER CANNON - VE-60LCA (Charged)
+AtkParam_Pc,32200200,1,damageLevelConvId_Friend,100050,set,100000,LASER CANNON - VE-60LCA (Unk)
+AtkParam_Pc,32200200,1,staggerCriticalRate_Mag,500,set,150,LASER CANNON - VE-60LCA (Unk)
+AtkParam_Pc,32300000,1,damageLevelConvId_Friend,100030,set,100000,PLASMA CANNON - FASAN/60E
+AtkParam_Pc,32300005,1,damageLevelConvId_Friend,100030,set,100000,PLASMA CANNON - FASAN/60E (Blast)
+AtkParam_Pc,32300005,1,staggerCriticalRate_Mag,25,set,8,PLASMA CANNON - FASAN/60E (Blast)
+AtkParam_Pc,32300100,1,damageLevelConvId_Friend,100030,set,100000,PLASMA CANNON - FASAN/60E (Charged)
+AtkParam_Pc,32300105,1,damageLevelConvId_Friend,100030,set,100000,PLASMA CANNON - FASAN/60E (Charged Blast)
+AtkParam_Pc,32300105,1,staggerCriticalRate_Mag,25,set,8,PLASMA CANNON - FASAN/60E (Charged Blast)
+AtkParam_Pc,32400000,1,damageLevelConvId_Friend,100040,set,100000,PULSE CANNON - KRANICH/60Z
+AtkParam_Pc,32400000,1,staggerCriticalRate_Mag,45,set,14,PULSE CANNON - KRANICH/60Z
+AtkParam_Pc,32500000,1,damageLevelConvId_Friend,100040,set,100000,LASER CANNON - VP-60LCS
+AtkParam_Pc,32500000,1,staggerCriticalRate_Mag,45,set,14,LASER CANNON - VP-60LCS
+AtkParam_Pc,32500100,1,damageLevelConvId_Friend,100050,set,100000,LASER CANNON - VP-60LCS (Charged)
+AtkParam_Pc,32500100,1,staggerCriticalRate_Mag,45,set,14,LASER CANNON - VP-60LCS (Charged)
+AtkParam_Pc,32510000,1,staggerCriticalRate_Mag,45,set,14,LASER CANNON - VE-60LCB
+AtkParam_Pc,32510100,1,staggerCriticalRate_Mag,45,set,14,LASER CANNON - VE-60LCB
+AtkParam_Pc,32510101,1,staggerCriticalRate_Mag,45,set,14,
+AtkParam_Pc,32600000,1,damageLevelConvId_Friend,100040,set,100000,DIFFUSE LASER CANNON - VP-60LCD
+AtkParam_Pc,32600000,1,shooterFlyKnockbackMPS,75,set,50,DIFFUSE LASER CANNON - VP-60LCD
+AtkParam_Pc,32600000,1,shooterKnockbackMPS,55,set,35,DIFFUSE LASER CANNON - VP-60LCD
+AtkParam_Pc,32600000,1,staggerCriticalRate_Mag,45,set,14,DIFFUSE LASER CANNON - VP-60LCD
+AtkParam_Pc,32600100,1,atkMagCorrection,1988,set,1782,DIFFUSE LASER CANNON - VP-60LCD (Charged)
+AtkParam_Pc,32600100,1,damageLevelConvId_Friend,100050,set,100000,DIFFUSE LASER CANNON - VP-60LCD (Charged)
+AtkParam_Pc,32600100,1,staggerCriticalRate_Mag,60,set,18,DIFFUSE LASER CANNON - VP-60LCD (Charged)
+AtkParam_Pc,32600105,1,atkMagCorrection,1988,set,1782,DIFFUSE LASER CANNON - VP-60LCD (Charged Blast)
+AtkParam_Pc,32600105,1,damageLevelConvId_Friend,100050,set,100000,DIFFUSE LASER CANNON - VP-60LCD (Charged Blast)
+AtkParam_Pc,32600105,1,staggerCriticalRate_Mag,60,set,18,DIFFUSE LASER CANNON - VP-60LCD (Charged Blast)
+AtkParam_Pc,32700000,1,atkPhysCorrection,1398,set,1088,STUN NEEDLE LAUNCHER - VE-60SNA
+AtkParam_Pc,32700000,1,damageLevelConvId_Friend,100050,set,100000,STUN NEEDLE LAUNCHER - VE-60SNA
+AtkParam_Pc,32700000,1,staggerCriticalRate_Phys,95,set,28,STUN NEEDLE LAUNCHER - VE-60SNA
+AtkParam_Pc,32700001,1,damageLevelConvId_Friend,100050,set,100000,STUN NEEDLE LAUNCHER - VE-60SNA (Attach)
+AtkParam_Pc,32700005,1,damageLevelConvId_Friend,100030,set,100000,STUN NEEDLE LAUNCHER - VE-60SNA (Blast)
+AtkParam_Pc,32700005,1,staggerCriticalRate_Mag,30,set,9,STUN NEEDLE LAUNCHER - VE-60SNA (Blast)
+AtkParam_Pc,32700500,1,atkPhysCorrection,1398,set,1088,STUN NEEDLE LAUNCHER - VE-60SNA (Alt)
+AtkParam_Pc,32700500,1,damageLevelConvId_Friend,100050,set,100000,STUN NEEDLE LAUNCHER - VE-60SNA (Alt)
+AtkParam_Pc,32700500,1,staggerCriticalRate_Phys,95,set,28,STUN NEEDLE LAUNCHER - VE-60SNA (Alt)
+AtkParam_Pc,32700501,1,damageLevelConvId_Friend,100050,set,100000,STUN NEEDLE LAUNCHER - VE-60SNA (Attach) (Alt)
+AtkParam_Pc,32700505,1,damageLevelConvId_Friend,100030,set,100000,STUN NEEDLE LAUNCHER - VE-60SNA (Blast) (Alt)
+AtkParam_Pc,32700505,1,staggerCriticalRate_Mag,30,set,9,STUN NEEDLE LAUNCHER - VE-60SNA (Blast) (Alt)
+AtkParam_Pc,33000000,1,atkPhysCorrection,28,set,35,BULLET ORBIT - BO-044 HUXLEY
+AtkParam_Pc,33000000,1,damageLevelConvId_Friend,100040,set,100000,BULLET ORBIT - BO-044 HUXLEY
+AtkParam_Pc,33000000,1,staggerCriticalRate_Phys,75,set,22,BULLET ORBIT - BO-044 HUXLEY
+AtkParam_Pc,33010000,1,atkMagCorrection,144,set,135,LASER ORBIT - 45-091 ORBT
+AtkParam_Pc,33010000,1,damageLevelConvId_Friend,100040,set,100000,LASER ORBIT - 45-091 ORBT
+AtkParam_Pc,33010000,1,staggerCriticalRate_Mag,35,set,10,LASER ORBIT - 45-091 ORBT
+AtkParam_Pc,33100000,1,damageLevelConvId_Friend,100040,set,100000,PULSE SHIELD LAUNCHER - EULE/60D
+AtkParam_Pc,33100000,1,staggerCriticalRate_Mag,55,set,16,PULSE SHIELD LAUNCHER - EULE/60D
+AtkParam_Pc,33100001,1,damageLevelConvId_Friend,100040,set,100000,PULSE SHIELD LAUNCHER - EULE/60D (Shield)
+AtkParam_Pc,33100001,1,staggerCriticalRate_Mag,55,set,16,PULSE SHIELD LAUNCHER - EULE/60D (Shield)
+AtkParam_Pc,33100005,1,damageLevelConvId_Friend,100040,set,100000,PULSE SHIELD LAUNCHER - EULE/60D (Blast)
+AtkParam_Pc,33100005,1,staggerCriticalRate_Mag,55,set,16,PULSE SHIELD LAUNCHER - EULE/60D (Blast)
+AtkParam_Pc,33200000,1,atkObjDamage_Hp,150,set,171,
+AtkParam_Pc,33200000,1,damageLevelConvId_Friend,100050,set,100000,
+AtkParam_Pc,33200000,1,staggerCriticalRate_Fire,130,set,39,
+AtkParam_Pc,33500000,1,damageLevelConvId_Friend,100040,set,100000,LIGHT WAVE CANNON - IA-C01W3: AURORA
+AtkParam_Pc,33500000,1,staggerCriticalRate_Mag,75,set,22,LIGHT WAVE CANNON - IA-C01W3: AURORA
+AtkParam_Pc,34000000,1,staggerCriticalRate_Phys,90,set,27,GATLING CANNON - DF-GA-09 SHAO-WEI
+AtkParam_Pc,70000000,1,damageLevelConvId_Friend,100050,set,100000,EXPANSION - ASSAULT ARMOR (Pulse)
+AtkParam_Pc,70000001,1,damageLevelConvId_Friend,100040,set,100000,EXPANSION - ASSAULT ARMOR (Pulse)
+AtkParam_Pc,70000100,1,damageLevelConvId_Friend,100050,set,100000,EXPANSION - ASSAULT ARMOR (Coral)
+AtkParam_Pc,70000101,1,damageLevelConvId_Friend,100040,set,100000,EXPANSION - ASSAULT ARMOR (Coral)
+AtkParam_Pc,70100009,1,damageLevelConvId_Friend,100040,set,100000,EXPANSION - PULSE ARMOR
+AtkParam_Pc,70200009,1,damageLevelConvId_Friend,100040,set,100000,EXPANSION - PULSE PROTECTION
+AtkParam_Pc,70300009,1,damageLevelConvId_Friend,100040,set,100000,EXPANSION - TERMINAL ARMOR
+AtkParam_Pc,80000000,1,damageLevelConvId_Friend,100040,set,100000,Fists (Right)
+AtkParam_Pc,80000010,1,atkObjDamage_Hp,650,set,100,Fists (Left)
+AtkParam_Pc,80000010,1,damageLevelConvId_Friend,100040,set,100000,Fists (Left)
+AtkParam_Pc,90800000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,90800010,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,90800020,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,90800021,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,90800040,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,90801000,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,90801100,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,90801500,1,damageLevelConvId_Friend,0,set,100000,
+AtkParam_Pc,91200100,1,damageLevelConvId_Friend,11200,set,100000,
+AtkParam_Pc,91200105,1,damageLevelConvId_Friend,11200,set,100000,
+AtkParam_Pc,91210100,1,damageLevelConvId_Friend,11200,set,100000,
+AtkParam_Pc,91210105,1,damageLevelConvId_Friend,11200,set,100000,
+AtkParam_Pc,91500100,1,damageLevelConvId_Friend,11500,set,100000,
+AtkParam_Pc,91510100,1,damageLevelConvId_Friend,11500,set,100000,
+AtkParam_Pc,91520100,1,damageLevelConvId_Friend,11500,set,100000,
+AtkParam_Pc,92100000,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,92100010,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,92100020,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,92100030,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,92100040,1,damageLevelConvId_Friend,20100,set,100000,
+AtkParam_Pc,92100100,1,damageLevelConvId_Friend,20110,set,100000,
+AtkParam_Pc,92100110,1,damageLevelConvId_Friend,20110,set,100000,
+AtkParam_Pc,92100120,1,damageLevelConvId_Friend,20110,set,100000,
+AtkParam_Pc,92100800,1,damageLevelConvId_Friend,20111,set,100000,PULSE BLADE - HI-32: BU-TT/A

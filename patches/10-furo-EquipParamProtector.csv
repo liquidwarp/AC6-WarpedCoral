@@ -1,0 +1,326 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+EquipParamProtector,50000000,1,scanDist,380,set,775,HEAD - HD-011 MELANDER
+EquipParamProtector,50000000,1,stability,430,set,473,HEAD - HD-011 MELANDER
+EquipParamProtector,50000000,1,weight,3160,set,15800,HEAD - HD-011 MELANDER
+EquipParamProtector,50000100,1,scanDist,610,set,1525,HEAD - HS-5000 APPETIZER
+EquipParamProtector,50000100,1,stability,418,set,414,HEAD - HS-5000 APPETIZER
+EquipParamProtector,50000100,1,weight,3000,set,15000,HEAD - HS-5000 APPETIZER
+EquipParamProtector,50000200,1,scanDist,510,set,1275,HEAD - HD-033M VERRILL
+EquipParamProtector,50000200,1,stability,469,set,516,HEAD - HD-033M VERRILL
+EquipParamProtector,50000200,1,weight,3830,set,19150,HEAD - HD-033M VERRILL
+EquipParamProtector,50000300,1,scanDist,580,set,1450,HEAD - HD-012 MELANDER C3
+EquipParamProtector,50000300,1,stability,436,set,480,HEAD - HD-012 MELANDER C3
+EquipParamProtector,50000300,1,weight,3300,set,16500,HEAD - HD-012 MELANDER C3
+EquipParamProtector,50010000,1,scanDist,300,set,625,HEAD - DF-HD-08 TIAN-QIANG
+EquipParamProtector,50010000,1,stability,267,set,228,HEAD - DF-HD-08 TIAN-QIANG
+EquipParamProtector,50010000,1,weight,1230,set,6150,HEAD - DF-HD-08 TIAN-QIANG
+EquipParamProtector,50020000,1,ProCutRate_Burn,7,set,90,HEAD - NACHTREIHER/44E
+EquipParamProtector,50020000,1,ProCutRate_Stun,7,set,90,HEAD - NACHTREIHER/44E
+EquipParamProtector,50020000,1,scanDist,420,set,700,HEAD - NACHTREIHER/44E
+EquipParamProtector,50020000,1,stability,463,set,464,HEAD - NACHTREIHER/44E
+EquipParamProtector,50020000,1,weight,2120,set,11600,HEAD - NACHTREIHER/44E
+EquipParamProtector,50020100,1,scanDist,620,set,1550,HEAD - KASUAR/44Z
+EquipParamProtector,50020100,1,stability,498,set,548,HEAD - KASUAR/44Z
+EquipParamProtector,50020100,1,weight,2590,set,12950,HEAD - KASUAR/44Z
+EquipParamProtector,50030000,1,scanDist,520,set,1300,HEAD - VP-44S
+EquipParamProtector,50030000,1,stability,432,set,449,HEAD - VP-44S
+EquipParamProtector,50030000,1,weight,3080,set,15400,HEAD - VP-44S
+EquipParamProtector,50030100,1,scanDist,530,set,1325,HEAD - VP-44D
+EquipParamProtector,50030100,1,stability,496,set,546,HEAD - VP-44D
+EquipParamProtector,50030100,1,weight,3260,set,16300,HEAD - VP-44D
+EquipParamProtector,50040000,1,scanDist,490,set,1225,HEAD - VE-44A
+EquipParamProtector,50040000,1,stability,423,set,454,HEAD - VE-44A
+EquipParamProtector,50040000,1,weight,3640,set,18200,HEAD - VE-44A
+EquipParamProtector,50040100,1,scanDist,700,set,1750,HEAD - VE-44B
+EquipParamProtector,50040100,1,stability,450,set,479,HEAD - VE-44B
+EquipParamProtector,50040100,1,weight,4320,set,21600,HEAD - VE-44B
+EquipParamProtector,50050000,1,scanDist,430,set,800,HEAD - 20-081 MIND ALPHA
+EquipParamProtector,50050000,1,stability,462,set,435,HEAD - 20-081 MIND ALPHA
+EquipParamProtector,50050000,1,weight,3350,set,16750,HEAD - 20-081 MIND ALPHA
+EquipParamProtector,50050100,1,scanDist,540,set,1350,HEAD - 20-082 MIND BETA
+EquipParamProtector,50050100,1,stability,536,set,590,HEAD - 20-082 MIND BETA
+EquipParamProtector,50050100,1,weight,3460,set,17300,HEAD - 20-082 MIND BETA
+EquipParamProtector,50060000,1,scanDist,440,set,825,HEAD - EL-TH-10 FIRMEZA
+EquipParamProtector,50060000,1,stability,431,set,438,HEAD - EL-TH-10 FIRMEZA
+EquipParamProtector,50060000,1,weight,2370,set,12850,HEAD - EL-TH-10 FIRMEZA
+EquipParamProtector,50070200,1,scanDist,390,set,850,HEAD - AH-J-124 BASHO
+EquipParamProtector,50070200,1,stability,394,set,407,HEAD - AH-J-124 BASHO
+EquipParamProtector,50070200,1,weight,4600,set,23000,HEAD - AH-J-124 BASHO
+EquipParamProtector,50070300,1,scanDist,370,set,675,HEAD - HC-3000 WRECKER
+EquipParamProtector,50070300,1,stability,378,set,354,HEAD - HC-3000 WRECKER
+EquipParamProtector,50070300,1,weight,3800,set,19000,HEAD - HC-3000 WRECKER
+EquipParamProtector,50070400,1,scanDist,340,set,725,HEAD - HC-2000 FINDER EYE
+EquipParamProtector,50070400,1,stability,396,set,381,HEAD - HC-2000 FINDER EYE
+EquipParamProtector,50070400,1,weight,2670,set,13350,HEAD - HC-2000 FINDER EYE
+EquipParamProtector,50070600,1,scanDist,450,set,1125,HEAD - HC-2000/BC SHADE EYE
+EquipParamProtector,50070600,1,stability,472,set,493,HEAD - HC-2000/BC SHADE EYE
+EquipParamProtector,50070600,1,weight,3090,set,15450,HEAD - HC-2000/BC SHADE EYE
+EquipParamProtector,50080000,1,scanDist,600,set,1500,HEAD - IB-C03H: HAL 826
+EquipParamProtector,50080000,1,stability,470,set,496,HEAD - IB-C03H: HAL 826
+EquipParamProtector,50080000,1,weight,3760,set,18800,HEAD - IB-C03H: HAL 826
+EquipParamProtector,50080100,1,scanDist,550,set,1375,HEAD - IA-C01H: EPHEMERA
+EquipParamProtector,50080100,1,stability,480,set,528,HEAD - IA-C01H: EPHEMERA
+EquipParamProtector,50080100,1,weight,4330,set,21650,HEAD - IA-C01H: EPHEMERA
+EquipParamProtector,50080200,1,scanDist,500,set,1250,HEAD - EL-PH-00 ALBA
+EquipParamProtector,50080200,1,stability,485,set,455,HEAD - EL-PH-00 ALBA
+EquipParamProtector,50080200,1,weight,2800,set,14000,HEAD - EL-PH-00 ALBA
+EquipParamProtector,50080300,1,scanDist,360,set,750,HEAD - LAMMERGEIER/44F
+EquipParamProtector,50080300,1,stability,305,set,280,HEAD - LAMMERGEIER/44F
+EquipParamProtector,50080300,1,weight,1050,set,5250,HEAD - LAMMERGEIER/44F
+EquipParamProtector,50900000,1,stability,302,set,332,HEAD - AH-J-124/RC JAILBREAK
+EquipParamProtector,50900000,1,weight,4250,set,21250,HEAD - AH-J-124/RC JAILBREAK
+EquipParamProtector,51000000,1,computed_f03,474,set,550,CORE - BD-011 MELANDER
+EquipParamProtector,51000000,1,stability,474,set,550,CORE - BD-011 MELANDER
+EquipParamProtector,51000000,1,weight,15200,set,79000,CORE - BD-011 MELANDER
+EquipParamProtector,51000100,1,computed_f03,641,set,769,CORE - CS-5000 MAIN DISH
+EquipParamProtector,51000100,1,stability,641,set,769,CORE - CS-5000 MAIN DISH
+EquipParamProtector,51000100,1,weight,23600,set,118000,CORE - CS-5000 MAIN DISH
+EquipParamProtector,51000300,1,computed_f03,433,set,520,CORE - BD-012 MELANDER C3
+EquipParamProtector,51000300,1,stability,433,set,520,CORE - BD-012 MELANDER C3
+EquipParamProtector,51000300,1,weight,13700,set,70250,CORE - BD-012 MELANDER C3
+EquipParamProtector,51010000,1,computed_f03,629,set,7555,CORE - DF-BD-08 TIAN-QIANG
+EquipParamProtector,51010000,1,stability,629,set,755,CORE - DF-BD-08 TIAN-QIANG
+EquipParamProtector,51010000,1,weight,20650,set,103250,CORE - DF-BD-08 TIAN-QIANG
+EquipParamProtector,51020000,1,computed_f03,366,set,439,CORE - NACHTREIHER/40E
+EquipParamProtector,51020000,1,stability,366,set,439,CORE - NACHTREIHER/40E
+EquipParamProtector,51020000,1,weight,9820,set,49100,CORE - NACHTREIHER/40E
+EquipParamProtector,51030000,1,computed_f03,446,set,535,CORE - VP-40S
+EquipParamProtector,51030000,1,stability,446,set,535,CORE - VP-40S
+EquipParamProtector,51030000,1,weight,15030,set,75150,CORE - VP-40S
+EquipParamProtector,51040000,1,computed_f03,521,set,625,CORE - VE-40A
+EquipParamProtector,51040000,1,stability,521,set,625,CORE - VE-40A
+EquipParamProtector,51040000,1,weight,21100,set,105500,CORE - VE-40A
+EquipParamProtector,51050000,1,computed_f03,455,set,546,CORE - 07-061 MIND ALPHA
+EquipParamProtector,51050000,1,stability,455,set,546,CORE - 07-061 MIND ALPHA
+EquipParamProtector,51050000,1,weight,16510,set,82550,CORE - 07-061 MIND ALPHA
+EquipParamProtector,51060000,1,computed_f03,410,set,492,CORE - EL-TC-10 FIRMEZA
+EquipParamProtector,51060000,1,stability,410,set,492,CORE - EL-TC-10 FIRMEZA
+EquipParamProtector,51060000,1,weight,10890,set,54450,CORE - EL-TC-10 FIRMEZA
+EquipParamProtector,51070200,1,computed_f03,502,set,571,CORE - AC-J-120 BASHO
+EquipParamProtector,51070200,1,stability,502,set,571,CORE - AC-J-120 BASHO
+EquipParamProtector,51070200,1,weight,16100,set,80500,CORE - AC-J-120 BASHO
+EquipParamProtector,51070300,1,computed_f03,532,set,638,CORE - CC-3000 WRECKER
+EquipParamProtector,51070300,1,stability,532,set,638,CORE - CC-3000 WRECKER
+EquipParamProtector,51070300,1,weight,19000,set,95000,CORE - CC-3000 WRECKER
+EquipParamProtector,51070400,1,computed_f03,407,set,488,CORE - CC-2000 ORBITER
+EquipParamProtector,51070400,1,stability,407,set,488,CORE - CC-2000 ORBITER
+EquipParamProtector,51070400,1,weight,12650,set,63250,CORE - CC-2000 ORBITER
+EquipParamProtector,51080000,1,computed_f03,385,set,462,CORE - IB-C03C: HAL 826
+EquipParamProtector,51080000,1,stability,385,set,462,CORE - IB-C03C: HAL 826
+EquipParamProtector,51080000,1,weight,18520,set,92600,CORE - IB-C03C: HAL 826
+EquipParamProtector,51080100,1,computed_f03,353,set,424,CORE - IA-C01C: EPHEMERA
+EquipParamProtector,51080100,1,stability,353,set,424,CORE - IA-C01C: EPHEMERA
+EquipParamProtector,51080100,1,weight,13200,set,66000,CORE - IA-C01C: EPHEMERA
+EquipParamProtector,51080200,1,computed_f03,368,set,442,CORE - EL-PC-00 ALBA
+EquipParamProtector,51080200,1,stability,368,set,442,CORE - EL-PC-00 ALBA
+EquipParamProtector,51080200,1,weight,12000,set,60000,CORE - EL-PC-00 ALBA
+EquipParamProtector,51080300,1,computed_f03,354,set,425,CORE - LAMMERGEIER/40F
+EquipParamProtector,51080300,1,stability,354,set,425,CORE - LAMMERGEIER/40F
+EquipParamProtector,51080300,1,weight,9700,set,48500,CORE - LAMMERGEIER/40F
+EquipParamProtector,51800000,1,computed_f03,278,set,334,CORE [NPC] - NACHTREIHER/40E (Damaged)
+EquipParamProtector,51800000,1,stability,278,set,334,CORE [NPC] - NACHTREIHER/40E (Damaged)
+EquipParamProtector,51800000,1,weight,9820,set,49100,CORE [NPC] - NACHTREIHER/40E (Damaged)
+EquipParamProtector,51900000,1,computed_f03,403,set,484,CORE - AC-J-120/RC JAILBREAK
+EquipParamProtector,51900000,1,stability,403,set,484,CORE - AC-J-120/RC JAILBREAK
+EquipParamProtector,51900000,1,weight,12350,set,61750,CORE - AC-J-120/RC JAILBREAK
+EquipParamProtector,52000000,1,armMaxWeight,15100,set,75500,ARMS - AR-011 MELANDER
+EquipParamProtector,52000000,1,weight,13650,set,68250,ARMS - AR-011 MELANDER
+EquipParamProtector,52000100,1,armMaxWeight,18700,set,93500,ARMS - AS-5000 SALAD
+EquipParamProtector,52000100,1,weight,20940,set,104700,ARMS - AS-5000 SALAD
+EquipParamProtector,52000300,1,armMaxWeight,12000,set,60000,ARMS - AR-012 MELANDER C3
+EquipParamProtector,52000300,1,weight,12000,set,60000,ARMS - AR-012 MELANDER C3
+EquipParamProtector,52010000,1,armMaxWeight,19500,set,97500,ARMS - DF-AR-08 TIAN-QIANG
+EquipParamProtector,52010000,1,weight,20020,set,100100,ARMS - DF-AR-08 TIAN-QIANG
+EquipParamProtector,52010100,1,armMaxWeight,17200,set,86000,ARMS - DF-AR-09 TIAN-LAO
+EquipParamProtector,52010100,1,weight,26740,set,133700,ARMS - DF-AR-09 TIAN-LAO
+EquipParamProtector,52020000,1,armMaxWeight,12730,set,63650,ARMS - NACHTREIHER/46E
+EquipParamProtector,52020000,1,weight,11420,set,57100,ARMS - NACHTREIHER/46E
+EquipParamProtector,52030000,1,armMaxWeight,14520,set,72600,ARMS - VP-46S
+EquipParamProtector,52030000,1,weight,14020,set,70100,ARMS - VP-46S
+EquipParamProtector,52030100,1,armMaxWeight,11800,set,59000,ARMS - VP-46D
+EquipParamProtector,52030100,1,weight,10990,set,54950,ARMS - VP-46D
+EquipParamProtector,52040000,1,armMaxWeight,21300,set,106500,ARMS - VE-46A
+EquipParamProtector,52040000,1,weight,22210,set,111050,ARMS - VE-46A
+EquipParamProtector,52050000,1,armMaxWeight,15550,set,77750,ARMS - 04-101 MIND ALPHA
+EquipParamProtector,52050000,1,weight,16960,set,84800,ARMS - 04-101 MIND ALPHA
+EquipParamProtector,52060000,1,armMaxWeight,13540,set,67700,ARMS - EL-TA-10 FIRMEZA
+EquipParamProtector,52060000,1,weight,11220,set,56100,ARMS - EL-TA-10 FIRMEZA
+EquipParamProtector,52070200,1,armMaxWeight,10520,set,52600,ARMS - AA-J-123 BASHO
+EquipParamProtector,52070200,1,weight,10480,set,52400,ARMS - AA-J-123 BASHO
+EquipParamProtector,52070300,1,armMaxWeight,15800,set,79000,ARMS - AC-3000 WRECKER
+EquipParamProtector,52070300,1,weight,14150,set,70750,ARMS - AC-3000 WRECKER
+EquipParamProtector,52070400,1,armMaxWeight,13300,set,66500,ARMS - AC-2000 TOOL ARM
+EquipParamProtector,52070400,1,weight,11300,set,56500,ARMS - AC-2000 TOOL ARM
+EquipParamProtector,52080000,1,armMaxWeight,14000,set,70000,ARMS - IB-C03A: HAL 826
+EquipParamProtector,52080000,1,weight,14160,set,70800,ARMS - IB-C03A: HAL 826
+EquipParamProtector,52080100,1,armMaxWeight,12680,set,63400,ARMS - IA-C01A: EPHEMERA
+EquipParamProtector,52080100,1,weight,12700,set,63500,ARMS - IA-C01A: EPHEMERA
+EquipParamProtector,52080200,1,armMaxWeight,11350,set,56750,ARMS - EL-PA-00 ALBA
+EquipParamProtector,52080200,1,weight,9810,set,49050,ARMS - EL-PA-00 ALBA
+EquipParamProtector,52080300,1,armMaxWeight,11970,set,59850,ARMS - LAMMERGEIER/46F
+EquipParamProtector,52080300,1,weight,9700,set,48500,ARMS - LAMMERGEIER/46F
+EquipParamProtector,52900000,1,armMaxWeight,10520,set,52600,ARMS - AA-J-123/RC JAILBREAK
+EquipParamProtector,52900000,1,weight,8480,set,42400,ARMS - AA-J-123/RC JAILBREAK
+EquipParamProtector,53000000,1,computed_f03,843,set,1096,LEGS - LG-011 MELANDER
+EquipParamProtector,53000000,1,computed_f12,60520,set,302600,LEGS - LG-011 MELANDER
+EquipParamProtector,53000000,1,legs_payload,60520,set,302600,LEGS - LG-011 MELANDER
+EquipParamProtector,53000000,1,stability,843,set,1096,LEGS - LG-011 MELANDER
+EquipParamProtector,53000000,1,weight,17960,set,89800,LEGS - LG-011 MELANDER
+EquipParamProtector,53000100,1,computed_f03,997,set,1246,LEGS - 2S-5000 DESSERT
+EquipParamProtector,53000100,1,computed_f12,77100,set,385500,LEGS - 2S-5000 DESSERT
+EquipParamProtector,53000100,1,legs_payload,77100,set,385500,LEGS - 2S-5000 DESSERT
+EquipParamProtector,53000100,1,stability,997,set,1246,LEGS - 2S-5000 DESSERT
+EquipParamProtector,53000100,1,weight,27180,set,135900,LEGS - 2S-5000 DESSERT
+EquipParamProtector,53000300,1,computed_f03,835,set,1086,LEGS - LG-012 MELANDER C3
+EquipParamProtector,53000300,1,computed_f12,55440,set,277200,LEGS - LG-012 MELANDER C3
+EquipParamProtector,53000300,1,legs_payload,55440,set,277200,LEGS - LG-012 MELANDER C3
+EquipParamProtector,53000300,1,stability,835,set,1086,LEGS - LG-012 MELANDER C3
+EquipParamProtector,53000300,1,weight,16520,set,82600,LEGS - LG-012 MELANDER C3
+EquipParamProtector,53010000,1,computed_f03,925,set,1202,LEGS - DF-LG-08 TIAN-QIANG
+EquipParamProtector,53010000,1,computed_f12,82600,set,413000,LEGS - DF-LG-08 TIAN-QIANG
+EquipParamProtector,53010000,1,legs_payload,82600,set,413000,LEGS - DF-LG-08 TIAN-QIANG
+EquipParamProtector,53010000,1,stability,925,set,1202,LEGS - DF-LG-08 TIAN-QIANG
+EquipParamProtector,53010000,1,weight,26950,set,134750,LEGS - DF-LG-08 TIAN-QIANG
+EquipParamProtector,53020000,1,computed_f03,662,set,924,LEGS - NACHTREIHER/42E
+EquipParamProtector,53020000,1,computed_f12,48650,set,243250,LEGS - NACHTREIHER/42E
+EquipParamProtector,53020000,1,legs_payload,48650,set,243250,LEGS - NACHTREIHER/42E
+EquipParamProtector,53020000,1,stability,662,set,924,LEGS - NACHTREIHER/42E
+EquipParamProtector,53020000,1,weight,14030,set,70150,LEGS - NACHTREIHER/42E
+EquipParamProtector,53030000,1,computed_f03,830,set,1079,LEGS - VP-422
+EquipParamProtector,53030000,1,computed_f12,58620,set,293100,LEGS - VP-422
+EquipParamProtector,53030000,1,legs_payload,58620,set,293100,LEGS - VP-422
+EquipParamProtector,53030000,1,stability,830,set,1079,LEGS - VP-422
+EquipParamProtector,53030000,1,weight,17170,set,85850,LEGS - VP-422
+EquipParamProtector,53040000,1,computed_f03,977,set,1170,LEGS - VE-42A
+EquipParamProtector,53040000,1,computed_f12,85700,set,428500,LEGS - VE-42A
+EquipParamProtector,53040000,1,legs_payload,85700,set,428500,LEGS - VE-42A
+EquipParamProtector,53040000,1,stability,977,set,1170,LEGS - VE-42A
+EquipParamProtector,53040000,1,weight,31580,set,157900,LEGS - VE-42A
+EquipParamProtector,53050000,1,computed_f03,894,set,1162,LEGS - 06-041 MIND ALPHA
+EquipParamProtector,53050000,1,computed_f12,63810,set,319050,LEGS - 06-041 MIND ALPHA
+EquipParamProtector,53050000,1,legs_payload,63810,set,319050,LEGS - 06-041 MIND ALPHA
+EquipParamProtector,53050000,1,stability,894,set,1162,LEGS - 06-041 MIND ALPHA
+EquipParamProtector,53050000,1,weight,20810,set,104050,LEGS - 06-041 MIND ALPHA
+EquipParamProtector,53060000,1,computed_f03,737,set,958,LEGS - EL-TL-10 FIRMEZA
+EquipParamProtector,53060000,1,computed_f12,52100,set,260500,LEGS - EL-TL-10 FIRMEZA
+EquipParamProtector,53060000,1,legs_payload,52100,set,260500,LEGS - EL-TL-10 FIRMEZA
+EquipParamProtector,53060000,1,stability,737,set,958,LEGS - EL-TL-10 FIRMEZA
+EquipParamProtector,53060000,1,weight,11200,set,56000,LEGS - EL-TL-10 FIRMEZA
+EquipParamProtector,53070200,1,computed_f03,824,set,1071,LEGS - AL-J-121 BASHO
+EquipParamProtector,53070200,1,computed_f12,62600,set,313000,LEGS - AL-J-121 BASHO
+EquipParamProtector,53070200,1,legs_payload,62600,set,313000,LEGS - AL-J-121 BASHO
+EquipParamProtector,53070200,1,stability,824,set,1071,LEGS - AL-J-121 BASHO
+EquipParamProtector,53070200,1,weight,19720,set,98600,LEGS - AL-J-121 BASHO
+EquipParamProtector,53070300,1,computed_f03,1003,set,1204,LEGS - 2C-3000 WRECKER
+EquipParamProtector,53070300,1,computed_f12,68900,set,344500,LEGS - 2C-3000 WRECKER
+EquipParamProtector,53070300,1,legs_payload,68900,set,344500,LEGS - 2C-3000 WRECKER
+EquipParamProtector,53070300,1,stability,1003,set,1204,LEGS - 2C-3000 WRECKER
+EquipParamProtector,53070300,1,weight,23230,set,116150,LEGS - 2C-3000 WRECKER
+EquipParamProtector,53070400,1,computed_f03,799,set,1039,LEGS - 2C-2000 CRAWLER
+EquipParamProtector,53070400,1,computed_f12,53700,set,268500,LEGS - 2C-2000 CRAWLER
+EquipParamProtector,53070400,1,legs_payload,53700,set,268500,LEGS - 2C-2000 CRAWLER
+EquipParamProtector,53070400,1,stability,799,set,1039,LEGS - 2C-2000 CRAWLER
+EquipParamProtector,53070400,1,weight,16300,set,81500,LEGS - 2C-2000 CRAWLER
+EquipParamProtector,53080000,1,computed_f03,906,set,1178,LEGS - IB-C03L: HAL 826
+EquipParamProtector,53080000,1,computed_f12,64900,set,324500,LEGS - IB-C03L: HAL 826
+EquipParamProtector,53080000,1,legs_payload,64900,set,324500,LEGS - IB-C03L: HAL 826
+EquipParamProtector,53080000,1,stability,906,set,1178,LEGS - IB-C03L: HAL 826
+EquipParamProtector,53080000,1,weight,20190,set,102950,LEGS - IB-C03L: HAL 826
+EquipParamProtector,53080100,1,computed_f03,805,set,1046,LEGS - IA-C01L: EPHEMERA
+EquipParamProtector,53080100,1,computed_f12,55050,set,275250,LEGS - IA-C01L: EPHEMERA
+EquipParamProtector,53080100,1,legs_payload,55050,set,275250,LEGS - IA-C01L: EPHEMERA
+EquipParamProtector,53080100,1,stability,805,set,1046,LEGS - IA-C01L: EPHEMERA
+EquipParamProtector,53080100,1,weight,14560,set,76000,LEGS - IA-C01L: EPHEMERA
+EquipParamProtector,53080200,1,computed_f03,809,set,1052,LEGS - EL-PL-00 ALBA
+EquipParamProtector,53080200,1,computed_f12,50100,set,250500,LEGS - EL-PL-00 ALBA
+EquipParamProtector,53080200,1,legs_payload,50100,set,250500,LEGS - EL-PL-00 ALBA
+EquipParamProtector,53080200,1,stability,809,set,1052,LEGS - EL-PL-00 ALBA
+EquipParamProtector,53080200,1,weight,13150,set,65750,LEGS - EL-PL-00 ALBA
+EquipParamProtector,53120000,1,computed_f03,686,set,945,LEGS - KASUAR/42Z
+EquipParamProtector,53120000,1,computed_f12,49280,set,239100,LEGS - KASUAR/42Z
+EquipParamProtector,53120000,1,legs_payload,49280,set,239100,LEGS - KASUAR/42Z
+EquipParamProtector,53120000,1,stability,686,set,945,LEGS - KASUAR/42Z
+EquipParamProtector,53120000,1,weight,16510,set,82550,LEGS - KASUAR/42Z
+EquipParamProtector,53150000,1,computed_f03,788,set,970,LEGS - 06-042 MIND BETA
+EquipParamProtector,53150000,1,computed_f12,61600,set,308000,LEGS - 06-042 MIND BETA
+EquipParamProtector,53150000,1,legs_payload,61600,set,308000,LEGS - 06-042 MIND BETA
+EquipParamProtector,53150000,1,stability,788,set,970,LEGS - 06-042 MIND BETA
+EquipParamProtector,53150000,1,weight,19750,set,98750,LEGS - 06-042 MIND BETA
+EquipParamProtector,53170400,1,computed_f03,841,set,1029,LEGS - RC-2000 SPRING CHICKEN
+EquipParamProtector,53170400,1,computed_f12,73360,set,351800,LEGS - RC-2000 SPRING CHICKEN
+EquipParamProtector,53170400,1,legs_payload,73360,set,351800,LEGS - RC-2000 SPRING CHICKEN
+EquipParamProtector,53170400,1,stability,841,set,1029,LEGS - RC-2000 SPRING CHICKEN
+EquipParamProtector,53170400,1,weight,25340,set,126700,LEGS - RC-2000 SPRING CHICKEN
+EquipParamProtector,53200000,1,computed_f12,76200,set,381000,LEGS - LG-033M VERRILL
+EquipParamProtector,53200000,1,legs_payload,76200,set,381000,LEGS - LG-033M VERRILL
+EquipParamProtector,53200000,1,weight,36200,set,181000,LEGS - LG-033M VERRILL
+EquipParamProtector,53230000,1,computed_f12,69800,set,349000,LEGS - VP-424
+EquipParamProtector,53230000,1,legs_payload,69800,set,349000,LEGS - VP-424
+EquipParamProtector,53230000,1,weight,31600,set,158000,LEGS - VP-424
+EquipParamProtector,53280300,1,computed_f03,980,set,851,LEGS - LAMMERGEIER/42F
+EquipParamProtector,53280300,1,computed_f12,52460,set,262300,LEGS - LAMMERGEIER/42F
+EquipParamProtector,53280300,1,legs_payload,52460,set,262300,LEGS - LAMMERGEIER/42F
+EquipParamProtector,53280300,1,stability,980,set,851,LEGS - LAMMERGEIER/42F
+EquipParamProtector,53280300,1,weight,22430,set,112150,LEGS - LAMMERGEIER/42F
+EquipParamProtector,53300000,1,computed_f12,100300,set,501500,LEGS - LG-022T BORNEMISSZA
+EquipParamProtector,53300000,1,legs_payload,100300,set,501500,LEGS - LG-022T BORNEMISSZA
+EquipParamProtector,53300000,1,weight,49800,set,249000,LEGS - LG-022T BORNEMISSZA
+EquipParamProtector,53340000,1,computed_f03,924,set,1109,LEGS - VE-42B
+EquipParamProtector,53340000,1,computed_f12,91000,set,455000,LEGS - VE-42B
+EquipParamProtector,53340000,1,legs_payload,91000,set,455000,LEGS - VE-42B
+EquipParamProtector,53340000,1,stability,924,set,1109,LEGS - VE-42B
+EquipParamProtector,53340000,1,weight,46600,set,233000,LEGS - VE-42B
+EquipParamProtector,53360000,1,computed_f03,842,set,902,LEGS - EL-TL-11 FORTALEZA
+EquipParamProtector,53360000,1,computed_f12,69300,set,346500,LEGS - EL-TL-11 FORTALEZA
+EquipParamProtector,53360000,1,legs_payload,69300,set,346500,LEGS - EL-TL-11 FORTALEZA
+EquipParamProtector,53360000,1,stability,842,set,1082,LEGS - EL-TL-11 FORTALEZA
+EquipParamProtector,53360000,1,weight,23650,set,123250,LEGS - EL-TL-11 FORTALEZA
+EquipParamProtector,53900000,1,computed_f03,658,set,855,LEGS - AL-J-121/RC JAILBREAK
+EquipParamProtector,53900000,1,computed_f12,62600,set,313000,LEGS - AL-J-121/RC JAILBREAK
+EquipParamProtector,53900000,1,legs_payload,62600,set,313000,LEGS - AL-J-121/RC JAILBREAK
+EquipParamProtector,53900000,1,stability,658,set,855,LEGS - AL-J-121/RC JAILBREAK
+EquipParamProtector,53900000,1,weight,18560,set,92800,LEGS - AL-J-121/RC JAILBREAK
+EquipParamProtector,59001000,1,weight,1,set,5,
+EquipParamProtector,59001100,1,weight,1,set,5,
+EquipParamProtector,59001200,1,weight,1,set,5,
+EquipParamProtector,59001300,1,weight,1,set,5,
+EquipParamProtector,59002000,1,weight,1,set,5,
+EquipParamProtector,59002100,1,weight,1,set,5,
+EquipParamProtector,59002200,1,weight,1,set,5,
+EquipParamProtector,59002300,1,weight,1,set,5,
+EquipParamProtector,59003000,1,weight,1,set,5,
+EquipParamProtector,59003100,1,weight,1,set,5,
+EquipParamProtector,59003200,1,weight,1,set,5,
+EquipParamProtector,59003300,1,weight,1,set,5,
+EquipParamProtector,59004000,1,weight,1,set,5,
+EquipParamProtector,59004100,1,weight,1,set,5,
+EquipParamProtector,59004200,1,weight,1,set,5,
+EquipParamProtector,59004300,1,weight,1,set,5,
+EquipParamProtector,59005000,1,weight,1,set,5,
+EquipParamProtector,59005100,1,weight,1,set,5,
+EquipParamProtector,59005200,1,weight,1,set,5,
+EquipParamProtector,59005300,1,weight,1,set,5,
+EquipParamProtector,59006000,1,weight,1,set,5,
+EquipParamProtector,59006100,1,weight,1,set,5,
+EquipParamProtector,59006200,1,weight,1,set,5,
+EquipParamProtector,59006300,1,weight,1,set,5,
+EquipParamProtector,59007000,1,weight,1,set,5,
+EquipParamProtector,59007100,1,weight,1,set,5,
+EquipParamProtector,59007200,1,weight,1,set,5,
+EquipParamProtector,59007300,1,weight,1,set,5,
+EquipParamProtector,59008000,1,weight,1,set,5,
+EquipParamProtector,59008100,1,weight,1,set,5,
+EquipParamProtector,59008200,1,weight,1,set,5,
+EquipParamProtector,59008300,1,weight,1,set,5,
+EquipParamProtector,99900000,1,stability,201,set,221,HEAD [NPC] - HC-2000 FINDER EYE (Damaged)
+EquipParamProtector,99900000,1,weight,3000,set,15000,HEAD [NPC] - HC-2000 FINDER EYE (Damaged)
+EquipParamProtector,99900100,1,computed_f03,338,set,406,CORE [NPC] - CC-2000 ORBITER (Damaged)
+EquipParamProtector,99900100,1,stability,338,set,406,CORE [NPC] - CC-2000 ORBITER (Damaged)
+EquipParamProtector,99900100,1,weight,12650,set,63250,CORE [NPC] - CC-2000 ORBITER (Damaged)
+EquipParamProtector,99900200,1,armMaxWeight,7960,set,39800,ARMS [NPC] - AC-2000 TOOL ARM (Damaged)
+EquipParamProtector,99900200,1,weight,12040,set,60200,ARMS [NPC] - AC-2000 TOOL ARM (Damaged)
+EquipParamProtector,99900300,1,computed_f03,618,set,927,LEGS [NPC] - 2C-2000 CRAWLER (Damaged)
+EquipParamProtector,99900300,1,computed_f12,50300,set,251500,LEGS [NPC] - 2C-2000 CRAWLER (Damaged)
+EquipParamProtector,99900300,1,legs_payload,50300,set,251500,LEGS [NPC] - 2C-2000 CRAWLER (Damaged)
+EquipParamProtector,99900300,1,stability,618,set,927,LEGS [NPC] - 2C-2000 CRAWLER (Damaged)
+EquipParamProtector,99900300,1,weight,16300,set,81500,LEGS [NPC] - 2C-2000 CRAWLER (Damaged)

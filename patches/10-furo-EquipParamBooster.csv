@@ -1,0 +1,445 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+EquipParamBooster,60000000,1,assaultBoost_EndSpeedKMH,510,set,735,BST-G2/P04
+EquipParamBooster,60000000,1,assaultBoost_InitSpeedKMH,561,set,741.5,BST-G2/P04
+EquipParamBooster,60000000,1,assaultBoost_ReloadTimeSec,0.4,set,2,BST-G2/P04
+EquipParamBooster,60000000,1,assaultBoostSideAvoid_EndSpeedKMH,434,set,868,BST-G2/P04
+EquipParamBooster,60000000,1,assaultBoostSideAvoid_InitSpeedKMH,477,set,954,BST-G2/P04
+EquipParamBooster,60000000,1,bladeHoming_EndSpeedKMH,580,set,1160,BST-G2/P04
+EquipParamBooster,60000000,1,bladeHoming_InitSpeedKMH,609,set,1218,BST-G2/P04
+EquipParamBooster,60000000,1,dashBoost_EndSpeedKMH,360,set,540,BST-G2/P04
+EquipParamBooster,60000000,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,BST-G2/P04
+EquipParamBooster,60000000,1,f01_dashBoostStartAccelMPSS,260,set,1300,BST-G2/P04
+EquipParamBooster,60000000,1,f02_dashBoostMaxAccelMPSS,520,set,1300,BST-G2/P04
+EquipParamBooster,60000000,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,BST-G2/P04
+EquipParamBooster,60000000,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,BST-G2/P04
+EquipParamBooster,60000000,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,BST-G2/P04
+EquipParamBooster,60000000,1,flyBoost_EndSpeedKMH,360,set,540,BST-G2/P04
+EquipParamBooster,60000000,1,flyBoostDownMaxSpeedKMH,400,set,2000,BST-G2/P04
+EquipParamBooster,60000000,1,flyBoostUpperAccelMPSS,50,set,75,BST-G2/P04
+EquipParamBooster,60000000,1,flyBoostUpperJumpAccelMPSS,234,set,567.5,BST-G2/P04
+EquipParamBooster,60000000,1,flyBoostUpperJumpMaxAccelMPSS,234,set,227,BST-G2/P04
+EquipParamBooster,60000000,1,flyBoostUpperMaxSpeedKMH,334,set,485.92502,BST-G2/P04
+EquipParamBooster,60000000,1,QB_EndSpeedKMH,350,set,700,BST-G2/P04
+EquipParamBooster,60000000,1,QB_RegWeight,82000,set,410000,BST-G2/P04
+EquipParamBooster,60000000,1,QB_StartAddSpeedKMH,412,set,824,BST-G2/P04
+EquipParamBooster,60000000,1,upperBoostHorizontalMaxSpeedKMPH,160,set,240,BST-G2/P04
+EquipParamBooster,60000000,1,upperBoostMaxAccelMPSS,234,set,567.5,BST-G2/P04
+EquipParamBooster,60000000,1,upperBoostMaxSpeedKMPH,334,set,485.92502,BST-G2/P04
+EquipParamBooster,60000000,1,upperBoostStartAccelMPSS,234,set,567.5,BST-G2/P04
+EquipParamBooster,60000000,1,weight,1710,set,8550,BST-G2/P04
+EquipParamBooster,60010000,1,assaultBoost_EndSpeedKMH,518,set,697.5,BC-0600 12345
+EquipParamBooster,60010000,1,assaultBoost_InitSpeedKMH,570,set,701,BC-0600 12345
+EquipParamBooster,60010000,1,assaultBoost_ReloadTimeSec,0.4,set,2,BC-0600 12345
+EquipParamBooster,60010000,1,assaultBoostSideAvoid_EndSpeedKMH,440,set,824,BC-0600 12345
+EquipParamBooster,60010000,1,assaultBoostSideAvoid_InitSpeedKMH,485,set,908,BC-0600 12345
+EquipParamBooster,60010000,1,bladeHoming_EndSpeedKMH,487,set,974,BC-0600 12345
+EquipParamBooster,60010000,1,bladeHoming_InitSpeedKMH,511,set,1022,BC-0600 12345
+EquipParamBooster,60010000,1,consumeEN_BoostUp,800,set,700,BC-0600 12345
+EquipParamBooster,60010000,1,dashBoost_EndSpeedKMH,348,set,522,BC-0600 12345
+EquipParamBooster,60010000,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,BC-0600 12345
+EquipParamBooster,60010000,1,f01_dashBoostStartAccelMPSS,260,set,1300,BC-0600 12345
+EquipParamBooster,60010000,1,f02_dashBoostMaxAccelMPSS,520,set,1300,BC-0600 12345
+EquipParamBooster,60010000,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,BC-0600 12345
+EquipParamBooster,60010000,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,BC-0600 12345
+EquipParamBooster,60010000,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,BC-0600 12345
+EquipParamBooster,60010000,1,flyBoost_EndSpeedKMH,348,set,522,BC-0600 12345
+EquipParamBooster,60010000,1,flyBoostDownMaxSpeedKMH,400,set,2000,BC-0600 12345
+EquipParamBooster,60010000,1,flyBoostUpperAccelMPSS,50,set,75,BC-0600 12345
+EquipParamBooster,60010000,1,flyBoostUpperJumpAccelMPSS,243,set,545,BC-0600 12345
+EquipParamBooster,60010000,1,flyBoostUpperJumpEN,800,set,700,BC-0600 12345
+EquipParamBooster,60010000,1,flyBoostUpperJumpMaxAccelMPSS,243,set,218,BC-0600 12345
+EquipParamBooster,60010000,1,flyBoostUpperMaxSpeedKMH,347,set,467.92502,BC-0600 12345
+EquipParamBooster,60010000,1,QB_EndSpeedKMH,321,set,642,BC-0600 12345
+EquipParamBooster,60010000,1,QB_RegWeight,97000,set,485000,BC-0600 12345
+EquipParamBooster,60010000,1,QB_StartAddSpeedKMH,378,set,756,BC-0600 12345
+EquipParamBooster,60010000,1,upperBoostHorizontalMaxSpeedKMPH,160,set,240,BC-0600 12345
+EquipParamBooster,60010000,1,upperBoostMaxAccelMPSS,243,set,545,BC-0600 12345
+EquipParamBooster,60010000,1,upperBoostMaxSpeedKMPH,347,set,467.92502,BC-0600 12345
+EquipParamBooster,60010000,1,upperBoostStartAccelMPSS,243,set,545,BC-0600 12345
+EquipParamBooster,60010000,1,weight,1360,set,6800,BC-0600 12345
+EquipParamBooster,60020000,1,assaultBoost_EndSpeedKMH,545,set,787.5,ALULA/21E
+EquipParamBooster,60020000,1,assaultBoost_InitSpeedKMH,600,set,800,ALULA/21E
+EquipParamBooster,60020000,1,assaultBoost_ReloadTimeSec,0.4,set,2,ALULA/21E
+EquipParamBooster,60020000,1,assaultBoostSideAvoid_EndSpeedKMH,463,set,926,ALULA/21E
+EquipParamBooster,60020000,1,assaultBoostSideAvoid_InitSpeedKMH,510,set,1020,ALULA/21E
+EquipParamBooster,60020000,1,bladeHoming_EndSpeedKMH,652,set,1304,ALULA/21E
+EquipParamBooster,60020000,1,bladeHoming_InitSpeedKMH,685,set,1370,ALULA/21E
+EquipParamBooster,60020000,1,dashBoost_EndSpeedKMH,400,set,600,ALULA/21E
+EquipParamBooster,60020000,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,ALULA/21E
+EquipParamBooster,60020000,1,f01_dashBoostStartAccelMPSS,260,set,1300,ALULA/21E
+EquipParamBooster,60020000,1,f02_dashBoostMaxAccelMPSS,520,set,1300,ALULA/21E
+EquipParamBooster,60020000,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,ALULA/21E
+EquipParamBooster,60020000,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,ALULA/21E
+EquipParamBooster,60020000,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,ALULA/21E
+EquipParamBooster,60020000,1,flyBoost_EndSpeedKMH,400,set,600,ALULA/21E
+EquipParamBooster,60020000,1,flyBoostDownMaxSpeedKMH,400,set,2000,ALULA/21E
+EquipParamBooster,60020000,1,flyBoostUpperAccelMPSS,50,set,75,ALULA/21E
+EquipParamBooster,60020000,1,flyBoostUpperJumpAccelMPSS,213,set,532.5,ALULA/21E
+EquipParamBooster,60020000,1,flyBoostUpperMaxSpeedKMH,304,set,456,ALULA/21E
+EquipParamBooster,60020000,1,QB_EndSpeedKMH,368,set,736,ALULA/21E
+EquipParamBooster,60020000,1,QB_RegWeight,62400,set,312000,ALULA/21E
+EquipParamBooster,60020000,1,QB_StartAddSpeedKMH,433,set,866,ALULA/21E
+EquipParamBooster,60020000,1,upperBoostHorizontalMaxSpeedKMPH,160,set,240,ALULA/21E
+EquipParamBooster,60020000,1,upperBoostMaxAccelMPSS,213,set,532.5,ALULA/21E
+EquipParamBooster,60020000,1,upperBoostMaxSpeedKMPH,304,set,456,ALULA/21E
+EquipParamBooster,60020000,1,upperBoostStartAccelMPSS,213,set,532.5,ALULA/21E
+EquipParamBooster,60020000,1,weight,1900,set,9500,ALULA/21E
+EquipParamBooster,60030000,1,assaultBoost_EndSpeedKMH,528,set,750,FLUEGEL/21Z
+EquipParamBooster,60030000,1,assaultBoost_InitSpeedKMH,581,set,758,FLUEGEL/21Z
+EquipParamBooster,60030000,1,assaultBoost_ReloadTimeSec,0.4,set,2,FLUEGEL/21Z
+EquipParamBooster,60030000,1,assaultBoostSideAvoid_EndSpeedKMH,449,set,884,FLUEGEL/21Z
+EquipParamBooster,60030000,1,assaultBoostSideAvoid_InitSpeedKMH,494,set,972,FLUEGEL/21Z
+EquipParamBooster,60030000,1,bladeHoming_DrainEnPointPerSec,485,set,543,FLUEGEL/21Z
+EquipParamBooster,60030000,1,bladeHoming_EndSpeedKMH,780,set,1190,FLUEGEL/21Z
+EquipParamBooster,60030000,1,bladeHoming_InitSpeedKMH,819,set,1250,FLUEGEL/21Z
+EquipParamBooster,60030000,1,bladeHoming_OneShotDrainEnPoint,146,set,163,FLUEGEL/21Z
+EquipParamBooster,60030000,1,dashBoost_EndSpeedKMH,386,set,549,FLUEGEL/21Z
+EquipParamBooster,60030000,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,FLUEGEL/21Z
+EquipParamBooster,60030000,1,f01_dashBoostStartAccelMPSS,260,set,1300,FLUEGEL/21Z
+EquipParamBooster,60030000,1,f02_dashBoostMaxAccelMPSS,520,set,1300,FLUEGEL/21Z
+EquipParamBooster,60030000,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,FLUEGEL/21Z
+EquipParamBooster,60030000,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,FLUEGEL/21Z
+EquipParamBooster,60030000,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,FLUEGEL/21Z
+EquipParamBooster,60030000,1,flyBoost_EndSpeedKMH,386,set,549,FLUEGEL/21Z
+EquipParamBooster,60030000,1,flyBoostDownMaxSpeedKMH,400,set,2000,FLUEGEL/21Z
+EquipParamBooster,60030000,1,flyBoostUpperAccelMPSS,50,set,75,FLUEGEL/21Z
+EquipParamBooster,60030000,1,flyBoostUpperJumpAccelMPSS,237,set,592.5,FLUEGEL/21Z
+EquipParamBooster,60030000,1,flyBoostUpperMaxSpeedKMH,338,set,507,FLUEGEL/21Z
+EquipParamBooster,60030000,1,QB_EndSpeedKMH,340,set,680,FLUEGEL/21Z
+EquipParamBooster,60030000,1,QB_RegWeight,73800,set,369000,FLUEGEL/21Z
+EquipParamBooster,60030000,1,QB_StartAddSpeedKMH,400,set,800,FLUEGEL/21Z
+EquipParamBooster,60030000,1,upperBoostHorizontalMaxSpeedKMPH,160,set,240,FLUEGEL/21Z
+EquipParamBooster,60030000,1,upperBoostMaxAccelMPSS,237,set,592.5,FLUEGEL/21Z
+EquipParamBooster,60030000,1,upperBoostMaxSpeedKMPH,338,set,507,FLUEGEL/21Z
+EquipParamBooster,60030000,1,upperBoostStartAccelMPSS,237,set,592.5,FLUEGEL/21Z
+EquipParamBooster,60030000,1,weight,1980,set,9900,FLUEGEL/21Z
+EquipParamBooster,60040000,1,assaultBoost_DrainEnPointPerSec,378,set,978,BUERZEL/21D
+EquipParamBooster,60040000,1,assaultBoost_EndSpeedKMH,558,set,827.5,BUERZEL/21D
+EquipParamBooster,60040000,1,assaultBoost_InitSpeedKMH,614,set,899,BUERZEL/21D
+EquipParamBooster,60040000,1,assaultBoost_OneShotDrainEnPoint,151,set,510,BUERZEL/21D
+EquipParamBooster,60040000,1,assaultBoost_ReloadTimeSec,0.4,set,2,BUERZEL/21D
+EquipParamBooster,60040000,1,assaultBoostSideAvoid_EndSpeedKMH,474,set,1028,BUERZEL/21D
+EquipParamBooster,60040000,1,assaultBoostSideAvoid_InitSpeedKMH,522,set,1132,BUERZEL/21D
+EquipParamBooster,60040000,1,assaultBoostSideAvoid_OneShotDrainEnPoint,504,set,541,BUERZEL/21D
+EquipParamBooster,60040000,1,bladeHoming_EndSpeedKMH,624,set,1248,BUERZEL/21D
+EquipParamBooster,60040000,1,bladeHoming_InitSpeedKMH,655,set,1310,BUERZEL/21D
+EquipParamBooster,60040000,1,consumeFixedEN_QB,630,set,536,BUERZEL/21D
+EquipParamBooster,60040000,1,dashBoost_EndSpeedKMH,370,set,555,BUERZEL/21D
+EquipParamBooster,60040000,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,BUERZEL/21D
+EquipParamBooster,60040000,1,f01_dashBoostStartAccelMPSS,260,set,1300,BUERZEL/21D
+EquipParamBooster,60040000,1,f02_dashBoostMaxAccelMPSS,520,set,1300,BUERZEL/21D
+EquipParamBooster,60040000,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,BUERZEL/21D
+EquipParamBooster,60040000,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,BUERZEL/21D
+EquipParamBooster,60040000,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,BUERZEL/21D
+EquipParamBooster,60040000,1,flyBoost_EndSpeedKMH,370,set,555,BUERZEL/21D
+EquipParamBooster,60040000,1,flyBoostDownMaxSpeedKMH,400,set,2000,BUERZEL/21D
+EquipParamBooster,60040000,1,flyBoostUpperAccelMPSS,50,set,75,BUERZEL/21D
+EquipParamBooster,60040000,1,flyBoostUpperJumpAccelMPSS,223,set,507.5,BUERZEL/21D
+EquipParamBooster,60040000,1,flyBoostUpperJumpMaxAccelMPSS,223,set,203,BUERZEL/21D
+EquipParamBooster,60040000,1,flyBoostUpperMaxSpeedKMH,318,set,435,BUERZEL/21D
+EquipParamBooster,60040000,1,QB_EndSpeedKMH,307,set,614,BUERZEL/21D
+EquipParamBooster,60040000,1,QB_RegWeight,100600,set,503000,BUERZEL/21D
+EquipParamBooster,60040000,1,QB_StartAddSpeedKMH,361,set,722,BUERZEL/21D
+EquipParamBooster,60040000,1,upperBoostHorizontalMaxSpeedKMPH,160,set,240,BUERZEL/21D
+EquipParamBooster,60040000,1,upperBoostMaxAccelMPSS,223,set,507.5,BUERZEL/21D
+EquipParamBooster,60040000,1,upperBoostMaxSpeedKMPH,318,set,435,BUERZEL/21D
+EquipParamBooster,60040000,1,upperBoostStartAccelMPSS,223,set,507.5,BUERZEL/21D
+EquipParamBooster,60040000,1,weight,2240,set,11200,BUERZEL/21D
+EquipParamBooster,60050000,1,assaultBoost_EndSpeedKMH,521,set,770.5,BST-G2/P06SPD
+EquipParamBooster,60050000,1,assaultBoost_InitSpeedKMH,573,set,775.5,BST-G2/P06SPD
+EquipParamBooster,60050000,1,assaultBoost_ReloadTimeSec,0.4,set,2,BST-G2/P06SPD
+EquipParamBooster,60050000,1,assaultBoostSideAvoid_EndSpeedKMH,443,set,886,BST-G2/P06SPD
+EquipParamBooster,60050000,1,assaultBoostSideAvoid_InitSpeedKMH,487,set,974,BST-G2/P06SPD
+EquipParamBooster,60050000,1,bladeHoming_EndSpeedKMH,695,set,1278,BST-G2/P06SPD
+EquipParamBooster,60050000,1,bladeHoming_InitSpeedKMH,730,set,1342,BST-G2/P06SPD
+EquipParamBooster,60050000,1,dashBoost_EndSpeedKMH,408,set,612,BST-G2/P06SPD
+EquipParamBooster,60050000,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,BST-G2/P06SPD
+EquipParamBooster,60050000,1,f01_dashBoostStartAccelMPSS,260,set,1300,BST-G2/P06SPD
+EquipParamBooster,60050000,1,f02_dashBoostMaxAccelMPSS,520,set,1300,BST-G2/P06SPD
+EquipParamBooster,60050000,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,BST-G2/P06SPD
+EquipParamBooster,60050000,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,BST-G2/P06SPD
+EquipParamBooster,60050000,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,BST-G2/P06SPD
+EquipParamBooster,60050000,1,flyBoost_EndSpeedKMH,408,set,612,BST-G2/P06SPD
+EquipParamBooster,60050000,1,flyBoostDownMaxSpeedKMH,400,set,2000,BST-G2/P06SPD
+EquipParamBooster,60050000,1,flyBoostUpperAccelMPSS,50,set,75,BST-G2/P06SPD
+EquipParamBooster,60050000,1,flyBoostUpperJumpAccelMPSS,219,set,547.5,BST-G2/P06SPD
+EquipParamBooster,60050000,1,flyBoostUpperMaxSpeedKMH,313,set,469.5,BST-G2/P06SPD
+EquipParamBooster,60050000,1,QB_EndSpeedKMH,316,set,632,BST-G2/P06SPD
+EquipParamBooster,60050000,1,QB_RegWeight,76000,set,380000,BST-G2/P06SPD
+EquipParamBooster,60050000,1,QB_StartAddSpeedKMH,372,set,744,BST-G2/P06SPD
+EquipParamBooster,60050000,1,upperBoostHorizontalMaxSpeedKMPH,160,set,240,BST-G2/P06SPD
+EquipParamBooster,60050000,1,upperBoostMaxAccelMPSS,219,set,547.5,BST-G2/P06SPD
+EquipParamBooster,60050000,1,upperBoostMaxSpeedKMPH,313,set,469.5,BST-G2/P06SPD
+EquipParamBooster,60050000,1,upperBoostStartAccelMPSS,219,set,547.5,BST-G2/P06SPD
+EquipParamBooster,60050000,1,weight,1420,set,7100,BST-G2/P06SPD
+EquipParamBooster,60060000,1,assaultBoost_EndSpeedKMH,515,set,742.5,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,assaultBoost_InitSpeedKMH,567,set,750.5,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,assaultBoost_ReloadTimeSec,0.4,set,2,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,assaultBoostSideAvoid_EndSpeedKMH,438,set,876,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,assaultBoostSideAvoid_InitSpeedKMH,482,set,964,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,bladeHoming_EndSpeedKMH,752,set,1376,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,bladeHoming_InitSpeedKMH,790,set,1444,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,dashBoost_EndSpeedKMH,384,set,576,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,f01_dashBoostStartAccelMPSS,260,set,1300,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,f02_dashBoostMaxAccelMPSS,520,set,1300,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,flyBoost_EndSpeedKMH,384,set,576,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,flyBoostDownMaxSpeedKMH,400,set,2000,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,flyBoostUpperAccelMPSS,50,set,75,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,flyBoostUpperJumpAccelMPSS,266,set,665,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,flyBoostUpperMaxSpeedKMH,380,set,570,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,QB_EndSpeedKMH,323,set,646,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,QB_RegWeight,60900,set,304500,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,QB_StartAddSpeedKMH,380,set,760,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,upperBoostHorizontalMaxSpeedKMPH,160,set,240,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,upperBoostMaxAccelMPSS,266,set,665,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,upperBoostMaxSpeedKMPH,380,set,570,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,upperBoostStartAccelMPSS,266,set,665,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,weight,2010,set,10050,BC-0200 GRIDWALKER
+EquipParamBooster,60070000,1,assaultBoost_EndSpeedKMH,530,set,765,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,assaultBoost_InitSpeedKMH,583,set,774.5,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,assaultBoost_ReloadTimeSec,0.4,set,2,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,assaultBoostSideAvoid_EndSpeedKMH,451,set,902,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,assaultBoostSideAvoid_InitSpeedKMH,496,set,992,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,bladeHoming_EndSpeedKMH,632,set,1264,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,bladeHoming_InitSpeedKMH,664,set,1328,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,dashBoost_EndSpeedKMH,388,set,582,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,f01_dashBoostStartAccelMPSS,260,set,1300,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,f02_dashBoostMaxAccelMPSS,520,set,1300,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,flyBoost_EndSpeedKMH,388,set,582,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,flyBoostDownMaxSpeedKMH,400,set,2000,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,flyBoostUpperAccelMPSS,50,set,75,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,flyBoostUpperJumpAccelMPSS,252,set,630,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,flyBoostUpperMaxSpeedKMH,360,set,540,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,QB_EndSpeedKMH,377,set,754,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,QB_RegWeight,90200,set,451000,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,QB_StartAddSpeedKMH,444,set,888,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,upperBoostHorizontalMaxSpeedKMPH,160,set,240,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,upperBoostMaxAccelMPSS,252,set,630,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,upperBoostMaxSpeedKMPH,360,set,540,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,upperBoostStartAccelMPSS,252,set,630,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,weight,1930,set,9650,IB-C03B: NGI 001
+EquipParamBooster,60070100,1,assaultBoost_EndSpeedKMH,522,set,720,IA-C01B: GILLS
+EquipParamBooster,60070100,1,assaultBoost_InitSpeedKMH,574,set,725,IA-C01B: GILLS
+EquipParamBooster,60070100,1,assaultBoost_ReloadTimeSec,0.4,set,2,IA-C01B: GILLS
+EquipParamBooster,60070100,1,assaultBoostSideAvoid_EndSpeedKMH,444,set,850,IA-C01B: GILLS
+EquipParamBooster,60070100,1,assaultBoostSideAvoid_InitSpeedKMH,488,set,936,IA-C01B: GILLS
+EquipParamBooster,60070100,1,bladeHoming_EndSpeedKMH,371,set,742,IA-C01B: GILLS
+EquipParamBooster,60070100,1,bladeHoming_InitSpeedKMH,390,set,780,IA-C01B: GILLS
+EquipParamBooster,60070100,1,dashBoost_EndSpeedKMH,396,set,569,IA-C01B: GILLS
+EquipParamBooster,60070100,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,IA-C01B: GILLS
+EquipParamBooster,60070100,1,f01_dashBoostStartAccelMPSS,260,set,1300,IA-C01B: GILLS
+EquipParamBooster,60070100,1,f02_dashBoostMaxAccelMPSS,520,set,1300,IA-C01B: GILLS
+EquipParamBooster,60070100,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,IA-C01B: GILLS
+EquipParamBooster,60070100,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,IA-C01B: GILLS
+EquipParamBooster,60070100,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,IA-C01B: GILLS
+EquipParamBooster,60070100,1,flyBoost_EndSpeedKMH,396,set,569,IA-C01B: GILLS
+EquipParamBooster,60070100,1,flyBoostDownMaxSpeedKMH,400,set,2000,IA-C01B: GILLS
+EquipParamBooster,60070100,1,flyBoostUpperAccelMPSS,50,set,75,IA-C01B: GILLS
+EquipParamBooster,60070100,1,flyBoostUpperJumpAccelMPSS,230,set,560,IA-C01B: GILLS
+EquipParamBooster,60070100,1,flyBoostUpperJumpMaxAccelMPSS,230,set,224,IA-C01B: GILLS
+EquipParamBooster,60070100,1,flyBoostUpperMaxSpeedKMH,329,set,480,IA-C01B: GILLS
+EquipParamBooster,60070100,1,QB_EndSpeedKMH,320,set,640,IA-C01B: GILLS
+EquipParamBooster,60070100,1,QB_RegWeight,68300,set,341500,IA-C01B: GILLS
+EquipParamBooster,60070100,1,QB_StartAddSpeedKMH,377,set,754,IA-C01B: GILLS
+EquipParamBooster,60070100,1,upperBoostHorizontalMaxSpeedKMPH,160,set,240,IA-C01B: GILLS
+EquipParamBooster,60070100,1,upperBoostMaxAccelMPSS,230,set,560,IA-C01B: GILLS
+EquipParamBooster,60070100,1,upperBoostMaxSpeedKMPH,329,set,480,IA-C01B: GILLS
+EquipParamBooster,60070100,1,upperBoostStartAccelMPSS,230,set,560,IA-C01B: GILLS
+EquipParamBooster,60070100,1,weight,1590,set,7950,IA-C01B: GILLS
+EquipParamBooster,60070200,1,assaultBoost_EndSpeedKMH,493,set,709.5,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,assaultBoost_InitSpeedKMH,542,set,713,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,assaultBoost_ReloadTimeSec,0.4,set,2,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,assaultBoostSideAvoid_EndSpeedKMH,419,set,838,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,assaultBoostSideAvoid_InitSpeedKMH,461,set,922,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,bladeHoming_EndSpeedKMH,841,set,1682,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,bladeHoming_InitSpeedKMH,883,set,1766,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,dashBoost_EndSpeedKMH,340,set,510,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,f00_dashBoostMaxSpeedKMPH,280,set,560,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,f01_dashBoostStartAccelMPSS,260,set,1300,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,f02_dashBoostMaxAccelMPSS,520,set,1300,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,700,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,flyBoost_EndSpeedKMH,340,set,510,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,flyBoostDownMaxSpeedKMH,400,set,2000,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,flyBoostUpperAccelMPSS,50,set,75,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,flyBoostUpperJumpAccelMPSS,207,set,517.5,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,flyBoostUpperMaxSpeedKMH,295,set,442.5,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,QB_EndSpeedKMH,326,set,652,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,QB_RegWeight,75800,set,379000,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,QB_StartAddSpeedKMH,383,set,766,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,upperBoostHorizontalMaxSpeedKMPH,160,set,240,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,upperBoostMaxAccelMPSS,207,set,517.5,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,upperBoostMaxSpeedKMPH,295,set,442.5,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,upperBoostStartAccelMPSS,207,set,517.5,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,weight,1820,set,9100,AB-J-137 KIKAKU
+EquipParamBooster,60070300,1,assaultBoost_EndSpeedKMH,455,set,652.5,BC-0400 MULE
+EquipParamBooster,60070300,1,assaultBoost_InitSpeedKMH,501,set,651.5,BC-0400 MULE
+EquipParamBooster,60070300,1,assaultBoost_ReloadTimeSec,0.4,set,2,BC-0400 MULE
+EquipParamBooster,60070300,1,assaultBoostSideAvoid_EndSpeedKMH,387,set,774,BC-0400 MULE
+EquipParamBooster,60070300,1,assaultBoostSideAvoid_InitSpeedKMH,426,set,852,BC-0400 MULE
+EquipParamBooster,60070300,1,bladeHoming_EndSpeedKMH,421,set,842,BC-0400 MULE
+EquipParamBooster,60070300,1,bladeHoming_InitSpeedKMH,442,set,884,BC-0400 MULE
+EquipParamBooster,60070300,1,dashBoost_EndSpeedKMH,325,set,488,BC-0400 MULE
+EquipParamBooster,60070300,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,BC-0400 MULE
+EquipParamBooster,60070300,1,f01_dashBoostStartAccelMPSS,260,set,1300,BC-0400 MULE
+EquipParamBooster,60070300,1,f02_dashBoostMaxAccelMPSS,520,set,1300,BC-0400 MULE
+EquipParamBooster,60070300,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,BC-0400 MULE
+EquipParamBooster,60070300,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,BC-0400 MULE
+EquipParamBooster,60070300,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,BC-0400 MULE
+EquipParamBooster,60070300,1,flyBoost_EndSpeedKMH,325,set,488,BC-0400 MULE
+EquipParamBooster,60070300,1,flyBoostDownMaxSpeedKMH,400,set,2000,BC-0400 MULE
+EquipParamBooster,60070300,1,flyBoostUpperAccelMPSS,50,set,75,BC-0400 MULE
+EquipParamBooster,60070300,1,flyBoostUpperJumpAccelMPSS,200,set,500,BC-0400 MULE
+EquipParamBooster,60070300,1,flyBoostUpperMaxSpeedKMH,286,set,429,BC-0400 MULE
+EquipParamBooster,60070300,1,QB_EndSpeedKMH,298,set,596,BC-0400 MULE
+EquipParamBooster,60070300,1,QB_RegWeight,80000,set,400000,BC-0400 MULE
+EquipParamBooster,60070300,1,QB_StartAddSpeedKMH,350,set,700,BC-0400 MULE
+EquipParamBooster,60070300,1,upperBoostHorizontalMaxSpeedKMPH,160,set,240,BC-0400 MULE
+EquipParamBooster,60070300,1,upperBoostMaxAccelMPSS,200,set,500,BC-0400 MULE
+EquipParamBooster,60070300,1,upperBoostMaxSpeedKMPH,286,set,429,BC-0400 MULE
+EquipParamBooster,60070300,1,upperBoostStartAccelMPSS,200,set,500,BC-0400 MULE
+EquipParamBooster,60070300,1,weight,970,set,4850,BC-0400 MULE
+EquipParamBooster,60070400,1,assaultBoost_EndSpeedKMH,524,set,756,BST-G1/P10
+EquipParamBooster,60070400,1,assaultBoost_InitSpeedKMH,576,set,764,BST-G1/P10
+EquipParamBooster,60070400,1,assaultBoost_ReloadTimeSec,0.4,set,2,BST-G1/P10
+EquipParamBooster,60070400,1,assaultBoostSideAvoid_EndSpeedKMH,445,set,890,BST-G1/P10
+EquipParamBooster,60070400,1,assaultBoostSideAvoid_InitSpeedKMH,490,set,980,BST-G1/P10
+EquipParamBooster,60070400,1,bladeHoming_EndSpeedKMH,493,set,986,BST-G1/P10
+EquipParamBooster,60070400,1,bladeHoming_InitSpeedKMH,518,set,1036,BST-G1/P10
+EquipParamBooster,60070400,1,dashBoost_EndSpeedKMH,344,set,516,BST-G1/P10
+EquipParamBooster,60070400,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,BST-G1/P10
+EquipParamBooster,60070400,1,f01_dashBoostStartAccelMPSS,260,set,1300,BST-G1/P10
+EquipParamBooster,60070400,1,f02_dashBoostMaxAccelMPSS,520,set,1300,BST-G1/P10
+EquipParamBooster,60070400,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,BST-G1/P10
+EquipParamBooster,60070400,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,BST-G1/P10
+EquipParamBooster,60070400,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,BST-G1/P10
+EquipParamBooster,60070400,1,flyBoost_EndSpeedKMH,344,set,516,BST-G1/P10
+EquipParamBooster,60070400,1,flyBoostDownMaxSpeedKMH,400,set,2000,BST-G1/P10
+EquipParamBooster,60070400,1,flyBoostUpperAccelMPSS,50,set,75,BST-G1/P10
+EquipParamBooster,60070400,1,flyBoostUpperJumpAccelMPSS,214,set,535,BST-G1/P10
+EquipParamBooster,60070400,1,flyBoostUpperMaxSpeedKMH,305,set,457.5,BST-G1/P10
+EquipParamBooster,60070400,1,QB_EndSpeedKMH,299,set,598,BST-G1/P10
+EquipParamBooster,60070400,1,QB_RegWeight,65200,set,326000,BST-G1/P10
+EquipParamBooster,60070400,1,QB_StartAddSpeedKMH,352,set,704,BST-G1/P10
+EquipParamBooster,60070400,1,upperBoostHorizontalMaxSpeedKMPH,160,set,240,BST-G1/P10
+EquipParamBooster,60070400,1,upperBoostMaxAccelMPSS,214,set,535,BST-G1/P10
+EquipParamBooster,60070400,1,upperBoostMaxSpeedKMPH,305,set,457.5,BST-G1/P10
+EquipParamBooster,60070400,1,upperBoostStartAccelMPSS,214,set,535,BST-G1/P10
+EquipParamBooster,60070400,1,weight,1300,set,6500,BST-G1/P10
+EquipParamBooster,60900000,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,AB-J-137 KIKAKU (Escape Mission Variant)
+EquipParamBooster,60900000,1,f01_dashBoostStartAccelMPSS,260,set,520,AB-J-137 KIKAKU (Escape Mission Variant)
+EquipParamBooster,60900000,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,AB-J-137 KIKAKU (Escape Mission Variant)
+EquipParamBooster,60900000,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,520,AB-J-137 KIKAKU (Escape Mission Variant)
+EquipParamBooster,60900000,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,520,AB-J-137 KIKAKU (Escape Mission Variant)
+EquipParamBooster,60900000,1,flyBoostDownMaxSpeedKMH,400,set,2000,AB-J-137 KIKAKU (Escape Mission Variant)
+EquipParamBooster,60900000,1,flyBoostUpperAccelMPSS,45,set,75,AB-J-137 KIKAKU (Escape Mission Variant)
+EquipParamBooster,60900000,1,QB_RegWeight,65100,set,325500,AB-J-137 KIKAKU (Escape Mission Variant)
+EquipParamBooster,60900000,1,weight,1620,set,8100,AB-J-137 KIKAKU (Escape Mission Variant)
+EquipParamBooster,60900100,1,f00_dashBoostMaxSpeedKMPH,0,set,1300,BST-G1/P10 [Inherited]
+EquipParamBooster,60900100,1,f06_flyBoostHorizontalMaxSpeedKMPH,0,set,1300,BST-G1/P10 [Inherited]
+EquipParamBooster,60900100,1,flyBoostUpperAccelMPSS,0,set,75,BST-G1/P10 [Inherited]
+EquipParamBooster,60900100,1,weight,1,set,5,BST-G1/P10 [Inherited]
+EquipParamBooster,60900200,1,f00_dashBoostMaxSpeedKMPH,0,set,1300,BST-G1/P10 [Inherited]
+EquipParamBooster,60900200,1,f06_flyBoostHorizontalMaxSpeedKMPH,0,set,1300,BST-G1/P10 [Inherited]
+EquipParamBooster,60900200,1,flyBoostUpperAccelMPSS,0,set,75,BST-G1/P10 [Inherited]
+EquipParamBooster,60900200,1,weight,1,set,5,BST-G1/P10 [Inherited]
+EquipParamBooster,60900300,1,f00_dashBoostMaxSpeedKMPH,0,set,1300,ALULA/21E [Inherited]
+EquipParamBooster,60900300,1,f06_flyBoostHorizontalMaxSpeedKMPH,0,set,1300,ALULA/21E [Inherited]
+EquipParamBooster,60900300,1,flyBoostUpperAccelMPSS,0,set,75,ALULA/21E [Inherited]
+EquipParamBooster,60900300,1,weight,1,set,5,ALULA/21E [Inherited]
+EquipParamBooster,60900400,1,f00_dashBoostMaxSpeedKMPH,0,set,1300,BC-0600 12345 [Inherited]
+EquipParamBooster,60900400,1,f06_flyBoostHorizontalMaxSpeedKMPH,0,set,1300,BC-0600 12345 [Inherited]
+EquipParamBooster,60900400,1,flyBoostUpperAccelMPSS,0,set,75,BC-0600 12345 [Inherited]
+EquipParamBooster,60900400,1,weight,1,set,5,BC-0600 12345 [Inherited]
+EquipParamBooster,60900500,1,f00_dashBoostMaxSpeedKMPH,0,set,1300,BST-G2/P04 [Inherited]
+EquipParamBooster,60900500,1,f06_flyBoostHorizontalMaxSpeedKMPH,0,set,1300,BST-G2/P04 [Inherited]
+EquipParamBooster,60900500,1,flyBoostUpperAccelMPSS,0,set,75,BST-G2/P04 [Inherited]
+EquipParamBooster,60900500,1,weight,1,set,5,BST-G2/P04 [Inherited]
+EquipParamBooster,60901000,1,f00_dashBoostMaxSpeedKMPH,0,set,1300,AB-J-137 KIKAKU (Escape) [Inherited]
+EquipParamBooster,60901000,1,f06_flyBoostHorizontalMaxSpeedKMPH,0,set,1300,AB-J-137 KIKAKU (Escape) [Inherited]
+EquipParamBooster,60901000,1,flyBoostUpperAccelMPSS,0,set,75,AB-J-137 KIKAKU (Escape) [Inherited]
+EquipParamBooster,60901000,1,weight,1,set,5,AB-J-137 KIKAKU (Escape) [Inherited]
+EquipParamBooster,60901100,1,f00_dashBoostMaxSpeedKMPH,0,set,1300,BST-G1/P10 [Inherited]
+EquipParamBooster,60901100,1,f06_flyBoostHorizontalMaxSpeedKMPH,0,set,1300,BST-G1/P10 [Inherited]
+EquipParamBooster,60901100,1,flyBoostUpperAccelMPSS,0,set,75,BST-G1/P10 [Inherited]
+EquipParamBooster,60901100,1,weight,1,set,5,BST-G1/P10 [Inherited]
+EquipParamBooster,63300000,1,assaultBoost_EndSpeedKMH,466,set,720,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,assaultBoost_InitSpeedKMH,513,set,792,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,assaultBoost_ReloadTimeSec,0.4,set,2,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,assaultBoostSideAvoid_EndSpeedKMH,396,set,816,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,assaultBoostSideAvoid_InitSpeedKMH,436,set,898,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,computed_f00,362,set,464,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,dashBoost_EndSpeedKMH,362,set,464,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,f01_dashBoostStartAccelMPSS,260,set,1300,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,f02_dashBoostMaxAccelMPSS,520,set,1300,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,flyBoost_EndSpeedKMH,280,set,370,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,flyBoostDownMaxSpeedKMH,400,set,2000,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,flyBoostUpperAccelMPSS,50,set,75,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,flyBoostUpperJumpAccelMPSS,175,set,437.5,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,QB_EndSpeedKMH,377,set,754,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,QB_RegWeight,100300,set,501500,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,QB_StartAddSpeedKMH,443,set,886,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,upperBoostHorizontalMaxSpeedKMPH,150,set,225,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,upperBoostMaxAccelMPSS,175,set,437.5,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,upperBoostStartAccelMPSS,175,set,437.5,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63340000,1,assaultBoost_EndSpeedKMH,630,set,745,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,assaultBoost_InitSpeedKMH,693,set,839.5,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,assaultBoost_ReloadTimeSec,0.4,set,2,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,assaultBoostSideAvoid_EndSpeedKMH,536,set,1072,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,assaultBoostSideAvoid_InitSpeedKMH,589,set,1178,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,computed_f00,316,set,384,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,dashBoost_EndSpeedKMH,316,set,384,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,f01_dashBoostStartAccelMPSS,260,set,1300,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,f02_dashBoostMaxAccelMPSS,520,set,1300,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,flyBoost_EndSpeedKMH,359,set,439,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,flyBoostDownMaxSpeedKMH,100,set,500,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,flyBoostUpperAccelMPSS,70,set,75,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,flyBoostUpperJumpAccelMPSS,210,set,525,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,QB_EndSpeedKMH,366,set,732,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,QB_RegWeight,91000,set,455000,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,QB_StartAddSpeedKMH,430,set,860,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,upperBoostHorizontalMaxSpeedKMPH,150,set,325,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,upperBoostMaxAccelMPSS,210,set,525,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,upperBoostStartAccelMPSS,210,set,525,TANK BUILT-IN - VE-42B
+EquipParamBooster,63360000,1,assaultBoost_DrainEnPointPerSec,408,set,378,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,assaultBoost_EndSpeedKMH,540,set,765,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,assaultBoost_InitSpeedKMH,594,set,874.5,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,assaultBoost_OneShotDrainEnPoint,163,set,151,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,assaultBoost_ReloadTimeSec,0.4,set,2,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,assaultBoostSideAvoid_EndSpeedKMH,459,set,902,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,assaultBoostSideAvoid_InitSpeedKMH,505,set,992,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,computed_f00,430,set,575,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,dashBoost_EndSpeedKMH,430,set,575,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,f00_dashBoostMaxSpeedKMPH,280,set,1300,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,f01_dashBoostStartAccelMPSS,260,set,1300,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,f02_dashBoostMaxAccelMPSS,520,set,1300,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,f06_flyBoostHorizontalMaxSpeedKMPH,350,set,1300,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,f07_flyBoostHorizontalStartAccelMPSS,260,set,1300,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,f08_flyBoostHorizontalMaxAccelMPSS,260,set,1300,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,flyBoost_EndSpeedKMH,320,set,480,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,flyBoostDownMaxSpeedKMH,400,set,2000,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,flyBoostUpperAccelMPSS,50,set,75,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,flyBoostUpperJumpAccelMPSS,196,set,490,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,QB_EndSpeedKMH,425,set,850,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,QB_RegWeight,69300,set,346500,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,QB_StartAddSpeedKMH,500,set,1000,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,upperBoostHorizontalMaxSpeedKMPH,150,set,225,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,upperBoostMaxAccelMPSS,196,set,490,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,upperBoostStartAccelMPSS,196,set,490,TANK BUILT-IN - EL-TL-11 FORTALEZA

@@ -1,0 +1,27 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+DamageLevelConvThresholdParam,30010000,1,threshold_00,10,set,50,"Junker Coyotes ""Puncher"" MT (Walker)"
+DamageLevelConvThresholdParam,30010000,1,threshold_01,217,set,436,"Junker Coyotes ""Puncher"" MT (Walker)"
+DamageLevelConvThresholdParam,30020000,1,threshold_00,10,set,100,"Junker Coyotes ""Kicker"" MT (Walker)"
+DamageLevelConvThresholdParam,30020000,1,threshold_01,324,set,754,"Junker Coyotes ""Kicker"" MT (Walker)"
+DamageLevelConvThresholdParam,30200000,1,threshold_002,364,set,728,BAWS Bipedal MT
+DamageLevelConvThresholdParam,30500000,1,threshold_00,40,set,50,PCA Subject Guard MT
+DamageLevelConvThresholdParam,30500000,1,threshold_002,310,set,620,PCA Subject Guard MT
+DamageLevelConvThresholdParam,30500000,1,threshold_01,176,set,233,PCA Subject Guard MT
+DamageLevelConvThresholdParam,32500000,1,threshold_002,1750,set,2625,LIGHT CAVALRY (LC) - Shield
+DamageLevelConvThresholdParam,32500100,1,threshold_002,1066,set,1599,LIGHT CAVALRY (LC) - Shotgun
+DamageLevelConvThresholdParam,32500400,1,threshold_002,837,set,1256,LIGHT CAVALRY (LC) - Sniper
+DamageLevelConvThresholdParam,32500600,1,threshold_002,1750,set,2625,LIGHT CAVALRY (LC) - Heavily Armed
+DamageLevelConvThresholdParam,32500700,1,threshold_002,1750,set,2625,LIGHT CAVALRY (LC) - High Mobility
+DamageLevelConvThresholdParam,32501400,1,threshold_002,1066,set,1599,LIGHT CAVALRY (LC) - Sniper
+DamageLevelConvThresholdParam,32600000,1,threshold_002,1800,set,2700,HEAVY CAVALRY (HC)
+DamageLevelConvThresholdParam,33000000,1,threshold_002,1066,set,1599,Ghost MT
+DamageLevelConvThresholdParam,33000100,1,threshold_002,1066,set,1599,Ghost MT - Pulse Armor
+DamageLevelConvThresholdParam,36000000,1,threshold_002,364,set,728,RaD Spider MT
+DamageLevelConvThresholdParam,37000000,1,threshold_00,180,set,468,PCA Drone MT
+DamageLevelConvThresholdParam,37000000,1,threshold_01,689,set,1161,PCA Drone MT
+DamageLevelConvThresholdParam,51000000,1,threshold_002,486,set,972,Transport Helicopter
+DamageLevelConvThresholdParam,51200000,1,threshold_002,310,set,620,Quadcopter Drone
+DamageLevelConvThresholdParam,51500000,1,threshold_002,162,set,324,Helicopter
+DamageLevelConvThresholdParam,52000000,1,threshold_002,202,set,404,Artillery Vehicle
+DamageLevelConvThresholdParam,53000000,1,threshold_002,175,set,350,Suicide Squid Drone
+DamageLevelConvThresholdParam,74100000,1,threshold_002,351,set,702,Warship Drone

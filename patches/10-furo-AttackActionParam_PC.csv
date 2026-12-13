@@ -1,0 +1,21 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+AttackActionParam_PC,10000000,1,atkStateId,315,set,300,BURST RIFLE - MA-J-200 RANSETSU-RF
+AttackActionParam_PC,10000000,1,triggerActionType_00,6,set,1,BURST RIFLE - MA-J-200 RANSETSU-RF
+AttackActionParam_PC,10000100,1,atkStateId,315,set,301,LINEAR RIFLE - LR-036 CURTIS
+AttackActionParam_PC,10000100,1,triggerActionType_00,6,set,1,LINEAR RIFLE - LR-036 CURTIS
+AttackActionParam_PC,10000200,1,atkStateId,315,set,301,LINEAR RIFLE - LR-037 HARRIS
+AttackActionParam_PC,10000200,1,triggerActionType_00,6,set,1,LINEAR RIFLE - LR-037 HARRIS
+AttackActionParam_PC,10040000,1,atkStateId,306,set,300,BAZOOKA - LITTLE GEM
+AttackActionParam_PC,10040100,1,atkStateId,306,set,300,BAZOOKA - MAJESTIC
+AttackActionParam_PC,10040200,1,atkStateId,306,set,300,BAZOOKA - DF-BA-06 XUAN-GE
+AttackActionParam_PC,10060000,1,atkStateId,306,set,300,GRENADE LAUNCHER - DF-GR-07 GOU-CHEN
+AttackActionParam_PC,10060100,1,atkStateId,306,set,300,GRENADE LAUNCHER - DIZZY
+AttackActionParam_PC,10070000,1,triggerActionType_00,7,set,2,NEEDLE GUN - EL-PW-00 VIENTO
+AttackActionParam_PC,10070100,1,triggerActionType_00,7,set,2,BURST HANDGUN - MA-E-211 SAMPU
+AttackActionParam_PC,10070200,1,triggerActionType_00,7,set,2,HANDGUN - HG-003 COQUILLETT
+AttackActionParam_PC,10070300,1,triggerActionType_00,7,set,2,HANDGUN - HG-004 DUCKETT
+AttackActionParam_PC,10100000,1,atkStateId,306,set,300,GRENADE LAUNCHER - IRIDIUM
+AttackActionParam_PC,10170000,1,atkStateId,306,set,300,DETONATING BAZOOKA - 44-141 JVLN ALPHA
+AttackActionParam_PC,10180000,1,triggerActionType_00,7,set,2,STUN GUN - VP-66EG
+AttackActionParam_PC,30110000,1,atkStateId,371,set,370,NEEDLE MISSILE LAUNCHER - EL-PW-01 TRUENO (Right)
+AttackActionParam_PC,35110000,1,atkStateId,371,set,370,NEEDLE MISSILE LAUNCHER - EL-PW-01 TRUENO (Left)
