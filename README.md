@@ -13,31 +13,31 @@ Customized partial merge of multiple existing tweak mods with extras on top.
 | `.\build.ps1` | Responsive third person (default) | 63° | 17–20 m |
 | `.\build.ps1 -FirstPerson` | First person | 63° | 2 m |
 
-Both commands write to `artifacts/mod` for [WarpedCoral.me3](WarpedCoral.me3). Run `.\build.ps1` again to restore all defaults. Add `-Test` to any build to verify all 16 combinations of camera, ammo, repair kits and boss health in a separate folder.
+Both commands write to `artifacts/mod` for [WarpedCoral.me3](WarpedCoral.me3) and include increased ammo, infinite player repair kits and reduced boss health. Run `.\build.ps1` again to return to third person.
+
+Add `-Test` to either command to test both camera modes in a separate folder before publishing the selected build.
 
 **Responsive third person.** [Layer 40](patches/40-camera.csv) widens vertical FoV from 45° and moves the camera 7 m closer. [Layer 70](patches/70-responsive-camera.csv) tightens lateral, forward and backward tracking during normal movement, boosts and quick boosts. Each follow rate moves one third of the way from vanilla toward 0.95, rounded to two decimal places. For example, forward quick boost goes from 0.11 to 0.39 and lateral quick boost from 0.22 to 0.46. These layers cover eight standard `LockCamParam` rows and leave the other 90 untouched.
 
-**First person.** The [optional layer](patches/first-person/first-person.csv) sets the camera target 12 m above the AC origin for all 98 profiles, including the offsets for looking up and down. The camera sits 2 m behind the target to bring more of the arms and weapons into view. The 63° vertical FoV matches the third-person default and gives about 95° horizontally at 16:9. The layer disables shoulder framing and sets lateral, forward and backward follow rates to 0.95. It also disables camera fading across all 62 `ChrModelParam` entries, including NPCs. Movement, balance and graphics are identical in both modes.
+**First person.** [Layer 99](patches/99-first-person.csv) sets the camera target 12 m above the AC origin for all 98 profiles, including the offsets for looking up and down. The camera sits 2 m behind the target to bring more of the arms and weapons into view. The 63° vertical FoV matches the third-person default and gives about 95° horizontally at 16:9. The layer disables shoulder framing and sets lateral, forward and backward follow rates to 0.95. It also disables camera fading across all 62 `ChrModelParam` entries, including NPCs. Movement, balance and graphics are identical in both modes.
 
-### Increased ammo (optional)
+### Increased ammo
 
-Run `.\build.ps1 -IncreasedAmmo` for **four times the normal Warped Coral ammo (+300%)**. For example, TURNER goes from 600 to 2,400 rounds and keeps its 30-round magazine. Combine the switch with any other options or omit it to restore normal totals.
+Both camera modes give you **four times the ammo available after the balance patches (+300%)**. For example, TURNER goes from 600 to 2,400 rounds and keeps its 30-round magazine.
 
-The [layer](patches/increased-ammo/increased-ammo.csv) scales `EquipParamWeapon.totalBulletNum` on all 177 finite arm and back weapon rows, including both Escape mission weapons and the explosive thrower. Each side uses its own total after the balance patches. Magazine sizes, reload times, ammo costs, unlimited weapons and core expansions stay unchanged. NPC-only weapons are untouched, and all shared rows retain the NPC exemption from reserve ammo consumption.
+[Layer 90](patches/90-increased-ammo.csv) scales `EquipParamWeapon.totalBulletNum` on all 177 finite arm and back weapon rows, including both Escape mission weapons and the explosive thrower. Each side uses its own total after the balance patches. Magazine sizes, reload times, ammo costs, unlimited weapons and core expansions stay unchanged. NPC-only weapons are untouched, and all shared rows retain the NPC exemption from reserve ammo consumption.
 
-### Infinite repair kits (optional)
+### Infinite repair kits
 
-Run `.\build.ps1 -InfiniteRepairKits` for **player-only reusable repair kits**. You can combine the switch with any other options. Rebuild without `-InfiniteRepairKits` to restore normal consumption.
+**Players can reuse repair kits.** Allies and enemies still consume theirs.
 
-The [layer](patches/infinite-repair-kits/infinite-repair-kits.csv) keeps the usual AP recovery, OS upgrades and cooldown. It doesn't grant kits where you start with none. The [row copies](patches/infinite-repair-kits/infinite-repair-kits.copies.csv) preserve the five standard kits at IDs 95–99 for 42 NPC loadouts, so enemies and allies keep their original consumable kits and counts. LOADER 4, JAILBREAK and the seven training presets get a separate reusable copy of kit 25 at ID 89. Only IDs 89–94 have consumption disabled.
+[Layer 91](patches/91-infinite-repair-kits.csv) keeps the usual AP recovery, OS upgrades and cooldown. It doesn't grant kits where you start with none. The [row copies](patches/91-infinite-repair-kits.copies.csv) preserve the five standard kits at IDs 95–99 for 42 NPC loadouts, so enemies and allies keep their original consumable kits and counts. LOADER 4, JAILBREAK and the seven training presets get a separate reusable copy of kit 25 at ID 89. Only IDs 89–94 have consumption disabled.
 
-The tests check the regulation data.
+### Reduced boss health
 
-### Reduced boss health (optional)
+Campaign bosses have **one fifth of their health after the balance patches**.
 
-Add `-ReducedBossHealth` to give campaign bosses **one fifth of their normal Warped Coral health**. Omit the switch to restore normal health. Both cameras support the option.
-
-| Encounter | Default HP | Reduced HP |
+| Encounter | HP before reduction | In-game HP |
 |---|---:|---:|
 | HC Helicopter in Illegal Entry | 23,875 | 4,775 |
 | STRIDER eye | 17,960 | 3,592 |
@@ -48,19 +48,19 @@ Add `-ReducedBossHealth` to give campaign bosses **one fifth of their normal War
 | CEL 240 | 21,010 | 4,202 |
 | ALLMIND (SOL 644) | 58,255 | 11,651 |
 
-The switch loads three layers. The [boss and elite encounters](patches/reduced-boss-health/bosses.csv) and [scripted objectives](patches/reduced-boss-health/scripted.csv) scale 35 mission `NpcParam.hp` values by 0.2, rounded to the nearest whole point. This includes alternate fights and ALLMIND's two SEA SPIDERs. The STRIDER eye starts from Furo's doubled HP.
+Layer 92 scales 35 mission `NpcParam.hp` values by 0.2 for [boss and elite encounters](patches/92-reduced-boss-health-bosses.csv) and [scripted objectives](patches/92-reduced-boss-health-scripted.csv), rounding to the nearest whole point. This includes alternate fights and ALLMIND's two SEA SPIDERs. The STRIDER eye starts from Furo's doubled HP.
 
-The [AC layer](patches/reduced-boss-health/ac-bosses.csv) assigns permanent effect 9981 to the empty `NpcParam.spEffectID5` slot on 38 mission AC rows. Its `SpEffectParam.maxHpRate` is set to 0.2 so the reduction applies to both assembled AP and explicit AP overrides. This leaves player parts, Arena loadouts and separate ally rows unchanged.
+The [AC layer](patches/92-reduced-boss-health-acs.csv) assigns permanent effect 9981 to the empty `NpcParam.spEffectID5` slot on 38 mission AC rows. Its `SpEffectParam.maxHpRate` is set to 0.2 so the reduction applies to both assembled AP and explicit AP overrides. This leaves player parts, Arena loadouts and separate ally rows unchanged.
 
 In **Attack the Dam Complex**, Iguazu and Volta keep normal maximum AP while friendly. If you accept the RLF offer, mission event 2201 applies hostile marker 2020018 to the pair. The AC layer sets that marker's `maxHpRate` to 0.2, leaving their permanent effects and the friendly marker unchanged.
 
-The STRIDER eye row is shared with the escort mission. The boss health option leaves shields, repair kits and scripted phase transitions unchanged. Build tests verify regulation data.
+The STRIDER eye row is shared with the escort mission. The health reduction leaves shields, repair kits and scripted phase transitions unchanged. Build tests verify regulation data.
 
 ### Chromatic aberration and vignette
 
 Warped Coral removes color fringing and darkening at the edges of the screen. Bloom, fog and lighting keep their original settings. The [Mod Engine profile](WarpedCoral.me3) loads the graphics overrides alongside the gameplay changes.
 
-Run `.\build.ps1 -Test` with the installed PC game to rebuild both. The [graphics builder](src/Graphics.cs) reads `Data0.bhd` and `Data0.bdt` with the game's `oo2core_8_win64.dll`. It checks [284 stock files](layouts/drawparam.csv) and writes only the 222 that need changes to `artifacts/mod/param/drawparam`. A standalone `regulation.bin` without the archives rebuilds only gameplay and leaves any existing graphics files untouched.
+Run `.\build.ps1` with the installed PC game to rebuild both. The [graphics builder](src/Graphics.cs) reads `Data0.bhd` and `Data0.bdt` with the game's `oo2core_8_win64.dll`. It checks [284 stock files](layouts/drawparam.csv) and writes only the 222 that need changes to `artifacts/mod/param/drawparam`. A standalone `regulation.bin` without the archives rebuilds only gameplay and leaves any existing graphics files untouched.
 
 Across those 222 files, the builder turns off 744 chromatic aberration switches and sets 586 vignette power values to zero. This covers 59 files absent from Raw Graphics 1.0.1 and one additional switch in `m22_00_0000`.
 
@@ -176,7 +176,7 @@ The comparison uses vanilla 1.07.2 as the common starting point. The intermediat
 | Both arrived at the same value | 2 | Keep the P03MLT-06 firing interval at 4 s on both sides. |
 | Both changed it differently | 64 | Recalculate 48 fields and retain Furo’s other 16 values. All 64 conflicts arose in 1.09.1. |
 
-The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the default build retains all 55,911 current rows. It edits 7,619 distinct fields in 3,340 rows across 20 tables. Layer 80 restores 30 of those fields to vanilla.
+The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the default build retains all 55,911 current rows and adds six repair kit copies. It edits 7,886 distinct fields in 3,471 rows across 23 tables. Layer 80 restores 30 of those fields to vanilla.
 
 ### Where Warped Coral reapplies Furo’s scaling
 
@@ -301,11 +301,11 @@ The four launchers have eight magazine entries in `EquipParamWeapon` and six cha
 
 ## Patches
 
-The builder reads CSV files directly under `patches/`. [layers.json](patches/layers.json) lists the required files for each optional layer. Each key names a subfolder and a .NET CLI switch. Pass `--first-person`, `--increased-ammo`, `--infinite-repair-kits` and `--reduced-boss-health` after the input path in any order.
+The builder reads CSV files directly under [patches/](patches/). All layers apply by default except `99-first-person.csv`. Enable it with `-FirstPerson` in PowerShell or `--first-person` after the input path in the .NET CLI.
 
 ### Copying rows
 
-Use a file ending in `.copies.csv` to duplicate complete rows within a table. Put it directly under `patches/` for every build, or list it in an optional layer alongside its field edits. For example, the repair kit layer preserves the original default kit for NPCs with this entry.
+Use a file ending in `.copies.csv` to duplicate complete rows within a table. Give it the same numbered prefix as its field edits. For example, the repair kit layer preserves the original default kit for NPCs with this entry.
 
 ```csv
 Table,SourceId,Occurrence,NewId,Label
@@ -318,7 +318,7 @@ Target the new ID at occurrence 1 in an ordinary field edit. Its initial `Expect
 
 ### Editing fields
 
-Field edits run in ordinal filename order. Use zero-padded prefixes for the numbered layers. The optional layers sort after them. For example, this optional layer brings both normal lock entries down to 1,200.
+Field edits run in ordinal filename order. Use zero-padded prefixes for the numbered layers. For example, this custom layer brings both normal lock entries down to 1,200.
 
 ```csv
 Table,Id,Occurrence,Field,Expect,Operation,Value,Label
@@ -326,7 +326,7 @@ TentativePlayerParam,0,1,normalLock_MaxDist,1500,set,1200,Normal lock
 TentativePlayerParam,1,1,normalLock_MaxDist,1500,set,1200,Normal lock
 ```
 
-- Find row IDs and examples in the [patch files](patches/). [The field catalog](layouts/10910042.csv) lists supported numeric fields across 24 tables, including the optional model fade, repair kit and maximum HP settings. Use the exact spellings, including `initVellocity`.
+- Find row IDs and examples in the [patch files](patches/). [The field catalog](layouts/10910042.csv) lists supported numeric fields across 24 tables, including model fade, repair kit and maximum HP settings. Use the exact spellings, including `initVellocity`.
 - `Occurrence` starts at 1. Some row IDs occur more than once. For example, the ALLMIND projectile edit at `Bullet_Npc` ID 42010701 targets occurrence 2.
 - `Expect` is the value immediately before this layer. A mismatch stops the build. A field can appear once per file. Later files may override it explicitly.
 - `set` assigns a value. `scale` multiplies the current value. `scale-vanilla` multiplies the clean input value, even after earlier layers. Use decimal points. Integer assignments must be whole numbers within the field range.

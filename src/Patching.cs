@@ -13,7 +13,7 @@ internal sealed class Patching
 
     public static Patching Build(byte[] binder, string layout, IEnumerable<string> files)
     {
-        var paths = files.OrderBy(Path.GetFileName, StringComparer.Ordinal).ThenBy(p => p, StringComparer.Ordinal).ToArray();
+        var paths = files.OrderBy(Path.GetFileName, StringComparer.Ordinal).ToArray();
         static bool IsCopy(string path) => path.EndsWith(".copies.csv", StringComparison.OrdinalIgnoreCase);
 
         // Resolve all sources against clean input, before any field edits or other copies.

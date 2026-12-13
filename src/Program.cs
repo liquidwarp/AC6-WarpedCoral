@@ -1,17 +1,12 @@
 using System.Globalization;
 using System.Security.Cryptography;
-using System.Text.Json;
 
 CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
 try
 {
-    var layers = JsonSerializer.Deserialize<Dictionary<string, string[]>>(File.ReadAllText("patches/layers.json"))
-        ?? throw new InvalidDataException("Invalid patches/layers.json.");
-    var options = args.Skip(1).ToHashSet(StringComparer.Ordinal);
-    if (args.Length == 0 || options.Count != args.Length - 1 || !options.IsSubsetOf(layers.Keys.Select(k => "--" + k)))
+    if (args is not ([_] or [_, "--first-person"]))
     {
-        string flags = string.Join(" ", layers.Keys.Select(name => $"[--{name}]"));
-        Console.Error.WriteLine($"Usage from repository root: dotnet run --project src -- <game folder or regulation.bin> {flags}");
+        Console.Error.WriteLine("Usage from repository root: dotnet run --project src -- <game folder or regulation.bin> [--first-person]");
         return 2;
     }
 
@@ -23,18 +18,12 @@ try
 
     var (header, binder) = Regulation.Read(input, requireVanilla: true);
     var files = Directory.GetFiles("patches", "*.csv").ToList();
+    string firstPerson = Path.Combine("patches", "99-first-person.csv");
+    if (args.Length == 1)
+        files.RemoveAll(path => path.Equals(firstPerson, StringComparison.OrdinalIgnoreCase));
+    else if (!File.Exists(firstPerson))
+        throw new FileNotFoundException($"Missing layer file {firstPerson}.");
     if (files.Count == 0) throw new InvalidDataException("No CSV files in patches.");
-    foreach (var (name, filenames) in layers)
-    {
-        if (!options.Contains("--" + name)) continue;
-        if (filenames is not { Length: > 0 }) throw new InvalidDataException($"No files for layer {name}.");
-        foreach (var filename in filenames)
-        {
-            string path = Path.Combine("patches", name, filename);
-            if (!File.Exists(path)) throw new FileNotFoundException($"Missing layer file {path}.");
-            files.Add(path);
-        }
-    }
     var patcher = Patching.Build(binder, $"layouts/{Regulation.Version}.csv", files);
 
     string mod = Directory.CreateDirectory(Path.GetDirectoryName(output)!).FullName;

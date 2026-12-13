@@ -4,13 +4,12 @@ $ErrorActionPreference = 'Stop'
 $PSNativeCommandUseErrorActionPreference = $false
 
 $root = Split-Path -Parent $PSScriptRoot
-$parent = (Resolve-Path -LiteralPath (Join-Path $root 'artifacts')).Path
+$parent = [IO.Directory]::CreateDirectory((Join-Path $root 'artifacts')).FullName
 $folder = 'test-' + [guid]::NewGuid().ToString('N')
 $dir = Join-Path $parent $folder
 $null = New-Item -ItemType Directory -Path $dir
 $null = New-Item -ItemType Directory -Path "$dir/patches"
 Copy-Item -LiteralPath "$root/layouts" -Destination $dir -Recurse
-Copy-Item -LiteralPath "$root/patches/layers.json" -Destination "$dir/patches"
 Get-ChildItem -Path "$root/patches/10-furo-*.csv","$root/patches/20-update-furo-1.09.1.csv" |
     Copy-Item -Destination "$dir/patches"
 
@@ -76,98 +75,16 @@ try {
     Invoke-CheckedBuild 'stock.bin' $beforeQuickBoost
 
     Copy-Item -LiteralPath "$root/patches/80-vanilla-quick-boost.csv" -Destination 'patches'
-    # Reference builds omit only the 30 QB start/end speed edits from Furo's CSV
-    # and skip layer 80. Every combination below must match its reference byte for byte.
+    # Reference omits the 30 QB start/end speed edits from Furo's CSV and skips layer 80.
     $digest = 'A13F488F3E64FE28DFB44D67422F894E8B04783977483A72E5D5414DDE28FA57'
-    Invoke-CheckedBuild $GamePath $digest -CheckGraphics:$hasGraphics
+    Invoke-CheckedBuild 'stock.bin' $digest
     Write-Output 'PASS  All 15 boosters use vanilla quick boost speeds with other settings preserved.'
-    $previous = (Get-FileHash -LiteralPath $outFile).Hash
-    Invoke-CheckedBuild 'stock.bin' 'first-person.csv' -Options '--first-person' -ShouldFail
-    Invoke-CheckedBuild 'stock.bin' 'Usage' -Options '--first-persn' -ShouldFail
-    if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid camera build replaced output.' }
-    Copy-Item -LiteralPath "$root/patches/first-person" -Destination 'patches' -Recurse
-    # Derived from the previous first-person baselines by changing only
-    # camFovY (LockCamParam offset 20) from 72 to 63 in all 98 rows.
-    $firstPerson = '8B52E997A83983380FA283873EA08EC24A61E1A716041362154B96002C34B4F9'
-    Invoke-CheckedBuild 'stock.bin' $firstPerson -Options '--first-person'
-    Write-Output 'PASS  First person uses 2 m camera distance, 63 degrees vertical FoV and 12 m target offsets.'
-
-    $previous = (Get-FileHash -LiteralPath $outFile).Hash
-    $reduced = '--reduced-boss-health'
-    Invoke-CheckedBuild 'stock.bin' 'ac-bosses.csv' -Options $reduced -ShouldFail
-    Invoke-CheckedBuild 'stock.bin' 'Usage' -Options @($reduced, $reduced) -ShouldFail
-    Invoke-CheckedBuild 'stock.bin' 'Usage' -Options @($reduced, '--first-persn') -ShouldFail
-    if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid boss build replaced output.' }
-    Copy-Item -LiteralPath "$root/patches/reduced-boss-health" -Destination 'patches' -Recurse
-    # Independently applied to each known camera baseline at raw row offsets.
-    # Divide 35 HP values by five and assign effect 9981 to 38 ACs. Set maxHpRate to 0.2
-    # on 9981 and hostile marker 2020018, leaving NPCs 11401040 and 11501010 unchanged.
-    $bossDigest = 'E2041851775F51C1CE98BD44CD91B2155BBE4DFCC7D9A2917096D97F8812FF8A'
-    $combinedDigest = '0C72BCB37713C895D6971E2BB44DEF52D5841A515E41F7DD6E62FAC74EC721D3'
-    Invoke-CheckedBuild 'stock.bin' $bossDigest -Options $reduced
-    Invoke-CheckedBuild 'stock.bin' $combinedDigest -Options @('--first-person', $reduced)
-    Invoke-CheckedBuild 'stock.bin' $combinedDigest -Options @($reduced, '--first-person')
-    Invoke-CheckedBuild 'stock.bin' $firstPerson -Options '--first-person'
-    Write-Output 'PASS  Reduced boss health works independently with both cameras and either flag order.'
-
-    $previous = (Get-FileHash -LiteralPath $outFile).Hash
-    $kits = '--infinite-repair-kits'
-    Invoke-CheckedBuild 'stock.bin' 'infinite-repair-kits.csv' -Options $kits -ShouldFail
-    $kitFolder = 'patches/infinite-repair-kits'
-    $null = New-Item -ItemType Directory -Path $kitFolder
-    Copy-Item -LiteralPath "$root/$kitFolder/infinite-repair-kits.csv" -Destination $kitFolder
-    Invoke-CheckedBuild 'stock.bin' 'infinite-repair-kits.copies.csv' -Options $kits -ShouldFail
-    Invoke-CheckedBuild 'stock.bin' 'Usage' -Options @($kits, $kits) -ShouldFail
-    if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid repair kit build replaced output.' }
-    Copy-Item -LiteralPath "$root/$kitFolder/infinite-repair-kits.copies.csv" -Destination $kitFolder
-    # Verified against each baseline. Kits 95-99 match stock 90-94 byte for byte.
-    # Only 42 NPC and nine player item IDs change in CharaInitParam, never counts.
-    $kitsDigest = '803C3A837CCAB74834640FD6B31089F4A3FC99D0DF403AB6CC3750D55FECC6FD'
-    $kitsFirstPerson = 'CE9A042F32016FD26157A1061FCBAD5B98D2E06A8C790D35DF44D68813782A93'
-    $kitsReduced = '971BDA67362FC60B4ADF459797C7100EFC8BB52E354C192AAF46034EF153E50D'
-    $kitsCombined = '90269EE2F20B71E06306AD53A900A4B6232D9FBDD63DBF73C1215FEDA80CC6A2'
-    Invoke-CheckedBuild 'stock.bin' $kitsDigest -Options $kits
-    Invoke-CheckedBuild 'stock.bin' $kitsFirstPerson -Options @($kits, '--first-person')
-    Invoke-CheckedBuild 'stock.bin' $kitsReduced -Options @($reduced, $kits)
-    Invoke-CheckedBuild 'stock.bin' $kitsCombined -Options @('--first-person', $kits, $reduced)
-    Write-Output 'PASS  Player kits are reusable and NPCs retain consumable kits with both cameras and boss settings.'
-
-    $previous = (Get-FileHash -LiteralPath $outFile).Hash
-    $ammo = '--increased-ammo'
-    Invoke-CheckedBuild 'stock.bin' 'increased-ammo.csv' -Options $ammo -ShouldFail
-    Invoke-CheckedBuild 'stock.bin' 'Usage' -Options @($ammo, $ammo) -ShouldFail
-    if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid ammo build replaced output.' }
-    Copy-Item -LiteralPath "$root/patches/increased-ammo" -Destination 'patches' -Recurse
-    # Independently quadruple each positive total at EquipParamWeapon offset 680 on the
-    # eight baselines above. All 177 arm/back rows exclude NPC variants and expansions.
-    Invoke-CheckedBuild 'stock.bin' 'ACE528765FE30E7CB1689C222F2F1C1F2AD9E574C98BF8D92E85382EFDB0D7F1' -Options $ammo
-    Invoke-CheckedBuild 'stock.bin' '6E512FF238E6CAB0D8C5457FEF5ABC270E6A169705C71299C4276232521AF735' -Options @($ammo, '--first-person')
-    Invoke-CheckedBuild 'stock.bin' 'B8545BDEF3A854FBAA10165D22EEE16259134FFCEF6DFD467A1301E3B6240C4A' -Options @($reduced, $ammo)
-    Invoke-CheckedBuild 'stock.bin' '6B6BAE02A975E10A71234AE7CBFE8055A4280680757D14135E39C54E5DF8C3B4' -Options @('--first-person', $reduced, $ammo)
-    Invoke-CheckedBuild 'stock.bin' '7067054D46DADE76EA737430C1F042A10AD37ABEB20B9D1EB4C86660A18A0DC9' -Options @($ammo, $kits)
-    Invoke-CheckedBuild 'stock.bin' '8F46EBC905D4EDE77BF927D1B9BFD90A82FC7C193C953A03FD3966C8E35FF77C' -Options @($kits, $ammo, '--first-person')
-    Invoke-CheckedBuild 'stock.bin' 'CA31C6F033B7D9015E263B2ACAEF723304D1409F325E577FF87F21EDD87DA9C5' -Options @($ammo, $kits, $reduced)
-    Invoke-CheckedBuild 'stock.bin' 'F45DC9DF9AF1449973EAF223B7FEA5BB791EC947A52F3ECB657E908E37488785' -Options @('--first-person', $ammo, $kits, $reduced)
-    Write-Output 'PASS  Increased ammo quadruples only player weapon totals across all layer combinations.'
-    Invoke-CheckedBuild $GamePath $digest -CheckGraphics:$hasGraphics
-    Write-Output 'PASS  Default build reproduced before and after all options.'
-    if ($hasGraphics) {
-        Write-Output 'PASS  Both builds match all 222 decoded CA and vignette overrides.'
-        $layout = 'layouts/drawparam.csv'
-        $original = Get-Content -LiteralPath $layout -Raw
-        $previous = (Get-FileHash -LiteralPath $outFile).Hash
-        Set-Content -LiteralPath $layout -Value ($original.Replace('default.gparam.dcx,65453,', 'default.gparam.dcx,65453,0'))
-        Invoke-CheckedBuild $GamePath 'default.gparam.dcx differs from vanilla' -ShouldFail
-        if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Graphics failure replaced regulation.' }
-        Set-Content -LiteralPath $layout -Value $original -NoNewline
-        Write-Output 'PASS  A mismatched graphics input stops publication.'
-    }
 
     $header = 'Table,Id,Occurrence,Field,Expect,Operation,Value,Label'
-    $custom = 'patches/90-test.csv'
+    $custom = 'patches/81-test.csv'
     $lock = 'TentativePlayerParam,0,1,normalLock_MaxDist,1500,scale,0.8,test'
     Set-Content -LiteralPath $custom -Value @($header, $lock)
-    Set-Content -LiteralPath 'patches/91-test.csv' -Value @(
+    Set-Content -LiteralPath 'patches/82-test.csv' -Value @(
         $header,
         'TentativePlayerParam,0,1,normalLock_MaxDist,1200,set,1500,"test, restored"'
     )
@@ -176,13 +93,13 @@ try {
 
     # Both source rows are edited by earlier numbered files. Copies must start from stock.
     $copyHeader = 'Table,SourceId,Occurrence,NewId,Label'
-    $copies = 'patches/99-test.copies.csv'
+    $copies = 'patches/84-test.copies.csv'
     $source = 'Bullet_Npc,42010701,2,2000000000,Second occurrence'
     Set-Content -LiteralPath $copies -Value @(
         $copyHeader, $source,
         'TentativePlayerParam,1,1,2000000000,Same ID in a different table'
     )
-    Set-Content -LiteralPath 'patches/92-copy-edits.csv' -Value @(
+    Set-Content -LiteralPath 'patches/83-copy-edits.csv' -Value @(
         $header,
         'Bullet_Npc,2000000000,1,life,1,set,2,Edit only the new row',
         'TentativePlayerParam,2000000000,1,normalLock_MaxDist,450,scale-vanilla,2,Stock baseline'
@@ -204,9 +121,45 @@ try {
         Invoke-CheckedBuild 'stock.bin' $case.Message -ShouldFail
     }
     if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid copy replaced output.' }
-    Remove-Item -LiteralPath $copies, $badCopy, 'patches/92-copy-edits.csv'
+    Remove-Item -LiteralPath $copies, $badCopy, 'patches/83-copy-edits.csv'
     Invoke-CheckedBuild 'stock.bin' $digest
     Write-Output 'PASS  Invalid copies rejected and removing copy layers restores the baseline.'
+
+    Remove-Item -LiteralPath $custom, 'patches/82-test.csv'
+    $previous = (Get-FileHash -LiteralPath $outFile).Hash
+    foreach ($option in '--increased-ammo', '--infinite-repair-kits', '--reduced-boss-health', '--first-persn') {
+        Invoke-CheckedBuild 'stock.bin' 'Usage' -Options $option -ShouldFail
+    }
+    Invoke-CheckedBuild 'stock.bin' 'Usage' -Options @('--first-person', '--first-person') -ShouldFail
+    Invoke-CheckedBuild 'stock.bin' '99-first-person.csv' -Options '--first-person' -ShouldFail
+    if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid build replaced output.' }
+    Write-Output 'PASS  Invalid options and missing first-person layer rejected. Previous output preserved.'
+
+    Copy-Item -LiteralPath "$root/patches/90-increased-ammo.csv" -Destination 'patches'
+    Invoke-CheckedBuild 'stock.bin' 'ACE528765FE30E7CB1689C222F2F1C1F2AD9E574C98BF8D92E85382EFDB0D7F1'
+    Copy-Item -Path "$root/patches/91-infinite-repair-kits*.csv" -Destination 'patches'
+    Invoke-CheckedBuild 'stock.bin' '7067054D46DADE76EA737430C1F042A10AD37ABEB20B9D1EB4C86660A18A0DC9'
+    Copy-Item -Path "$root/patches/92-reduced-boss-health-*.csv" -Destination 'patches'
+
+    # Reference builds with increased ammo, reusable player kits and reduced boss health enabled.
+    $thirdPerson = 'CA31C6F033B7D9015E263B2ACAEF723304D1409F325E577FF87F21EDD87DA9C5'
+    $firstPerson = 'F45DC9DF9AF1449973EAF223B7FEA5BB791EC947A52F3ECB657E908E37488785'
+    Invoke-CheckedBuild 'stock.bin' $thirdPerson
+    Copy-Item -LiteralPath "$root/patches/99-first-person.csv" -Destination 'patches'
+    Invoke-CheckedBuild $GamePath $firstPerson -Options '--first-person' -CheckGraphics:$hasGraphics
+    Invoke-CheckedBuild $GamePath $thirdPerson -CheckGraphics:$hasGraphics
+    Write-Output 'PASS  Both cameras include increased ammo, reusable player kits and reduced boss health.'
+    if ($hasGraphics) {
+        Write-Output 'PASS  Both builds match all 222 decoded CA and vignette overrides.'
+        $layout = 'layouts/drawparam.csv'
+        $original = Get-Content -LiteralPath $layout -Raw
+        $previous = (Get-FileHash -LiteralPath $outFile).Hash
+        Set-Content -LiteralPath $layout -Value ($original.Replace('default.gparam.dcx,65453,', 'default.gparam.dcx,65453,0'))
+        Invoke-CheckedBuild $GamePath 'default.gparam.dcx differs from vanilla' -ShouldFail
+        if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Graphics failure replaced regulation.' }
+        Set-Content -LiteralPath $layout -Value $original -NoNewline
+        Write-Output 'PASS  A mismatched graphics input stops publication.'
+    }
 
     $previous = (Get-FileHash -LiteralPath $outFile).Hash
     $cases = @(
