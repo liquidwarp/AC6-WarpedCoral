@@ -86,11 +86,11 @@ try {
     Invoke-CheckedBuild 'stock.bin' 'Usage' -Options '--first-persn' -ShouldFail
     if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid camera build replaced output.' }
     Copy-Item -LiteralPath "$root/patches/first-person" -Destination 'patches' -Recurse
-    # Derived from the previous first-person baselines by setting only LockCamParam
-    # offset 20 to 72 and offsets 12, 308 and 312 to 12 in all 98 rows.
-    $firstPerson = 'B12ADF8B8C9B120ED61D6CF28BC7066662E97A3C50C70325496A38B500363E59'
+    # Derived from the previous first-person baselines by changing only
+    # camFovY (LockCamParam offset 20) from 72 to 63 in all 98 rows.
+    $firstPerson = '8B52E997A83983380FA283873EA08EC24A61E1A716041362154B96002C34B4F9'
     Invoke-CheckedBuild 'stock.bin' $firstPerson -Options '--first-person'
-    Write-Output 'PASS  First person uses 72 degrees vertical FoV and 12 m target offsets with model settings preserved.'
+    Write-Output 'PASS  First person uses 2 m camera distance, 63 degrees vertical FoV and 12 m target offsets.'
 
     $previous = (Get-FileHash -LiteralPath $outFile).Hash
     $reduced = '--reduced-boss-health'
@@ -103,7 +103,7 @@ try {
     # Divide 35 HP values by five and assign effect 9981 to 38 ACs. Set maxHpRate to 0.2
     # on 9981 and hostile marker 2020018, leaving NPCs 11401040 and 11501010 unchanged.
     $bossDigest = 'E2041851775F51C1CE98BD44CD91B2155BBE4DFCC7D9A2917096D97F8812FF8A'
-    $combinedDigest = '6DE983A820EDE1C2F711B6A4BD2394809D70565376635A2501447D4A6DF0236E'
+    $combinedDigest = '0C72BCB37713C895D6971E2BB44DEF52D5841A515E41F7DD6E62FAC74EC721D3'
     Invoke-CheckedBuild 'stock.bin' $bossDigest -Options $reduced
     Invoke-CheckedBuild 'stock.bin' $combinedDigest -Options @('--first-person', $reduced)
     Invoke-CheckedBuild 'stock.bin' $combinedDigest -Options @($reduced, '--first-person')
@@ -123,9 +123,9 @@ try {
     # Verified against each baseline. Kits 95-99 match stock 90-94 byte for byte.
     # Only 42 NPC and nine player item IDs change in CharaInitParam, never counts.
     $kitsDigest = '803C3A837CCAB74834640FD6B31089F4A3FC99D0DF403AB6CC3750D55FECC6FD'
-    $kitsFirstPerson = '02661A9D5A91BA0FE2F30B072F12AF11F146D0FB0AA1D9126D46927C1FFB81D5'
+    $kitsFirstPerson = 'CE9A042F32016FD26157A1061FCBAD5B98D2E06A8C790D35DF44D68813782A93'
     $kitsReduced = '971BDA67362FC60B4ADF459797C7100EFC8BB52E354C192AAF46034EF153E50D'
-    $kitsCombined = 'C2DD7985101ADAB03BC7B12E8BBC8CAB22B4A262484C01DEB2517A5F86C1F226'
+    $kitsCombined = '90269EE2F20B71E06306AD53A900A4B6232D9FBDD63DBF73C1215FEDA80CC6A2'
     Invoke-CheckedBuild 'stock.bin' $kitsDigest -Options $kits
     Invoke-CheckedBuild 'stock.bin' $kitsFirstPerson -Options @($kits, '--first-person')
     Invoke-CheckedBuild 'stock.bin' $kitsReduced -Options @($reduced, $kits)
@@ -141,13 +141,13 @@ try {
     # Independently quadruple each positive total at EquipParamWeapon offset 680 on the
     # eight baselines above. All 177 arm/back rows exclude NPC variants and expansions.
     Invoke-CheckedBuild 'stock.bin' 'ACE528765FE30E7CB1689C222F2F1C1F2AD9E574C98BF8D92E85382EFDB0D7F1' -Options $ammo
-    Invoke-CheckedBuild 'stock.bin' '65BE9143F714AB4DE75F1188C83A8744ED9638BDD0D400439ED615DDE24CC332' -Options @($ammo, '--first-person')
+    Invoke-CheckedBuild 'stock.bin' '6E512FF238E6CAB0D8C5457FEF5ABC270E6A169705C71299C4276232521AF735' -Options @($ammo, '--first-person')
     Invoke-CheckedBuild 'stock.bin' 'B8545BDEF3A854FBAA10165D22EEE16259134FFCEF6DFD467A1301E3B6240C4A' -Options @($reduced, $ammo)
-    Invoke-CheckedBuild 'stock.bin' '64F356083993349BD1A1A7D5A2EB813502EDACCC3F81AD779AA21902DD9D7B27' -Options @('--first-person', $reduced, $ammo)
+    Invoke-CheckedBuild 'stock.bin' '6B6BAE02A975E10A71234AE7CBFE8055A4280680757D14135E39C54E5DF8C3B4' -Options @('--first-person', $reduced, $ammo)
     Invoke-CheckedBuild 'stock.bin' '7067054D46DADE76EA737430C1F042A10AD37ABEB20B9D1EB4C86660A18A0DC9' -Options @($ammo, $kits)
-    Invoke-CheckedBuild 'stock.bin' '78B5B7F0E08ACA7C6B83803D4D2D138D22AFC19ED4A13881D12CFC1DDFEB342E' -Options @($kits, $ammo, '--first-person')
+    Invoke-CheckedBuild 'stock.bin' '8F46EBC905D4EDE77BF927D1B9BFD90A82FC7C193C953A03FD3966C8E35FF77C' -Options @($kits, $ammo, '--first-person')
     Invoke-CheckedBuild 'stock.bin' 'CA31C6F033B7D9015E263B2ACAEF723304D1409F325E577FF87F21EDD87DA9C5' -Options @($ammo, $kits, $reduced)
-    Invoke-CheckedBuild 'stock.bin' '503F54050C1207C921EA35160C0440F323F16DB0F98402D5D0D69DD001F96A71' -Options @('--first-person', $ammo, $kits, $reduced)
+    Invoke-CheckedBuild 'stock.bin' 'F45DC9DF9AF1449973EAF223B7FEA5BB791EC947A52F3ECB657E908E37488785' -Options @('--first-person', $ammo, $kits, $reduced)
     Write-Output 'PASS  Increased ammo quadruples only player weapon totals across all layer combinations.'
     Invoke-CheckedBuild $GamePath $digest -CheckGraphics:$hasGraphics
     Write-Output 'PASS  Default build reproduced before and after all options.'
