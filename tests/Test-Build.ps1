@@ -40,7 +40,14 @@ try {
     Copy-Item -LiteralPath "$root/patches/50-struggle-movement.csv" -Destination 'patches'
     # Independently derived by copying the 263 changed MovementAcTypeParam values
     # from Struggle Inc. 1.0 FULL into the pre-movement baseline.
-    $digest = 'E43AF915C635E55B0B45A4570BCBA24267604EBF52EF7018B0F027D3505A1CB8'
+    $beforeNext = 'E43AF915C635E55B0B45A4570BCBA24267604EBF52EF7018B0F027D3505A1CB8'
+    Invoke-CheckedBuild $GamePath $beforeNext
+    Write-Output 'PASS  Struggle movement matches the pre-NEXT baseline.'
+
+    Copy-Item -LiteralPath "$root/patches/60-next-movement.csv" -Destination 'patches'
+    # Independently verified against the previous binder with NEXT's 82 selected
+    # changes scaled from its 1.06.1 baseline to our 1.09.1 values.
+    $digest = '6AF252A025A7E7322DF3A4A1F6B02F362A627C92FAC08FDF82DEEB41A938BBC0'
     Invoke-CheckedBuild $GamePath $digest
     Invoke-CheckedBuild $GamePath $digest
     Write-Output 'PASS  Default layers reproduce the audited decoded binder twice.'

@@ -13,7 +13,7 @@ try {
 
     $builder = Join-Path $PSScriptRoot 'src/bin/Release/net10.0/WarpedCoral.dll'
     dotnet $builder $inputPath
-    if ($LASTEXITCODE) { throw 'Regulation build failed.' }
+    if ($LASTEXITCODE) { throw 'Warped Coral build failed.' }
 
     if ($Test) {
         & "$PSScriptRoot/tests/Test-Build.ps1" -Builder $builder -GamePath $inputPath

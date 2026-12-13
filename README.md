@@ -2,14 +2,13 @@
 
 A local, offline balance mod for **Armored Core VI on PC, regulation 1.09.1**.
 
-It carries [FuroCindras’s AC Rebalance 1.17](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/49) forward from 1.07.2, and makes extra changes on top.
+Warped Coral brings [FuroCindras’s AC Rebalance 1.17](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/49) forward from 1.07.2. It widens the camera view, uses Struggle Inc.’s momentum and landing physics, and includes [selected NEXT Movement Regulation changes](#energy-recovery-quick-boosts-and-flight) by default. Quick boosts are available sooner, climbing costs less EN and generators start recharging sooner.
 
 ## Changes
 
 ### Camera
 
 [Layer 40](patches/40-camera.csv) widens vertical FoV (`camFovY`) from **45° to 63°** and moves the camera **7 metres closer** by reducing each `camDistTarget` from 24–27 m to 17–20 m. It changes eight standard `LockCamParam` rows and leaves the other 90 untouched.
-
 
 ### Momentum, braking and landings
 
@@ -32,6 +31,22 @@ It carries [FuroCindras’s AC Rebalance 1.17](https://www.nexusmods.com/armored
 | Speed threshold for maximum stiffness | 350 or 500 | 1,000 |
 
 Values vary by profile. The 4-second setting is the upper limit for hard landings.
+
+### Energy recovery, quick boosts and flight
+
+[Layer 60](patches/60-next-movement.csv) adapts 82 settings from NEXT Movement Regulation 1.4.9. The standard build and [WarpedCoral.me3](WarpedCoral.me3) include it automatically. Warped Coral keeps its boost speeds, thrust durations, energy cost per quick boost and landing physics.
+
+| Setting | Before layer 60 | Warped Coral |
+|---|---:|---:|
+| ALULA quick boost cooldown | 0.35 s | 0.21 s |
+| ALULA sustained climb | 700 EN/s | 350 EN/s |
+| ALULA aerial jump input | 700 EN/s | 595 EN/s |
+| SAN-TAI recharge delay | 0.98 s | 0.49 s |
+| SAN-TAI recharge delay after depletion | 1.9 s | 1.14 s |
+
+- **Boosters.** Across 16 entries, quick boost cooldown drops by 40%, sustained climb cost by 50% and aerial jump input cost by 15%. The percentages apply to current 1.09.1 values. For example, ALULA’s climb cost falls from 700 to 350 EN/s. NEXT used the older 760 EN/s base and reached 380 EN/s.
+- **Generators.** All 16 affected entries halve their normal recharge delay. After depletion, the delay drops by 40% except for standard JOSO (2 → 1.5 s) and YABA (1.8 → 1.2 s).
+- **EN recovery rates.** In `ENAutoRecoveryControlParam` row 0, rates 003 and 005 rise from 10% and 5% respectively to 22% each.
 
 ### Furo’s AC Rebalance 1.17
 
@@ -82,7 +97,7 @@ Stability rises on 58 frame entries and falls on eight. MELANDER legs go from 84
 - **Boosters.** Furo edits 23 booster entries. On ALULA/21E, the ground boost end speed rises from 400 to 600, quick boost from 368 to 736 and assault boost from 545 to 787.5. Actual speed depends on the assembled AC.
 - **Tanks and tetrapods.** BORNEMISSZA ground dash speed rises from 362 to 464 and VE-42B from 316 to 384. FORTALEZA gains speed from 430 to 575 but loses acceleration from 310 to 186. LAMMERGEIER hover speed rises from 380 to 500 and acceleration from 350 to 500.
 - **Weight and load.** Furo multiplies 393 of 410 changed equipment weights by five. Arm and leg load limits, booster weight ratings and [20 performance curves](patches/10-furo-CalcCorrectGraph.csv) change alongside those weights. These curves cover movement, attitude recovery, kick damage and quick boost costs. Compare the assembled build against its new limits before judging a part by its raw weight alone.
-- **Generators.** All 24 generator edits in Furo’s layer concern weight. The energy changes to YABA and VP-20D below come from the game update.
+- **Generators.** All 24 generator edits in Furo’s layer concern weight. The game update revised YABA and VP-20D, then [layer 60](#energy-recovery-quick-boosts-and-flight) shortened their recharge delays.
 
 #### Enemy pressure
 
@@ -105,7 +120,7 @@ The comparison uses vanilla 1.07.2 as the common starting point. The intermediat
 | Both arrived at the same value | 2 | Keep the P03MLT-06 firing interval at 4 s on both sides. |
 | Both changed it differently | 64 | Recalculate 48 fields and retain Furo’s other 16 values. All 64 conflicts arose in 1.09.1. |
 
-The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the final build retains all 55,911 current rows. Including the camera and movement layers, it changes 7,465 values in 3,339 rows across 19 tables.
+The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the final build retains all 55,911 current rows. Including the camera, movement and energy layers, it changes 7,547 values in 3,340 rows across 20 tables.
 
 ### Where Warped Coral reapplies Furo’s scaling
 
@@ -189,11 +204,11 @@ For each speed and stability field except ALBA, Warped Coral takes **vanilla 1.0
 
 **FORTALEZA** has different ratios for stability and `computed_f03`. Each retains its own ratio. Ground and air speeds on FLUEGEL and GILLS also occupy separate fields, giving 12 booster edits and six frame edits in total.
 
-### Official changes carried forward unchanged
+### Official changes carried forward before layer 60
 
 **[1.08.1](https://en.bandainamcoent.eu/armored-core/news/armored-core-vi-fires-of-rubicon-patch-notes-1081)** raised BASHO core booster efficiency from 119 to 121, NACHTREIHER/42E AP from 3,360 to 3,460 and VE-42A AP from 5,700 to 5,900. The other 38 fields contain newer data in 36 frame entries and two player settings. Their purpose is unconfirmed, so the build preserves the bytes.
 
-**[1.09.1](https://en.bandainamcoent.eu/armored-core/news/armored-core-vi-fires-of-rubicon-patch-notes-109)** contributes the following changes among its 62 fields that Furo left untouched. Each arrow goes from the old value to the value in both current vanilla and Warped Coral.
+**[1.09.1](https://en.bandainamcoent.eu/armored-core/news/armored-core-vi-fires-of-rubicon-patch-notes-109)** contributes the following changes among its 62 fields that Furo left untouched. Each arrow goes from the old value to the value before layer 60. That layer then halves the YABA and VP-20D recovery delays to 0.39 and 0.605 s, and ALULA upward boost consumption to 350 EN/s.
 
 | System | Retained changes |
 |---|---|
@@ -238,7 +253,7 @@ TentativePlayerParam,0,1,normalLock_MaxDist,1500,set,1200,Normal lock
 TentativePlayerParam,1,1,normalLock_MaxDist,1500,set,1200,Normal lock
 ```
 
-- Find row IDs and examples in the [patch files](patches/). [The field catalog](layouts/10910042.csv) lists supported numeric fields across the 19 edited tables. Use the exact spellings, including `initVellocity`.
+- Find row IDs and examples in the [patch files](patches/). [The field catalog](layouts/10910042.csv) lists supported numeric fields across the 20 edited tables. Use the exact spellings, including `initVellocity`.
 - `Occurrence` starts at 1. Some row IDs occur more than once. For example, the ALLMIND projectile edit at `Bullet_Npc` ID 42010701 targets occurrence 2.
 - `Expect` is the value immediately before this layer. A mismatch stops the build. A field can appear once per file. Later files may override it explicitly.
 - `set` assigns a value. `scale` multiplies the current value. `scale-vanilla` multiplies the clean input value, even after earlier layers. Use decimal points. Integer assignments must be whole numbers within the field range.
@@ -246,6 +261,7 @@ TentativePlayerParam,1,1,normalLock_MaxDist,1500,set,1200,Normal lock
 
 ## Credits and provenance
 
+- [NEXT Movement Regulation 1.4.9](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/34) supplied the 82 changes in layer 60, compared against vanilla 1.06.1 and adapted to 1.09.1.
 - [Struggle Inc. 1.0](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/310) supplied the movement changes in layer 50, compared against vanilla 1.09.1.
 - [FuroCindras, Furo’s AC Rebalance 1.17](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/49?tab=files) supplied the original balance changes. This is an independent local adaptation.
 - [ACVI Regulation Archive](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/103) supplied the historical 1.07.2 and 1.08.1 comparison files. Archived 1.09.1 matched Steam build 21034069.

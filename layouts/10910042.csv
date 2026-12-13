@@ -1689,6 +1689,8 @@ DamageLevelConvThresholdParam,208,1,threshold_07,s32,112,0,0
 DamageLevelConvThresholdParam,208,1,threshold_08,s32,128,0,0
 DamageLevelConvThresholdParam,208,1,threshold_09,s32,144,0,0
 DamageLevelConvThresholdParam,208,1,threshold_10,s32,160,0,0
+ENAutoRecoveryControlParam,160,1,entry003_ENRecoveryRate,u32,24,0,0
+ENAutoRecoveryControlParam,160,1,entry005_ENRecoveryRate,u32,40,0,0
 EquipParamBooster,384,7,disableParam_NT,u8,0,1,0
 EquipParamBooster,384,7,disableParam_Product,u8,0,1,1
 EquipParamBooster,384,7,iconId,u16,4,0,0
