@@ -37,18 +37,18 @@ Values below compare current vanilla with the default build. They are game param
 
 The [first layer](patches/) records every one of the 7,176 field edits measured between vanilla 1.07.2 and Furo 1.17. Original assignments are separated by table. Their `Expect` column checks the **current** vanilla value. The [second layer](patches/20-rebalance-1.09.1.csv) revises 13 of these edits using the current vanilla values. These 13 choices are Warped Coral’s interpretation of Furo’s patterns.
 
-| Target | Vanilla 1.09.1 | Furo 1.17 | Warped Coral |
-|---|---:|---:|---:|
-| ETSUJIN physical stagger bonus | 80 | 28 | 24 |
-| WLT 011 regular projectile attack correction | 355 | 436 | 462 |
-| WLT 011 regular blast attack correction | 25 | 46 | 32 |
-| NACHTREIHER/44E weight | 2,120 | 11,600 | 10,600 |
-| HAL 826 leg weight | 20,190 | 102,950 | 100,950 |
-| EPHEMERA leg weight | 14,560 | 76,000 | 72,800 |
-| FORTALEZA leg weight | 23,650 | 123,250 | 118,250 |
-| SPRING CHICKEN load and matching computed value | 73,360 | 351,800 | 366,800 |
-| LUDLOW weight, both hands | 2,350 | 12,250 | 11,750 |
-| P20MLT-04 weight, both sides | 1,770 | 10,600 | 8,850 |
+| Target | Vanilla 1.07.2 | Vanilla 1.09.1 | Furo 1.17 | Warped Coral |
+|---|---:|---:|---:|---:|
+| ETSUJIN physical stagger bonus | 95 | 80 | 28 | 24 |
+| WLT 011 regular projectile attack correction | 335 | 355 | 436 | 462 |
+| WLT 011 regular blast attack correction | 35 | 25 | 46 | 32 |
+| NACHTREIHER/44E weight | 2,320 | 2,120 | 11,600 | 10,600 |
+| HAL 826 leg weight | 20,590 | 20,190 | 102,950 | 100,950 |
+| EPHEMERA leg weight | 15,200 | 14,560 | 76,000 | 72,800 |
+| FORTALEZA leg weight | 24,650 | 23,650 | 123,250 | 118,250 |
+| SPRING CHICKEN load and matching computed value | 70,360 | 73,360 | 351,800 | 366,800 |
+| LUDLOW weight, both hands | 2,450 | 2,350 | 12,250 | 11,750 |
+| P20MLT-04 weight, both sides | 2,120 | 1,770 | 10,600 | 8,850 |
 
 The scale factors are 0.30 for the ETSUJIN bonus, 1.30 for the two WLT 011 corrections and 5 for eight weights and two load fields. Integer scaling rounds ties to even. The two WLT values therefore round from 461.5 to 462 and 32.5 to 32.
 
