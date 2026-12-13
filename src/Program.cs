@@ -22,7 +22,8 @@ try
     if (files.Length == 0) throw new InvalidDataException("No CSV files in patches.");
     foreach (var path in files) patcher.Apply(path);
 
-    Directory.CreateDirectory(Path.GetDirectoryName(output)!);
+    string mod = Directory.CreateDirectory(Path.GetDirectoryName(output)!).FullName;
+    Graphics.Publish(Path.GetDirectoryName(input)!, Path.Combine(mod, "param", "drawparam"));
     Regulation.Publish(output, header, patcher.Data);
     Console.WriteLine($"Verified {patcher.Operations} operations on {patcher.Targets} distinct fields.");
     Console.WriteLine($"Decoded SHA-256: {Convert.ToHexString(SHA256.HashData(patcher.Data))}");

@@ -10,6 +10,14 @@ Warped Coral brings [FuroCindras’s AC Rebalance 1.17](https://www.nexusmods.co
 
 [Layer 40](patches/40-camera.csv) widens vertical FoV (`camFovY`) from **45° to 63°** and moves the camera **7 metres closer** by reducing each `camDistTarget` from 24–27 m to 17–20 m. It changes eight standard `LockCamParam` rows and leaves the other 90 untouched.
 
+### Chromatic aberration and vignette
+
+Warped Coral removes color fringing and darkening at the edges of the screen. Bloom, fog and lighting keep their original settings. The [Mod Engine profile](WarpedCoral.me3) loads the graphics overrides alongside the gameplay changes.
+
+Run `.\build.ps1 -Test` with the installed PC game to rebuild both. The [graphics builder](src/Graphics.cs) reads `Data0.bhd` and `Data0.bdt` with the game's `oo2core_8_win64.dll`. It checks [284 stock files](layouts/drawparam.csv) and writes only the 222 that need changes to `artifacts/mod/param/drawparam`. A standalone `regulation.bin` without the archives rebuilds only gameplay and leaves any existing graphics files untouched.
+
+Across those 222 files, the builder turns off 744 chromatic aberration switches and sets 586 vignette power values to zero. This covers 59 files absent from Raw Graphics 1.0.1 and one additional switch in `m22_00_0000`.
+
 ### Momentum, braking and landings
 
 [Layer 50](patches/50-struggle-movement.csv) applies all 263 changes from Struggle Inc. 1.0’s `MovementAcTypeParam` across 19 profiles. It preserves Furo’s six tank and tetrapod edits and leaves Warped Coral’s booster speeds and energy costs intact.
@@ -261,6 +269,7 @@ TentativePlayerParam,1,1,normalLock_MaxDist,1500,set,1200,Normal lock
 
 ## Credits and provenance
 
+- [ACVI Raw Graphics 1.0.1](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/121) supplied the reference `CA + Vignette` preset. Smithbox 3.0.0 supplied the AC6 file dictionary and Data0 public key. Neither download is needed to build.
 - [NEXT Movement Regulation 1.4.9](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/34) supplied the 82 changes in layer 60, compared against vanilla 1.06.1 and adapted to 1.09.1.
 - [Struggle Inc. 1.0](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/310) supplied the movement changes in layer 50, compared against vanilla 1.09.1.
 - [FuroCindras, Furo’s AC Rebalance 1.17](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/49?tab=files) supplied the original balance changes. This is an independent local adaptation.

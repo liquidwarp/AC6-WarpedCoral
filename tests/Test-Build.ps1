@@ -13,44 +13,72 @@ Copy-Item -LiteralPath "$root/layouts" -Destination $dir -Recurse
 Get-ChildItem -Path "$root/patches/10-furo-*.csv","$root/patches/20-update-furo-1.09.1.csv" |
     Copy-Item -Destination "$dir/patches"
 
-function Invoke-CheckedBuild([string]$Source, [string]$Expected, [switch]$ShouldFail) {
+function Invoke-CheckedBuild([string]$Source, [string]$Expected, [switch]$ShouldFail, [switch]$CheckGraphics) {
     $result = (& dotnet $Builder $Source 2>&1 | Out-String)
     if (($LASTEXITCODE -ne 0) -ne $ShouldFail.IsPresent -or !$result.Contains($Expected)) {
         throw "Expected '$Expected'. Builder returned $LASTEXITCODE. $result"
+    }
+    if ($CheckGraphics) {
+        # SHA-256 of each UTF-8 filename followed by its decoded GPARAM in layout order.
+        # Derived from Raw Graphics CA + Vignette and the remaining stock fields.
+        $graphics = 'DBB8917BD8CF8BF9DA230AEC48C61A91814A7282713C6114BBD043AA2FD6A2A8'
+        $draw = 'artifacts/mod/param/drawparam'
+        if (!$result.Contains($graphics) -or @(Get-ChildItem $draw -File).Count -ne 222) {
+            throw "Unexpected CA and vignette output. $result"
+        }
     }
 }
 
 Push-Location -LiteralPath $dir
 try {
     $outFile = 'artifacts/mod/regulation.bin'
+    $stock = Get-Item -LiteralPath $GamePath
+    if ($stock.PSIsContainer) {
+        $stock = Get-Item -LiteralPath "$GamePath/regulation.bin","$GamePath/Game/regulation.bin" -ErrorAction SilentlyContinue |
+            Select-Object -First 1
+    }
+    $hasGraphics = Test-Path -LiteralPath "$($stock.DirectoryName)/Data0.bhd"
+    # Exercise standalone regulation builds without recompressing graphics for each layer.
+    Copy-Item -LiteralPath $stock.FullName -Destination 'stock.bin'
     $beforeMissiles = 'D54F6775050610A303714CEB15C7A5254D646A3177789910B5ABBB54031CA41D'
-    Invoke-CheckedBuild $GamePath $beforeMissiles
+    Invoke-CheckedBuild 'stock.bin' $beforeMissiles
     Write-Output 'PASS  Original balance layers match the pre-missile baseline.'
 
     Copy-Item -LiteralPath "$root/patches/30-balance-missile-timing.csv" -Destination 'patches'
     $beforeCamera = '740419234EE34B689B4FAE0D6077D80BD2268F009D50E3CF013BDF4EA8B45174'
-    Invoke-CheckedBuild $GamePath $beforeCamera
+    Invoke-CheckedBuild 'stock.bin' $beforeCamera
     Write-Output 'PASS  Missile timing matches the pre-camera baseline.'
 
     Copy-Item -LiteralPath "$root/patches/40-camera.csv" -Destination 'patches'
     $beforeMovement = '97220E27C0674CD61CCDF0A8AA7A835F641FC1EB5B9AB53C7C6C58BD68D3E521'
-    Invoke-CheckedBuild $GamePath $beforeMovement
+    Invoke-CheckedBuild 'stock.bin' $beforeMovement
     Write-Output 'PASS  Camera layer matches the pre-movement baseline.'
 
     Copy-Item -LiteralPath "$root/patches/50-struggle-movement.csv" -Destination 'patches'
     # Independently derived by copying the 263 changed MovementAcTypeParam values
     # from Struggle Inc. 1.0 FULL into the pre-movement baseline.
     $beforeNext = 'E43AF915C635E55B0B45A4570BCBA24267604EBF52EF7018B0F027D3505A1CB8'
-    Invoke-CheckedBuild $GamePath $beforeNext
+    Invoke-CheckedBuild 'stock.bin' $beforeNext
     Write-Output 'PASS  Struggle movement matches the pre-NEXT baseline.'
 
     Copy-Item -LiteralPath "$root/patches/60-next-movement.csv" -Destination 'patches'
     # Independently verified against the previous binder with NEXT's 82 selected
     # changes scaled from its 1.06.1 baseline to our 1.09.1 values.
     $digest = '6AF252A025A7E7322DF3A4A1F6B02F362A627C92FAC08FDF82DEEB41A938BBC0'
-    Invoke-CheckedBuild $GamePath $digest
-    Invoke-CheckedBuild $GamePath $digest
+    Invoke-CheckedBuild $GamePath $digest -CheckGraphics:$hasGraphics
+    Invoke-CheckedBuild $GamePath $digest -CheckGraphics:$hasGraphics
     Write-Output 'PASS  Default layers reproduce the audited decoded binder twice.'
+    if ($hasGraphics) {
+        Write-Output 'PASS  Both builds match all 222 decoded CA and vignette overrides.'
+        $layout = 'layouts/drawparam.csv'
+        $original = Get-Content -LiteralPath $layout -Raw
+        $previous = (Get-FileHash -LiteralPath $outFile).Hash
+        Set-Content -LiteralPath $layout -Value ($original.Replace('default.gparam.dcx,65453,', 'default.gparam.dcx,65453,0'))
+        Invoke-CheckedBuild $GamePath 'default.gparam.dcx differs from vanilla' -ShouldFail
+        if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Graphics failure replaced regulation.' }
+        Set-Content -LiteralPath $layout -Value $original -NoNewline
+        Write-Output 'PASS  A mismatched graphics input stops publication.'
+    }
 
     $header = 'Table,Id,Occurrence,Field,Expect,Operation,Value,Label'
     $custom = 'patches/90-test.csv'
@@ -60,7 +88,7 @@ try {
         $header,
         'TentativePlayerParam,0,1,normalLock_MaxDist,1200,set,1500,"test, restored"'
     )
-    Invoke-CheckedBuild $GamePath $digest
+    Invoke-CheckedBuild 'stock.bin' $digest
     Write-Output 'PASS  Later layers read earlier values and can restore them.'
 
     $previous = (Get-FileHash -LiteralPath $outFile).Hash
