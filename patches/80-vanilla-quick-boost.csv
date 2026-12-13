@@ -1,0 +1,31 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+EquipParamBooster,60000000,1,QB_EndSpeedKMH,700,scale-vanilla,1,BST-G2/P04
+EquipParamBooster,60000000,1,QB_StartAddSpeedKMH,824,scale-vanilla,1,BST-G2/P04
+EquipParamBooster,60010000,1,QB_EndSpeedKMH,642,scale-vanilla,1,BC-0600 12345
+EquipParamBooster,60010000,1,QB_StartAddSpeedKMH,756,scale-vanilla,1,BC-0600 12345
+EquipParamBooster,60020000,1,QB_EndSpeedKMH,736,scale-vanilla,1,ALULA/21E
+EquipParamBooster,60020000,1,QB_StartAddSpeedKMH,866,scale-vanilla,1,ALULA/21E
+EquipParamBooster,60030000,1,QB_EndSpeedKMH,680,scale-vanilla,1,FLUEGEL/21Z
+EquipParamBooster,60030000,1,QB_StartAddSpeedKMH,800,scale-vanilla,1,FLUEGEL/21Z
+EquipParamBooster,60040000,1,QB_EndSpeedKMH,614,scale-vanilla,1,BUERZEL/21D
+EquipParamBooster,60040000,1,QB_StartAddSpeedKMH,722,scale-vanilla,1,BUERZEL/21D
+EquipParamBooster,60050000,1,QB_EndSpeedKMH,632,scale-vanilla,1,BST-G2/P06SPD
+EquipParamBooster,60050000,1,QB_StartAddSpeedKMH,744,scale-vanilla,1,BST-G2/P06SPD
+EquipParamBooster,60060000,1,QB_EndSpeedKMH,646,scale-vanilla,1,BC-0200 GRIDWALKER
+EquipParamBooster,60060000,1,QB_StartAddSpeedKMH,760,scale-vanilla,1,BC-0200 GRIDWALKER
+EquipParamBooster,60070000,1,QB_EndSpeedKMH,754,scale-vanilla,1,IB-C03B: NGI 001
+EquipParamBooster,60070000,1,QB_StartAddSpeedKMH,888,scale-vanilla,1,IB-C03B: NGI 001
+EquipParamBooster,60070100,1,QB_EndSpeedKMH,640,scale-vanilla,1,IA-C01B: GILLS
+EquipParamBooster,60070100,1,QB_StartAddSpeedKMH,754,scale-vanilla,1,IA-C01B: GILLS
+EquipParamBooster,60070200,1,QB_EndSpeedKMH,652,scale-vanilla,1,AB-J-137 KIKAKU
+EquipParamBooster,60070200,1,QB_StartAddSpeedKMH,766,scale-vanilla,1,AB-J-137 KIKAKU
+EquipParamBooster,60070300,1,QB_EndSpeedKMH,596,scale-vanilla,1,BC-0400 MULE
+EquipParamBooster,60070300,1,QB_StartAddSpeedKMH,700,scale-vanilla,1,BC-0400 MULE
+EquipParamBooster,60070400,1,QB_EndSpeedKMH,598,scale-vanilla,1,BST-G1/P10
+EquipParamBooster,60070400,1,QB_StartAddSpeedKMH,704,scale-vanilla,1,BST-G1/P10
+EquipParamBooster,63300000,1,QB_EndSpeedKMH,754,scale-vanilla,1,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63300000,1,QB_StartAddSpeedKMH,886,scale-vanilla,1,TANK BUILT-IN - LG-022T BORNEMISSZA
+EquipParamBooster,63340000,1,QB_EndSpeedKMH,732,scale-vanilla,1,TANK BUILT-IN - VE-42B
+EquipParamBooster,63340000,1,QB_StartAddSpeedKMH,860,scale-vanilla,1,TANK BUILT-IN - VE-42B
+EquipParamBooster,63360000,1,QB_EndSpeedKMH,850,scale-vanilla,1,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,QB_StartAddSpeedKMH,1000,scale-vanilla,1,TANK BUILT-IN - EL-TL-11 FORTALEZA

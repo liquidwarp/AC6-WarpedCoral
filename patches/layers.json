@@ -1,5 +1,6 @@
 {
   "first-person": ["first-person.csv"],
+  "increased-ammo": ["increased-ammo.csv"],
   "infinite-repair-kits": ["infinite-repair-kits.csv", "infinite-repair-kits.copies.csv"],
   "reduced-boss-health": ["ac-bosses.csv", "bosses.csv", "scripted.csv"]
 }

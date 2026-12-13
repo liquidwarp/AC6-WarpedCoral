@@ -13,15 +13,21 @@ Customized partial merge of multiple existing tweak mods with extras on top.
 | `.\build.ps1` | Responsive third person (default) | 63° | 17–20 m |
 | `.\build.ps1 -FirstPerson` | First person | 89° | 0.1 m |
 
-Both commands write to `artifacts/mod` for [WarpedCoral.me3](WarpedCoral.me3). Run `.\build.ps1` again to restore all defaults. Add `-Test` to any build to verify all eight combinations of camera, repair kits and boss health in a separate folder.
+Both commands write to `artifacts/mod` for [WarpedCoral.me3](WarpedCoral.me3). Run `.\build.ps1` again to restore all defaults. Add `-Test` to any build to verify all 16 combinations of camera, ammo, repair kits and boss health in a separate folder.
 
 **Responsive third person.** [Layer 40](patches/40-camera.csv) widens vertical FoV from 45° and moves the camera 7 m closer. [Layer 70](patches/70-responsive-camera.csv) tightens lateral, forward and backward tracking during normal movement, boosts and quick boosts. Each follow rate moves one third of the way from vanilla toward 0.95, rounded to two decimal places. For example, forward quick boost goes from 0.11 to 0.39 and lateral quick boost from 0.22 to 0.46. These layers cover eight standard `LockCamParam` rows and leave the other 90 untouched.
 
 **First person.** The [optional layer](patches/first-person/first-person.csv) overrides all 98 original camera profiles. It sets the camera target 14 m above the AC origin, disables shoulder framing and sets lateral, forward and backward follow rates to 0.95. The 89° vertical FoV gives about 120° horizontally at 16:9. This layer also disables camera fading across all 62 `ChrModelParam` entries, including NPCs. Movement, balance and graphics are identical in both modes.
 
+### Increased ammo (optional)
+
+Run `.\build.ps1 -IncreasedAmmo` for **four times the normal Warped Coral ammo (+300%)**. For example, TURNER goes from 600 to 2,400 rounds and keeps its 30-round magazine. Combine the switch with any other options or omit it to restore normal totals.
+
+The [layer](patches/increased-ammo/increased-ammo.csv) scales `EquipParamWeapon.totalBulletNum` on all 177 finite arm and back weapon rows, including both Escape mission weapons and the explosive thrower. Each side uses its own total after the balance patches. Magazine sizes, reload times, ammo costs, unlimited weapons and core expansions stay unchanged. NPC-only weapons are untouched, and all shared rows retain the NPC exemption from reserve ammo consumption.
+
 ### Infinite repair kits (optional)
 
-Run `.\build.ps1 -InfiniteRepairKits` for **player-only reusable repair kits**. You can combine the switch with `-FirstPerson` and `-ReducedBossHealth`. Rebuild without `-InfiniteRepairKits` to restore normal consumption.
+Run `.\build.ps1 -InfiniteRepairKits` for **player-only reusable repair kits**. You can combine the switch with any other options. Rebuild without `-InfiniteRepairKits` to restore normal consumption.
 
 The [layer](patches/infinite-repair-kits/infinite-repair-kits.csv) keeps the usual AP recovery, OS upgrades and cooldown. It doesn't grant kits where you start with none. The [row copies](patches/infinite-repair-kits/infinite-repair-kits.copies.csv) preserve the five standard kits at IDs 95–99 for 42 NPC loadouts, so enemies and allies keep their original consumable kits and counts. LOADER 4, JAILBREAK and the seven training presets get a separate reusable copy of kit 25 at ID 89. Only IDs 89–94 have consumption disabled.
 
@@ -81,6 +87,8 @@ Across those 222 files, the builder turns off 744 chromatic aberration switches 
 Values vary by profile. The 4-second setting is the upper limit for hard landings.
 
 ### Energy recovery, quick boosts and flight
+
+[Layer 80](patches/80-vanilla-quick-boost.csv) restores vanilla quick boost start and end speeds on all 15 boosters that Furo doubled, including the three built-in tank boosters. On ALULA/21E, the starting speed bonus returns from 866 to 433 km/h and the end speed from 736 to 368 km/h. Weight scaling and layer 50’s lighter airborne braking still affect travel distance. Layer 60’s shorter cooldown still applies.
 
 [Layer 60](patches/60-next-movement.csv) adapts 82 settings from NEXT Movement Regulation 1.4.9. The standard build and [WarpedCoral.me3](WarpedCoral.me3) include it automatically. Warped Coral keeps its boost speeds, thrust durations, energy cost per quick boost and landing physics.
 
@@ -142,7 +150,7 @@ Stability rises on 58 frame entries and falls on eight. MELANDER legs go from 84
 
 #### Movement, load and energy
 
-- **Boosters.** Furo edits 23 booster entries. On ALULA/21E, the ground boost end speed rises from 400 to 600, quick boost from 368 to 736 and assault boost from 545 to 787.5. Actual speed depends on the assembled AC.
+- **Boosters.** Furo edits 23 booster entries. On ALULA/21E, the ground boost end speed rises from 400 to 600 and assault boost from 545 to 787.5. [Layer 80](#energy-recovery-quick-boosts-and-flight) reverses Furo’s quick boost speed increases. Actual speed depends on the assembled AC.
 - **Tanks and tetrapods.** BORNEMISSZA ground dash speed rises from 362 to 464 and VE-42B from 316 to 384. FORTALEZA gains speed from 430 to 575 but loses acceleration from 310 to 186. LAMMERGEIER hover speed rises from 380 to 500 and acceleration from 350 to 500.
 - **Weight and load.** Furo multiplies 393 of 410 changed equipment weights by five. Arm and leg load limits, booster weight ratings and [20 performance curves](patches/10-furo-CalcCorrectGraph.csv) change alongside those weights. These curves cover movement, attitude recovery, kick damage and quick boost costs. Compare the assembled build against its new limits before judging a part by its raw weight alone.
 - **Generators.** All 24 generator edits in Furo’s layer concern weight. The game update revised YABA and VP-20D, then [layer 60](#energy-recovery-quick-boosts-and-flight) shortened their recharge delays.
@@ -168,7 +176,7 @@ The comparison uses vanilla 1.07.2 as the common starting point. The intermediat
 | Both arrived at the same value | 2 | Keep the P03MLT-06 firing interval at 4 s on both sides. |
 | Both changed it differently | 64 | Recalculate 48 fields and retain Furo’s other 16 values. All 64 conflicts arose in 1.09.1. |
 
-The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the default build retains all 55,911 current rows. Including the camera, movement and energy layers, it changes 7,619 values in 3,340 rows across 20 tables.
+The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the default build retains all 55,911 current rows. It edits 7,619 distinct fields in 3,340 rows across 20 tables. Layer 80 restores 30 of those fields to vanilla.
 
 ### Where Warped Coral reapplies Furo’s scaling
 
@@ -293,7 +301,7 @@ The four launchers have eight magazine entries in `EquipParamWeapon` and six cha
 
 ## Patches
 
-The builder reads CSV files directly under `patches/`. [layers.json](patches/layers.json) lists the required files for each optional layer. Each key names a subfolder and a .NET CLI switch. Pass `--first-person`, `--infinite-repair-kits` and `--reduced-boss-health` after the input path in any order.
+The builder reads CSV files directly under `patches/`. [layers.json](patches/layers.json) lists the required files for each optional layer. Each key names a subfolder and a .NET CLI switch. Pass `--first-person`, `--increased-ammo`, `--infinite-repair-kits` and `--reduced-boss-health` after the input path in any order.
 
 ### Copying rows
 

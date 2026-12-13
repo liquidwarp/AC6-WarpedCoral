@@ -3,6 +3,7 @@ param(
     [Parameter(Position=0)]
     [string]$GamePath = 'E:\SteamLibrary\steamapps\common\ARMORED CORE VI FIRES OF RUBICON\Game',
     [switch]$FirstPerson,
+    [switch]$IncreasedAmmo,
     [switch]$InfiniteRepairKits,
     [switch]$ReducedBossHealth,
     [switch]$Test
@@ -17,6 +18,7 @@ try {
     $builder = Join-Path $PSScriptRoot 'src/bin/Release/net10.0/WarpedCoral.dll'
     $options = @()
     if ($FirstPerson) { $options += '--first-person' }
+    if ($IncreasedAmmo) { $options += '--increased-ammo' }
     if ($InfiniteRepairKits) { $options += '--infinite-repair-kits' }
     if ($ReducedBossHealth) { $options += '--reduced-boss-health' }
     dotnet $builder $inputPath @options

@@ -72,8 +72,15 @@ try {
 
     Copy-Item -LiteralPath "$root/patches/70-responsive-camera.csv" -Destination 'patches'
     # Nine follow rates per standard row, one third toward 0.95, rounded to hundredths.
-    $digest = '37CBDD7B8A5B48B0FBF689B0931ADDAB51DD6DB698DBC976CCB2C92439A3B865'
+    $beforeQuickBoost = '37CBDD7B8A5B48B0FBF689B0931ADDAB51DD6DB698DBC976CCB2C92439A3B865'
+    Invoke-CheckedBuild 'stock.bin' $beforeQuickBoost
+
+    Copy-Item -LiteralPath "$root/patches/80-vanilla-quick-boost.csv" -Destination 'patches'
+    # Reference builds omit only the 30 QB start/end speed edits from Furo's CSV
+    # and skip layer 80. Every combination below must match its reference byte for byte.
+    $digest = 'A13F488F3E64FE28DFB44D67422F894E8B04783977483A72E5D5414DDE28FA57'
     Invoke-CheckedBuild $GamePath $digest -CheckGraphics:$hasGraphics
+    Write-Output 'PASS  All 15 boosters use vanilla quick boost speeds with other settings preserved.'
     $previous = (Get-FileHash -LiteralPath $outFile).Hash
     Invoke-CheckedBuild 'stock.bin' 'first-person.csv' -Options '--first-person' -ShouldFail
     Invoke-CheckedBuild 'stock.bin' 'Usage' -Options '--first-persn' -ShouldFail
@@ -81,7 +88,7 @@ try {
     Copy-Item -LiteralPath "$root/patches/first-person" -Destination 'patches' -Recurse
     # Independently computed by copying the 98 stock camera IDs and 62 model
     # payloads from the 120 FOV download into the default binder without resizing.
-    $firstPerson = 'B8F5FB58AF47070E80FB0A654BC6317855D6130C3A8A52C0AF3A62D64EF4B99E'
+    $firstPerson = '9245B5357EC964580FD56E0842453844DF9CEF85604D6438DB1207C8637C429F'
     Invoke-CheckedBuild 'stock.bin' $firstPerson -Options '--first-person'
     Write-Output 'PASS  First person matches the reference camera and model settings.'
 
@@ -95,8 +102,8 @@ try {
     # Independently applied to each known camera baseline at raw row offsets.
     # Divide 35 HP values by five and assign effect 9981 to 38 ACs. Set maxHpRate to 0.2
     # on 9981 and hostile marker 2020018, leaving NPCs 11401040 and 11501010 unchanged.
-    $bossDigest = '7C2322B56E2EAF0A21A14BACA7DCDC791A91F963359FD8ADE6352F6A770F0C15'
-    $combinedDigest = '0644BCD781775B2A99EE6D46629C34A6EAACAC2D869A1AABFB06A8CC81D2C1C2'
+    $bossDigest = 'E2041851775F51C1CE98BD44CD91B2155BBE4DFCC7D9A2917096D97F8812FF8A'
+    $combinedDigest = '0441B573D65668EDA8FC06EC5FFF93CB00217416CF349E8E1F5B2AA687841249'
     Invoke-CheckedBuild 'stock.bin' $bossDigest -Options $reduced
     Invoke-CheckedBuild 'stock.bin' $combinedDigest -Options @('--first-person', $reduced)
     Invoke-CheckedBuild 'stock.bin' $combinedDigest -Options @($reduced, '--first-person')
@@ -115,15 +122,33 @@ try {
     Copy-Item -LiteralPath "$root/$kitFolder/infinite-repair-kits.copies.csv" -Destination $kitFolder
     # Verified against each baseline. Kits 95-99 match stock 90-94 byte for byte.
     # Only 42 NPC and nine player item IDs change in CharaInitParam, never counts.
-    $kitsDigest = '51B7B3604108A5488ACB8A0999F507B4096E14733EEC6F0E482358323EB2418F'
-    $kitsFirstPerson = 'A222AD7DC55E8D110400014ED453784C1B9D260906FFB3DDD9F302216903B8D0'
-    $kitsReduced = '18B753819F7A5E6918293B1852EACDA2D3726AEA63A13DA417D078C03992C589'
-    $kitsCombined = '37A01A16CB67003227152676AF25342D4A6BBDB5E2633FCFB6C977AC3F702784'
+    $kitsDigest = '803C3A837CCAB74834640FD6B31089F4A3FC99D0DF403AB6CC3750D55FECC6FD'
+    $kitsFirstPerson = 'EE235DB1973F3C2A0EC5E3D4CB5CE71C266F38AE763163B9127FBEDA69A12CE2'
+    $kitsReduced = '971BDA67362FC60B4ADF459797C7100EFC8BB52E354C192AAF46034EF153E50D'
+    $kitsCombined = '3BFB9C10489822BBD22B8ED41606C134D7B1BF08DE48ED92DC0E67608D743BC8'
     Invoke-CheckedBuild 'stock.bin' $kitsDigest -Options $kits
     Invoke-CheckedBuild 'stock.bin' $kitsFirstPerson -Options @($kits, '--first-person')
     Invoke-CheckedBuild 'stock.bin' $kitsReduced -Options @($reduced, $kits)
     Invoke-CheckedBuild 'stock.bin' $kitsCombined -Options @('--first-person', $kits, $reduced)
-    Write-Output 'PASS  Player kits are reusable and NPCs retain consumable kits across all layer combinations.'
+    Write-Output 'PASS  Player kits are reusable and NPCs retain consumable kits with both cameras and boss settings.'
+
+    $previous = (Get-FileHash -LiteralPath $outFile).Hash
+    $ammo = '--increased-ammo'
+    Invoke-CheckedBuild 'stock.bin' 'increased-ammo.csv' -Options $ammo -ShouldFail
+    Invoke-CheckedBuild 'stock.bin' 'Usage' -Options @($ammo, $ammo) -ShouldFail
+    if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid ammo build replaced output.' }
+    Copy-Item -LiteralPath "$root/patches/increased-ammo" -Destination 'patches' -Recurse
+    # Independently quadruple each positive total at EquipParamWeapon offset 680 on the
+    # eight baselines above. All 177 arm/back rows exclude NPC variants and expansions.
+    Invoke-CheckedBuild 'stock.bin' 'ACE528765FE30E7CB1689C222F2F1C1F2AD9E574C98BF8D92E85382EFDB0D7F1' -Options $ammo
+    Invoke-CheckedBuild 'stock.bin' '9047A90921D83BC4414DD6E9321BE2995E6F4EBCE0947D73DF35A3F78E2E405A' -Options @($ammo, '--first-person')
+    Invoke-CheckedBuild 'stock.bin' 'B8545BDEF3A854FBAA10165D22EEE16259134FFCEF6DFD467A1301E3B6240C4A' -Options @($reduced, $ammo)
+    Invoke-CheckedBuild 'stock.bin' '547BEFC26B9C035BA4FA80CACBA63DEC301F74C15A3F65BDA399F7C1F487E776' -Options @('--first-person', $reduced, $ammo)
+    Invoke-CheckedBuild 'stock.bin' '7067054D46DADE76EA737430C1F042A10AD37ABEB20B9D1EB4C86660A18A0DC9' -Options @($ammo, $kits)
+    Invoke-CheckedBuild 'stock.bin' '6B036CD2993EFD2541E9A9B301553211C91C7C919F684D8BA9713020088276A4' -Options @($kits, $ammo, '--first-person')
+    Invoke-CheckedBuild 'stock.bin' 'CA31C6F033B7D9015E263B2ACAEF723304D1409F325E577FF87F21EDD87DA9C5' -Options @($ammo, $kits, $reduced)
+    Invoke-CheckedBuild 'stock.bin' 'EF5B991E1152D20F5FBE36A4BEE2B5378B352D375739A48A3F06A90629662F32' -Options @('--first-person', $ammo, $kits, $reduced)
+    Write-Output 'PASS  Increased ammo quadruples only player weapon totals across all layer combinations.'
     Invoke-CheckedBuild $GamePath $digest -CheckGraphics:$hasGraphics
     Write-Output 'PASS  Default build reproduced before and after all options.'
     if ($hasGraphics) {
@@ -162,7 +187,7 @@ try {
         'Bullet_Npc,2000000000,1,life,1,set,2,Edit only the new row',
         'TentativePlayerParam,2000000000,1,normalLock_MaxDist,450,scale-vanilla,2,Stock baseline'
     )
-    $copyDigest = 'E1117514553112A122E425BB5698AB3E7283CCBA942D7E33358B57C6209FE78F'
+    $copyDigest = '3D9B8F907FA12362943A4D6D6C1DA01547817098C4CA8894E722924AF3DD768E'
     Invoke-CheckedBuild 'stock.bin' $copyDigest
     Write-Output 'PASS  Copies preserve source occurrences and support field edits in multiple tables.'
 
