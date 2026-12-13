@@ -2,7 +2,7 @@
 
 A local, offline balance mod for **Armored Core VI on PC, regulation 1.09.1**.
 
-Warped Coral brings [FuroCindras’s AC Rebalance 1.17](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/49) forward from 1.07.2. It widens the camera view, uses Struggle Inc.’s momentum and landing physics, and includes [selected NEXT Movement Regulation changes](#energy-recovery-quick-boosts-and-flight) by default. Quick boosts are available sooner, climbing costs less EN and generators start recharging sooner.
+Customized partial merge of multiple existing tweak mods with extras on top.
 
 ## Changes
 
