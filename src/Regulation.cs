@@ -4,8 +4,7 @@ using System.Security.Cryptography;
 using System.Text;
 using static System.BitConverter;
 
-// AC6 regulation.bin: IV + AES-CBC(DCX/DFLT(BND4)). Only row payloads are edited.
-// Keep the original directory, row IDs, embedded paths, flags and unknown bytes.
+// AC6 regulation.bin: IV + AES-CBC(DCX/DFLT(BND4)).
 internal static class Regulation
 {
     private static readonly byte[] Key = Convert.FromHexString(
@@ -87,9 +86,11 @@ internal static class Regulation
         finally { File.Delete(temp); }
     }
 
-    public record Table(int Version, int Count, int Width, Dictionary<(int Id, int Occurrence), int> Rows);
+    private const int Header = 64, Descriptor = 24;
+    public record Table(int Entry, int Start, int Size, int Version, int Count, int Width,
+                        Dictionary<(int Id, int Occurrence), int> Rows);
 
-    // Only called on a binder matching the pinned stock digest.
+    // The pinned 1.09.1 binder uses 64-byte PARAM headers and 24-byte row descriptors.
     public static Dictionary<string, Table> Index(byte[] data)
     {
         var tables = new Dictionary<string, Table>(StringComparer.Ordinal);
@@ -104,18 +105,100 @@ internal static class Regulation
             while (ToUInt16(data, end) != 0) end += 2;
             var path = Encoding.Unicode.GetString(data, name, end - name).Replace('\\', '/');
             int rows = ToUInt16(data, start + 10);
-            int width = rows >= 2 ? ToInt32(data, start + 96) - ToInt32(data, start + 72) : 0;
-            var table = new Table(ToUInt16(data, start + 8), rows, width, new());
+            int size = checked((int)ToInt64(data, entry + 8));
+            int first = start + Header + rows * Descriptor;
+            int width = rows switch
+            {
+                0 => 0,
+                1 => start + ToInt32(data, start + 16) - first,
+                _ => ToInt32(data, start + Header + Descriptor + 8) - ToInt32(data, start + Header + 8)
+            };
+            var table = new Table(entry, start, size, ToUInt16(data, start + 8), rows, width, new());
             tables.Add(Path.GetFileNameWithoutExtension(path), table);
             var occurrences = new Dictionary<int, int>();
             for (int j = 0; j < table.Count; j++)
             {
-                int row = start + 64 + 24 * j;
+                int row = start + Header + Descriptor * j;
                 int id = ToInt32(data, row);
                 int occurrence = occurrences[id] = occurrences.GetValueOrDefault(id) + 1;
                 table.Rows.Add((id, occurrence), start + ToInt32(data, row + 8));
             }
         }
         return tables;
+    }
+
+    // Build each expanded PARAM once. BND4 file lengths exclude the alignment padding.
+    public static byte[] CopyRows(byte[] stock, IEnumerable<Table> tables,
+                                  Dictionary<Table, Dictionary<int, int>> copies)
+    {
+        static int Align(int n) => checked(n + 15) & ~15;
+        int Space(Table t, int size) => t.Start + t.Size == stock.Length ? size : Align(size);
+        int Size(Table t) => copies.TryGetValue(t, out var rows)
+            ? checked(t.Size + rows.Count * (Descriptor + t.Width)) : t.Size;
+
+        int extra = copies.Keys.Sum(t => Space(t, Size(t)) - Space(t, t.Size));
+        var result = new byte[checked(stock.Length + extra)];
+        int shift = 0;
+        stock.AsSpan(0, tables.Min(t => t.Start)).CopyTo(result);
+        foreach (var table in tables.OrderBy(t => t.Start))
+        {
+            int start = table.Start + shift, size = Size(table);
+            TryWriteBytes(result.AsSpan(table.Entry + 24), start);
+            if (copies.TryGetValue(table, out var rows))
+            {
+                TryWriteBytes(result.AsSpan(table.Entry + 8), (long)size);
+                TryWriteBytes(result.AsSpan(table.Entry + 16), (long)size);
+                ExpandTable(stock.AsSpan(table.Start, table.Size), result.AsSpan(start, size), table, rows);
+                shift += Space(table, size) - Space(table, table.Size);
+            }
+            else
+                stock.AsSpan(table.Start, Space(table, table.Size)).CopyTo(result.AsSpan(start));
+        }
+        return result;
+    }
+
+    private static void ExpandTable(ReadOnlySpan<byte> input, Span<byte> output, Table table,
+                                    Dictionary<int, int> copies)
+    {
+        int first = Header + Descriptor * table.Count;
+        int tail = first + table.Count * table.Width;
+        int growth = output.Length - input.Length;
+        int newFirst = first + copies.Count * Descriptor;
+        // Some stock type offsets are stale. Locate the trailing bytes from the row
+        // data and preserve the relative positions of all non-null string pointers.
+        input[..Header].CopyTo(output);
+        input[tail..].CopyTo(output[(tail + growth)..]);
+        TryWriteBytes(output, ToInt32(input) + growth);
+        TryWriteBytes(output[10..], checked((ushort)(table.Count + copies.Count)));
+        TryWriteBytes(output[16..], ToInt64(input[16..]) + growth);
+        TryWriteBytes(output[48..], (long)newFirst);
+
+        // Insert by ID only in sorted tables. Keep duplicate occurrences stable
+        // and append to tables whose original order has a different meaning.
+        var rows = new List<(int Id, int Index)>(table.Count + copies.Count);
+        bool sorted = true;
+        for (int i = 0; i < table.Count; i++)
+        {
+            int id = ToInt32(input[(Header + Descriptor * i)..]);
+            if (i > 0 && id < rows[^1].Id) sorted = false;
+            rows.Add((id, i));
+        }
+        foreach (var (id, source) in copies.OrderBy(pair => pair.Key))
+            rows.Add((id, (source - table.Start - first) / table.Width));
+        if (sorted) rows = rows.OrderBy(row => row.Id).ToList();
+
+        for (int i = 0; i < rows.Count; i++)
+        {
+            var (id, index) = rows[i];
+            var original = input.Slice(Header + index * Descriptor, Descriptor);
+            var row = output.Slice(Header + i * Descriptor, Descriptor);
+            int payload = newFirst + i * table.Width;
+            original.CopyTo(row);
+            TryWriteBytes(row, id);
+            TryWriteBytes(row[8..], (long)payload);
+            long name = ToInt64(original[16..]);
+            if (name != 0) TryWriteBytes(row[16..], name + growth);
+            input.Slice(first + index * table.Width, table.Width).CopyTo(output[payload..]);
+        }
     }
 }

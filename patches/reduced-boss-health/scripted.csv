@@ -1,0 +1,4 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+NpcParam,62501000,1,hp,210000,scale,0.2,IA-02: ICE WORM - Destroy the Ice Worm
+NpcParam,64200000,1,hp,17960,scale,0.2,EB-0309 STRIDER (Eye)
+NpcParam,73900000,1,hp,4480,scale,0.2,AB08: NEPENTHES

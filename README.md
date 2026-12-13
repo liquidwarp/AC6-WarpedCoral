@@ -13,11 +13,42 @@ Customized partial merge of multiple existing tweak mods with extras on top.
 | `.\build.ps1` | Responsive third person (default) | 63° | 17–20 m |
 | `.\build.ps1 -FirstPerson` | First person | 89° | 0.1 m |
 
-Both commands write to `artifacts/mod` for [WarpedCoral.me3](WarpedCoral.me3). Run `.\build.ps1` again to return to third person. Add `-Test` to either command to verify both modes in a separate folder.
+Both commands write to `artifacts/mod` for [WarpedCoral.me3](WarpedCoral.me3). Run `.\build.ps1` again to restore all defaults. Add `-Test` to any build to verify all eight combinations of camera, repair kits and boss health in a separate folder.
 
 **Responsive third person.** [Layer 40](patches/40-camera.csv) widens vertical FoV from 45° and moves the camera 7 m closer. [Layer 70](patches/70-responsive-camera.csv) tightens lateral, forward and backward tracking during normal movement, boosts and quick boosts. Each follow rate moves one third of the way from vanilla toward 0.95, rounded to two decimal places. For example, forward quick boost goes from 0.11 to 0.39 and lateral quick boost from 0.22 to 0.46. These layers cover eight standard `LockCamParam` rows and leave the other 90 untouched.
 
 **First person.** The [optional layer](patches/first-person/first-person.csv) overrides all 98 original camera profiles. It sets the camera target 14 m above the AC origin, disables shoulder framing and sets lateral, forward and backward follow rates to 0.95. The 89° vertical FoV gives about 120° horizontally at 16:9. This layer also disables camera fading across all 62 `ChrModelParam` entries, including NPCs. Movement, balance and graphics are identical in both modes.
+
+### Infinite repair kits (optional)
+
+Run `.\build.ps1 -InfiniteRepairKits` for **player-only reusable repair kits**. You can combine the switch with `-FirstPerson` and `-ReducedBossHealth`. Rebuild without `-InfiniteRepairKits` to restore normal consumption.
+
+The [layer](patches/infinite-repair-kits/infinite-repair-kits.csv) keeps the usual AP recovery, OS upgrades and cooldown. It doesn't grant kits where you start with none. The [row copies](patches/infinite-repair-kits/infinite-repair-kits.copies.csv) preserve the five standard kits at IDs 95–99 for 42 NPC loadouts, so enemies and allies keep their original consumable kits and counts. LOADER 4, JAILBREAK and the seven training presets get a separate reusable copy of kit 25 at ID 89. Only IDs 89–94 have consumption disabled.
+
+The tests check the regulation data.
+
+### Reduced boss health (optional)
+
+Add `-ReducedBossHealth` to give campaign bosses **one fifth of their normal Warped Coral health**. Omit the switch to restore normal health. Both cameras support the option.
+
+| Encounter | Default HP | Reduced HP |
+|---|---:|---:|
+| HC Helicopter in Illegal Entry | 23,875 | 4,775 |
+| STRIDER eye | 17,960 | 3,592 |
+| JUGGERNAUT | 63,985 | 12,797 |
+| BALTEUS and ARQUEBUS BALTEUS | 40,110 | 8,022 |
+| SEA SPIDER in Ocean Crossing | 76,400 | 15,280 |
+| ICE WORM | 210,000 | 42,000 |
+| CEL 240 | 21,010 | 4,202 |
+| ALLMIND (SOL 644) | 58,255 | 11,651 |
+
+The switch loads three layers. The [boss and elite encounters](patches/reduced-boss-health/bosses.csv) and [scripted objectives](patches/reduced-boss-health/scripted.csv) scale 35 mission `NpcParam.hp` values by 0.2, rounded to the nearest whole point. This includes alternate fights and ALLMIND's two SEA SPIDERs. The STRIDER eye starts from Furo's doubled HP.
+
+The [AC layer](patches/reduced-boss-health/ac-bosses.csv) assigns permanent effect 9981 to the empty `NpcParam.spEffectID5` slot on 38 mission AC rows. Its `SpEffectParam.maxHpRate` is set to 0.2 so the reduction applies to both assembled AP and explicit AP overrides. This leaves player parts, Arena loadouts and separate ally rows unchanged.
+
+In **Attack the Dam Complex**, Iguazu and Volta keep normal maximum AP while friendly. If you accept the RLF offer, mission event 2201 applies hostile marker 2020018 to the pair. The AC layer sets that marker's `maxHpRate` to 0.2, leaving their permanent effects and the friendly marker unchanged.
+
+The STRIDER eye row is shared with the escort mission. The boss health option leaves shields, repair kits and scripted phase transitions unchanged. Build tests verify regulation data.
 
 ### Chromatic aberration and vignette
 
@@ -258,13 +289,28 @@ After the first two layers, 16 conflicts retain Furo’s values. These cover fou
 | P03MLT-06 (unchanged) | 4 s | 4 s | 4.1 s |
 | Vvc-703PM (unchanged) | 4.2 s | 4.2 s | 4.3 s |
 
-The four launchers have eight magazine entries in `EquipParamWeapon` and six charge-delay entries in `BehaviorParam_PC`. Each DUO model shares one behavior between shoulders. The 14 edits leave lock time, spacing within a volley and damage untouched. Charge delay controls when charging can begin. Actual time between volleys still needs an in-game test.
+The four launchers have eight magazine entries in `EquipParamWeapon` and six charge-delay entries in `BehaviorParam_PC`. Each DUO model shares one behavior between shoulders. The 14 edits leave lock time, spacing within a volley and damage untouched. Charge delay controls when charging can begin.
 
 ## Patches
 
-The builder reads CSV files directly under `patches/`. With `-FirstPerson` (or `--first-person` after the input path in the .NET CLI), it also loads the [first-person field edits](patches/first-person/first-person.csv). Both modes edit existing rows only.
+The builder reads CSV files directly under `patches/`. [layers.json](patches/layers.json) lists the required files for each optional layer. Each key names a subfolder and a .NET CLI switch. Pass `--first-person`, `--infinite-repair-kits` and `--reduced-boss-health` after the input path in any order.
 
-Field edits run in ordinal filename order. Use zero-padded prefixes for the numbered layers. The optional first-person layer sorts after them. For example, this optional layer brings both normal lock entries down to 1,200.
+### Copying rows
+
+Use a file ending in `.copies.csv` to duplicate complete rows within a table. Put it directly under `patches/` for every build, or list it in an optional layer alongside its field edits. For example, the repair kit layer preserves the original default kit for NPCs with this entry.
+
+```csv
+Table,SourceId,Occurrence,NewId,Label
+EquipParamGoods,90,1,95,NPC default
+```
+
+All copies read from the clean input before any field edits. `Occurrence` starts at 1 and selects among rows with the same source ID. Each `NewId` must be unused in that table, including across copy files. A copy cannot serve as another copy's source.
+
+Target the new ID at occurrence 1 in an ordinary field edit. Its initial `Expect` and `scale-vanilla` values come from the original source row. Editing the source later leaves the copy unchanged.
+
+### Editing fields
+
+Field edits run in ordinal filename order. Use zero-padded prefixes for the numbered layers. The optional layers sort after them. For example, this optional layer brings both normal lock entries down to 1,200.
 
 ```csv
 Table,Id,Occurrence,Field,Expect,Operation,Value,Label
@@ -272,7 +318,7 @@ TentativePlayerParam,0,1,normalLock_MaxDist,1500,set,1200,Normal lock
 TentativePlayerParam,1,1,normalLock_MaxDist,1500,set,1200,Normal lock
 ```
 
-- Find row IDs and examples in the [patch files](patches/). [The field catalog](layouts/10910042.csv) lists supported numeric fields across 21 tables, including the optional model fade setting. Use the exact spellings, including `initVellocity`.
+- Find row IDs and examples in the [patch files](patches/). [The field catalog](layouts/10910042.csv) lists supported numeric fields across 24 tables, including the optional model fade, repair kit and maximum HP settings. Use the exact spellings, including `initVellocity`.
 - `Occurrence` starts at 1. Some row IDs occur more than once. For example, the ALLMIND projectile edit at `Bullet_Npc` ID 42010701 targets occurrence 2.
 - `Expect` is the value immediately before this layer. A mismatch stops the build. A field can appear once per file. Later files may override it explicitly.
 - `set` assigns a value. `scale` multiplies the current value. `scale-vanilla` multiplies the clean input value, even after earlier layers. Use decimal points. Integer assignments must be whole numbers within the field range.

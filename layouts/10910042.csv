@@ -1678,6 +1678,7 @@ CalcCorrectGraph,80,1,init_inclination_soul,f32,60,0,0
 CalcCorrectGraph,80,1,adjustment_value,f32,64,0,0
 CalcCorrectGraph,80,1,boundry_inclination_soul,f32,68,0,0
 CalcCorrectGraph,80,1,boundry_value,f32,72,0,0
+CharaInitParam,404,4,item_01,s32,128,0,0
 ChrModelParam,12,2,cameraDitherFadeId,s16,6,0,0
 DamageLevelConvThresholdParam,208,1,threshold_00,s32,0,0,0
 DamageLevelConvThresholdParam,208,1,threshold_01,s32,16,0,0
@@ -1865,6 +1866,7 @@ EquipParamGenerator,340,7,computed_f_last,f32,128,0,0
 EquipParamGenerator,340,7,criticalDefSfxMaterial,u16,160,0,0
 EquipParamGenerator,340,7,thrustersColorType,s8,162,0,0
 EquipParamGenerator,340,7,refId,s32,164,0,0
+EquipParamGoods,140,4,isConsume,u8,72,1,7
 EquipParamProtector,900,7,disableParam_NT,u8,0,1,0
 EquipParamProtector,900,7,disableParam_Product,u8,0,1,1
 EquipParamProtector,900,7,sortId,s32,4,0,0
@@ -3872,6 +3874,7 @@ NpcThinkParam,416,9,enableInitialPosInGetLastLandingPoint,u8,401,1,0
 NpcThinkParam,416,9,doStayDuringNaviSearchInJumpEdgeMove,u8,401,1,1
 NpcThinkParam,416,9,unk191_2,u8,401,1,2
 NpcThinkParam,416,9,jumpEdgeFinishRaycastRadius,f32,404,0,0
+SpEffectParam,956,5,maxHpRate,f32,20,0,0
 TentativePlayerParam,2112,1,PlayerFootEffect_bySFX,s32,0,0,0
 TentativePlayerParam,2112,1,MoveNotchAngleDeg,f32,4,0,0
 TentativePlayerParam,2112,1,MovementGravity,f32,8,0,0

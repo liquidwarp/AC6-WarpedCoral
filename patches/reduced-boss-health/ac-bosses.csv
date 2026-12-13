@@ -1,0 +1,41 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+SpEffectParam,9981,1,maxHpRate,0.7,set,0.2,Permanent AP multiplier for mission AC opponents
+SpEffectParam,2020018,1,maxHpRate,1,set,0.2,Attack the Dam Complex - G5 Iguazu and G4 Volta after betrayal
+NpcParam,10001000,1,spEffectID5,-1,set,9981,NIGHTFALL / Raven - Defend the Old Spaceport
+NpcParam,10001010,1,spEffectID5,-1,set,9981,NIGHTFALL / Raven - Defend the Dam Complex
+NpcParam,10101000,1,spEffectID5,-1,set,9981,DEADSLED / Coldcall - Underground Exploration - Depth 2 (Alt)
+NpcParam,10201000,1,spEffectID5,-1,set,9981,ENTANGLE / Sulla - Attack the Watchpoint
+NpcParam,10311000,1,spEffectID5,-1,set,9981,ALLMIND (MIND GAMMA) - Coral Release
+NpcParam,10400001,1,spEffectID5,-1,set,9981,SHINOBI / Rokumonsen - Eliminate V.VII
+NpcParam,10501100,1,spEffectID5,-1,set,9981,STEEL HAZE / V.IV Rusty - Unknown Territory Survey
+NpcParam,10601000,1,spEffectID5,-1,set,9981,STEEL HAZE ORTUS / Rusty - Breach the Karman Line
+NpcParam,10701000,1,spEffectID5,-1,set,9981,OPEN FAITH / V.II Snail
+NpcParam,10701001,1,spEffectID5,-1,set,9981,OPEN FAITH / V.II Snail - Reach the Coral Convergence (Alt)
+NpcParam,10801000,1,spEffectID5,-1,set,9981,RECONFIG / V.V Hawkins - Ambush the Vespers
+NpcParam,10901001,1,spEffectID5,-1,set,9981,DUAL NATURE / V.VIII Pater - Ambush the Vespers
+NpcParam,11001000,1,spEffectID5,-1,set,9981,MILK TOOTH / Honest Brute - Eliminate Honest Brute
+NpcParam,11101000,1,spEffectID5,-1,set,9981,IA-C01: EPHEMERA / Enforcement System - Underground Exploration - Depth 3
+NpcParam,11201000,1,spEffectID5,-1,set,9981,FULL COURSE / Cinder Carla - Eliminate Cinder Carla
+NpcParam,11301000,1,spEffectID5,-1,set,9981,IB-C03: HAL 826 / Handler Walter - Bring Down the Xylem
+NpcParam,11401010,1,spEffectID5,-1,set,9981,HEAD BRINGER / G5 Iguazu
+NpcParam,11401020,1,spEffectID5,-1,set,9981,HEAD BRINGER / G5 Iguazu - Stop the Secret Data Breach
+NpcParam,11411000,1,spEffectID5,-1,set,9981,HEAD BRINGER / G5 Iguazu (ALLMIND) - Reach the Coral Convergence (Alt)
+NpcParam,11601001,1,spEffectID5,-1,set,9981,LIGER TAIL / G1 Michigan - Intercept the Redguns
+NpcParam,11701000,1,spEffectID5,-1,set,9981,BURN PICKAXE / Index Dunham - Attack the Dam Complex
+NpcParam,11801000,1,spEffectID5,-1,set,9981,YUE YU / Little Ziyi - Retrieve Combat Logs
+NpcParam,11901001,1,spEffectID5,-1,set,9981,TSUBASA / Middle Flatwell - Unknown Territory Survey (Alt)
+NpcParam,12001000,1,spEffectID5,-1,set,9981,LOCKSMITH / V.I Freud
+NpcParam,12101200,1,spEffectID5,-1,set,9981,CIRCUS / Chatty Stick - Eliminate Cinder Carla
+NpcParam,12701000,1,spEffectID5,-1,set,9981,TESTER AC / Dafeng Student Pilot - Destroy the Tester AC
+NpcParam,20001000,1,spEffectID5,-1,set,9981,DEEP DOWN / G2 Nile - Prisoner Rescue
+NpcParam,20101001,1,spEffectID5,-1,set,9981,LI LONG / G3 Wu Huahai - Reach the Coral Convergence
+NpcParam,20201000,1,spEffectID5,-1,set,9981,HERMIT / G6 Red - MIA
+NpcParam,20401000,1,spEffectID5,-1,set,9981,GUIDANCE / V.VII Swinburne - Eliminate V.VII
+NpcParam,20501000,1,spEffectID5,-1,set,9981,INFECTION / V.VI Maeterlinck - Reach the Coral Convergence
+NpcParam,20601000,1,spEffectID5,-1,set,9981,BARREN FLOWER / V.III O'Keeffe - Eliminate V.III
+NpcParam,20701000,1,spEffectID5,-1,set,9981,CANDLE RING / Ring Freddie - Eliminate the Enforcement Squads
+NpcParam,20801000,1,spEffectID5,-1,set,9981,ASTGHIK / Thumb Dolmayan - Survey the Uninhabited Floating City (Alt)
+NpcParam,20901000,1,spEffectID5,-1,set,9981,MAD STOMP / Invincible Rummy - Infiltrate Grid 086
+NpcParam,21101000,1,spEffectID5,-1,set,9981,BITTER PROMISE / Nosaac
+NpcParam,21201000,1,spEffectID5,-1,set,9981,UMBER OX / Chartreuse - Defend the Dam Complex
+NpcParam,21301000,1,spEffectID5,-1,set,9981,ASTER CROWN / King - Defend the Dam Complex

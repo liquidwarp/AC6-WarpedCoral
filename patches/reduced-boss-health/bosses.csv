@@ -1,0 +1,33 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+NpcParam,31500000,1,hp,63985,scale,0.2,HA-T-102 JUGGERNAUT - Operation Wallclimber
+NpcParam,31501000,1,hp,63985,scale,0.2,HA-T-102 JUGGERNAUT
+NpcParam,32000000,1,hp,15280,scale,0.2,AAS03: EKDROMOI EP / PCA SP 2nd Lieutenant - Attack the Refueling base
+NpcParam,32000200,1,hp,15280,scale,0.2,AAS03: EKDROMOI PG / PCA SP Chief Sergeant 1st Cls - Attack the Refueling Base
+NpcParam,32001100,1,hp,15280,scale,0.2,AAS03: EKDROMOI MG / PCA SP Chief Sergeant 2nd Cls - Obstruct the Mandatory Inspection
+NpcParam,32001200,1,hp,15280,scale,0.2,AAS03: EKDROMOI PG / PCA SP Warrant Officer - Obstruct the Mandatory Inspection
+NpcParam,32501105,1,hp,8595,scale,0.2,AA18: LIGHT CAVALRY (Shield) / PCA Chief Sergeant 1st Cls - Prevent Corporate Salvage of New Tech
+NpcParam,32501106,1,hp,5730,scale,0.2,AA18: LIGHT CAVALRY (Shotgun) / PCA Chief Sergeant 2nd Cls - Prevent Corporate Salvage of New Tech
+NpcParam,32501701,1,hp,15758,scale,0.2,AA18A: LIGHT CAVALRY HM / PCA 1st Lieutenant - Attack the Old Spaceport
+NpcParam,32501702,1,hp,15758,scale,0.2,AA18A: LIGHT CAVALRY HM - Intercept the Corporate Forces (Combat Log)
+NpcParam,32501703,1,hp,15758,scale,0.2,AA18A: LIGHT CAVALRY HM / V.III Pater - MIA
+NpcParam,32601000,1,hp,16235,scale,0.2,AA22: HEAVY CAVALRY (Laser Gun) / PCA Warrant Officer - Eliminate the Enforcement Squads
+NpcParam,32601100,1,hp,16235,scale,0.2,AA22: HEAVY CAVALRY (Laser Blade) / PCA Captain - Attack the Old Spaceport
+NpcParam,32601102,1,hp,16235,scale,0.2,AA22: HEAVY CAVALRY (Laser Blade) / PCA 2nd Lieutenant - Prevent Corporate Salvage of New Tech
+NpcParam,32601300,1,hp,16235,scale,0.2,AA22: HEAVY CAVALRY (Plasma Gun) / Arquebus Main Squad Member - Intercept the Corporate Forces
+NpcParam,40001100,1,hp,38200,scale,0.2,AAS02: CATAPHRACT / PCA SP Captain - Destroy the Special Forces Craft
+NpcParam,40001101,1,hp,38200,scale,0.2,AAS02: CATAPHRACT / PCA SP 1st Lieutenant - Obstruct the Mandatory Inspection
+NpcParam,41000100,1,hp,40110,scale,0.2,AAP07: BALTEUS (PCA) - Attack the Watchpoint
+NpcParam,41000200,1,hp,40110,scale,0.2,AAP07A: ARQUEBUS BALTEUS / V.II Snail - Destroy the Drive Block
+NpcParam,42000000,1,hp,42020,scale,0.2,IB-07: SOL 644 / Ayre - Shut Down the Closure Satellites
+NpcParam,42010000,1,hp,58255,scale,0.2,ALLMIND (IB-07: SOL 644) - Coral Release
+NpcParam,42500000,1,hp,21010,scale,0.2,IB-01: CEL 240 (Ibis)
+NpcParam,50201000,1,hp,48705,scale,0.2,EC-0804 SMART CLEANER - Grid 086
+NpcParam,50201002,1,hp,48705,scale,0.2,EC-0804 SMART CLEANER - Destroy the Drive Block
+NpcParam,60500010,1,hp,23875,scale,0.2,AH12: HC HELICOPTER - Illegal Entry (Boss)
+NpcParam,60501100,1,hp,38200,scale,0.2,AH12: HC HELICOPTER - Survey the Uninhabited Floating City
+NpcParam,60501101,1,hp,21010,scale,0.2,AH12: HC HELICOPTER - Survey the Uninhabited Floating City (Alt)
+NpcParam,61000000,1,hp,76400,scale,0.2,IA-13: SEA SPIDER - Ocean Crossing
+NpcParam,61000098,1,hp,28650,scale,0.2,IA-13: SEA SPIDER (ALLMIND) - Coral Release (Right)
+NpcParam,61000099,1,hp,28650,scale,0.2,IA-13: SEA SPIDER (ALLMIND) - Coral Release (Left)
+NpcParam,81350000,1,hp,52525,scale,0.2,AAP03: ENFORCER / Enforcement System
+NpcParam,81450000,1,hp,52525,scale,0.2,AAP03: ENFORCER / Enforcement System (Defense Mode) - Underground Exploration - Depth 2

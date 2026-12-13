@@ -10,6 +10,7 @@ $dir = Join-Path $parent $folder
 $null = New-Item -ItemType Directory -Path $dir
 $null = New-Item -ItemType Directory -Path "$dir/patches"
 Copy-Item -LiteralPath "$root/layouts" -Destination $dir -Recurse
+Copy-Item -LiteralPath "$root/patches/layers.json" -Destination "$dir/patches"
 Get-ChildItem -Path "$root/patches/10-furo-*.csv","$root/patches/20-update-furo-1.09.1.csv" |
     Copy-Item -Destination "$dir/patches"
 
@@ -83,8 +84,48 @@ try {
     $firstPerson = 'B8F5FB58AF47070E80FB0A654BC6317855D6130C3A8A52C0AF3A62D64EF4B99E'
     Invoke-CheckedBuild 'stock.bin' $firstPerson -Options '--first-person'
     Write-Output 'PASS  First person matches the reference camera and model settings.'
+
+    $previous = (Get-FileHash -LiteralPath $outFile).Hash
+    $reduced = '--reduced-boss-health'
+    Invoke-CheckedBuild 'stock.bin' 'ac-bosses.csv' -Options $reduced -ShouldFail
+    Invoke-CheckedBuild 'stock.bin' 'Usage' -Options @($reduced, $reduced) -ShouldFail
+    Invoke-CheckedBuild 'stock.bin' 'Usage' -Options @($reduced, '--first-persn') -ShouldFail
+    if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid boss build replaced output.' }
+    Copy-Item -LiteralPath "$root/patches/reduced-boss-health" -Destination 'patches' -Recurse
+    # Independently applied to each known camera baseline at raw row offsets.
+    # Divide 35 HP values by five and assign effect 9981 to 38 ACs. Set maxHpRate to 0.2
+    # on 9981 and hostile marker 2020018, leaving NPCs 11401040 and 11501010 unchanged.
+    $bossDigest = '7C2322B56E2EAF0A21A14BACA7DCDC791A91F963359FD8ADE6352F6A770F0C15'
+    $combinedDigest = '0644BCD781775B2A99EE6D46629C34A6EAACAC2D869A1AABFB06A8CC81D2C1C2'
+    Invoke-CheckedBuild 'stock.bin' $bossDigest -Options $reduced
+    Invoke-CheckedBuild 'stock.bin' $combinedDigest -Options @('--first-person', $reduced)
+    Invoke-CheckedBuild 'stock.bin' $combinedDigest -Options @($reduced, '--first-person')
+    Invoke-CheckedBuild 'stock.bin' $firstPerson -Options '--first-person'
+    Write-Output 'PASS  Reduced boss health works independently with both cameras and either flag order.'
+
+    $previous = (Get-FileHash -LiteralPath $outFile).Hash
+    $kits = '--infinite-repair-kits'
+    Invoke-CheckedBuild 'stock.bin' 'infinite-repair-kits.csv' -Options $kits -ShouldFail
+    $kitFolder = 'patches/infinite-repair-kits'
+    $null = New-Item -ItemType Directory -Path $kitFolder
+    Copy-Item -LiteralPath "$root/$kitFolder/infinite-repair-kits.csv" -Destination $kitFolder
+    Invoke-CheckedBuild 'stock.bin' 'infinite-repair-kits.copies.csv' -Options $kits -ShouldFail
+    Invoke-CheckedBuild 'stock.bin' 'Usage' -Options @($kits, $kits) -ShouldFail
+    if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid repair kit build replaced output.' }
+    Copy-Item -LiteralPath "$root/$kitFolder/infinite-repair-kits.copies.csv" -Destination $kitFolder
+    # Verified against each baseline. Kits 95-99 match stock 90-94 byte for byte.
+    # Only 42 NPC and nine player item IDs change in CharaInitParam, never counts.
+    $kitsDigest = '51B7B3604108A5488ACB8A0999F507B4096E14733EEC6F0E482358323EB2418F'
+    $kitsFirstPerson = 'A222AD7DC55E8D110400014ED453784C1B9D260906FFB3DDD9F302216903B8D0'
+    $kitsReduced = '18B753819F7A5E6918293B1852EACDA2D3726AEA63A13DA417D078C03992C589'
+    $kitsCombined = '37A01A16CB67003227152676AF25342D4A6BBDB5E2633FCFB6C977AC3F702784'
+    Invoke-CheckedBuild 'stock.bin' $kitsDigest -Options $kits
+    Invoke-CheckedBuild 'stock.bin' $kitsFirstPerson -Options @($kits, '--first-person')
+    Invoke-CheckedBuild 'stock.bin' $kitsReduced -Options @($reduced, $kits)
+    Invoke-CheckedBuild 'stock.bin' $kitsCombined -Options @('--first-person', $kits, $reduced)
+    Write-Output 'PASS  Player kits are reusable and NPCs retain consumable kits across all layer combinations.'
     Invoke-CheckedBuild $GamePath $digest -CheckGraphics:$hasGraphics
-    Write-Output 'PASS  Default responsive camera reproduced before and after first person.'
+    Write-Output 'PASS  Default build reproduced before and after all options.'
     if ($hasGraphics) {
         Write-Output 'PASS  Both builds match all 222 decoded CA and vignette overrides.'
         $layout = 'layouts/drawparam.csv'
@@ -107,6 +148,40 @@ try {
     )
     Invoke-CheckedBuild 'stock.bin' $digest
     Write-Output 'PASS  Later layers read earlier values and can restore them.'
+
+    # Both source rows are edited by earlier numbered files. Copies must start from stock.
+    $copyHeader = 'Table,SourceId,Occurrence,NewId,Label'
+    $copies = 'patches/99-test.copies.csv'
+    $source = 'Bullet_Npc,42010701,2,2000000000,Second occurrence'
+    Set-Content -LiteralPath $copies -Value @(
+        $copyHeader, $source,
+        'TentativePlayerParam,1,1,2000000000,Same ID in a different table'
+    )
+    Set-Content -LiteralPath 'patches/92-copy-edits.csv' -Value @(
+        $header,
+        'Bullet_Npc,2000000000,1,life,1,set,2,Edit only the new row',
+        'TentativePlayerParam,2000000000,1,normalLock_MaxDist,450,scale-vanilla,2,Stock baseline'
+    )
+    $copyDigest = 'E1117514553112A122E425BB5698AB3E7283CCBA942D7E33358B57C6209FE78F'
+    Invoke-CheckedBuild 'stock.bin' $copyDigest
+    Write-Output 'PASS  Copies preserve source occurrences and support field edits in multiple tables.'
+
+    $previous = (Get-FileHash -LiteralPath $outFile).Hash
+    $badCopy = 'patches/extra.copies.csv'
+    foreach ($case in @(
+        @{ Row = $source; Message = 'Copy destination Bullet_Npc 2000000000 already exists' }
+        @{ Row = 'TentativePlayerParam,1,1,0,stock'; Message = 'Copy destination TentativePlayerParam 0 already exists' }
+        @{ Row = 'TentativePlayerParam,1,2,123,missing'; Message = 'Missing source row' }
+        @{ Row = 'TentativePlayerParam,2000000000,1,123,chain'; Message = 'Missing source row' }
+        @{ Row = 'Unknown,1,1,123,table'; Message = 'Unknown table' }
+    )) {
+        Set-Content -LiteralPath $badCopy -Value @($copyHeader, $case.Row)
+        Invoke-CheckedBuild 'stock.bin' $case.Message -ShouldFail
+    }
+    if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid copy replaced output.' }
+    Remove-Item -LiteralPath $copies, $badCopy, 'patches/92-copy-edits.csv'
+    Invoke-CheckedBuild 'stock.bin' $digest
+    Write-Output 'PASS  Invalid copies rejected and removing copy layers restores the baseline.'
 
     $previous = (Get-FileHash -LiteralPath $outFile).Hash
     $cases = @(

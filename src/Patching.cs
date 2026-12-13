@@ -11,11 +11,49 @@ internal sealed class Patching
     public int Operations { get; private set; }
     public int Targets => touched.Count;
 
-    public Patching(byte[] binder, string layout)
+    public static Patching Build(byte[] binder, string layout, IEnumerable<string> files)
+    {
+        var paths = files.OrderBy(Path.GetFileName, StringComparer.Ordinal).ThenBy(p => p, StringComparer.Ordinal).ToArray();
+        static bool IsCopy(string path) => path.EndsWith(".copies.csv", StringComparison.OrdinalIgnoreCase);
+
+        // Resolve all sources against clean input, before any field edits or other copies.
+        var tables = Regulation.Index(binder);
+        var copies = new Dictionary<Regulation.Table, Dictionary<int, int>>();
+        foreach (var path in paths.Where(IsCopy))
+        {
+            int count = 0;
+            ReadCsv(path, "Table,SourceId,Occurrence,NewId,Label", c =>
+            {
+                string name = c[0];
+                int id = int.Parse(c[1]), occurrence = int.Parse(c[2]), target = int.Parse(c[3]);
+                if (!tables.TryGetValue(name, out var table))
+                    throw new InvalidDataException($"Unknown table {name}.");
+                if (!table.Rows.TryGetValue((id, occurrence), out int source))
+                    throw new InvalidDataException($"Missing source row {name} {id} occurrence {occurrence}.");
+                if (!copies.TryGetValue(table, out var rows)) copies.Add(table, rows = new());
+                if (table.Rows.ContainsKey((target, 1)) || !rows.TryAdd(target, source))
+                    throw new InvalidDataException($"Copy destination {name} {target} already exists.");
+                if (table.Count + rows.Count > ushort.MaxValue)
+                    throw new InvalidDataException($"Too many rows in {name}.");
+                count++;
+            });
+            Console.WriteLine($"{Path.GetFileName(path)}  {count} row copies");
+        }
+        if (copies.Count > 0)
+        {
+            binder = Regulation.CopyRows(binder, tables.Values, copies);
+            tables = Regulation.Index(binder);
+        }
+        var patcher = new Patching(binder, tables, layout);
+        foreach (var path in paths.Where(path => !IsCopy(path))) patcher.Apply(path);
+        return patcher;
+    }
+
+    private Patching(byte[] binder, Dictionary<string, Regulation.Table> tables, string layout)
     {
         vanilla = binder;
         Data = (byte[])binder.Clone();
-        tables = Regulation.Index(binder);
+        this.tables = tables;
         ReadCsv(layout, "Table,Width,Version,Field,Type,Offset,Bits,Shift", c =>
         {
             int width = int.Parse(c[1]);
@@ -28,7 +66,7 @@ internal sealed class Patching
         });
     }
 
-    public void Apply(string path)
+    private void Apply(string path)
     {
         var seen = new HashSet<(string, int, int, string)>();
         ReadCsv(path, "Table,Id,Occurrence,Field,Expect,Operation,Value,Label", c =>

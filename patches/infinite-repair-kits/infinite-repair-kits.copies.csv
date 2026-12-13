@@ -1,0 +1,7 @@
+Table,SourceId,Occurrence,NewId,Label
+EquipParamGoods,25,1,89,Player presets
+EquipParamGoods,90,1,95,NPC default
+EquipParamGoods,91,1,96,NPC optimization 1
+EquipParamGoods,92,1,97,NPC optimization 2
+EquipParamGoods,93,1,98,NPC optimization 3
+EquipParamGoods,94,1,99,NPC optimization 4
