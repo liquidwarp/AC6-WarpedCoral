@@ -1,7 +1,7 @@
 [CmdletBinding()]
 param(
-    [Parameter(Mandatory, Position=0)]
-    [string]$GamePath,
+    [Parameter(Position=0)]
+    [string]$GamePath = 'E:\SteamLibrary\steamapps\common\ARMORED CORE VI FIRES OF RUBICON\Game',
     [switch]$Test
 )
 $ErrorActionPreference = 'Stop'

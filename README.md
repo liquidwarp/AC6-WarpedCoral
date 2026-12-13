@@ -6,6 +6,11 @@ It carries [FuroCindras’s AC Rebalance 1.17](https://www.nexusmods.com/armored
 
 ## Changes
 
+### Camera
+
+[Layer 40](patches/40-camera.csv) widens vertical FoV (`camFovY`) from **45° to 63°** and moves the camera **7 metres closer** by reducing each `camDistTarget` from 24–27 m to 17–20 m. It changes eight standard `LockCamParam` rows and leaves the other 90 untouched.
+
+
 ### Furo’s AC Rebalance 1.17
 
 The comparisons in this section run from **vanilla 1.07.2 → Furo 1.17**. They describe Furo’s original edits.
@@ -78,7 +83,7 @@ The comparison uses vanilla 1.07.2 as the common starting point. The intermediat
 | Both arrived at the same value | 2 | Keep the P03MLT-06 firing interval at 4 s on both sides. |
 | Both changed it differently | 64 | Recalculate 48 fields and retain Furo’s other 16 values. All 64 conflicts arose in 1.09.1. |
 
-The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the final build retains all 55,911 current rows and changes 7,186 values in 3,316 rows across 18 tables.
+The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the final build retains all 55,911 current rows. Including the camera layer, it changes 7,202 values in 3,324 rows across 19 tables.
 
 ### Where Warped Coral reapplies Furo’s scaling
 
@@ -211,7 +216,7 @@ TentativePlayerParam,0,1,normalLock_MaxDist,1500,set,1200,Normal lock
 TentativePlayerParam,1,1,normalLock_MaxDist,1500,set,1200,Normal lock
 ```
 
-- Find row IDs and examples in the [patch files](patches/). [The field catalog](layouts/10910042.csv) lists supported numeric fields across the 18 edited tables. Use the exact spellings, including `initVellocity`.
+- Find row IDs and examples in the [patch files](patches/). [The field catalog](layouts/10910042.csv) lists supported numeric fields across the 19 edited tables. Use the exact spellings, including `initVellocity`.
 - `Occurrence` starts at 1. Some row IDs occur more than once. For example, the ALLMIND projectile edit at `Bullet_Npc` ID 42010701 targets occurrence 2.
 - `Expect` is the value immediately before this layer. A mismatch stops the build. A field can appear once per file. Later files may override it explicitly.
 - `set` assigns a value. `scale` multiplies the current value. `scale-vanilla` multiplies the clean input value, even after earlier layers. Use decimal points. Integer assignments must be whole numbers within the field range.

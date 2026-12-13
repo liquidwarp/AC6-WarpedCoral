@@ -28,7 +28,12 @@ try {
     Write-Output 'PASS  Original balance layers match the pre-missile baseline.'
 
     Copy-Item -LiteralPath "$root/patches/30-balance-missile-timing.csv" -Destination 'patches'
-    $digest = '740419234EE34B689B4FAE0D6077D80BD2268F009D50E3CF013BDF4EA8B45174'
+    $beforeCamera = '740419234EE34B689B4FAE0D6077D80BD2268F009D50E3CF013BDF4EA8B45174'
+    Invoke-CheckedBuild $GamePath $beforeCamera
+    Write-Output 'PASS  Missile timing matches the pre-camera baseline.'
+
+    Copy-Item -LiteralPath "$root/patches/40-camera.csv" -Destination 'patches'
+    $digest = '97220E27C0674CD61CCDF0A8AA7A835F641FC1EB5B9AB53C7C6C58BD68D3E521'
     Invoke-CheckedBuild $GamePath $digest
     Invoke-CheckedBuild $GamePath $digest
     Write-Output 'PASS  Default layers reproduce the audited decoded binder twice.'

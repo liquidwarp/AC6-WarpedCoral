@@ -2757,6 +2757,8 @@ EquipParamWeapon,1556,9,menu_SrcGenerationImpact_Charge2,u8,1522,0,0
 EquipParamWeapon,1556,9,menu_SrcGenerationResidualImpact_Charge2,u8,1523,0,0
 EquipParamWeapon,1556,9,menu_AtkPowSfxFakeShootCount_Charge2,s16,1524,0,0
 EquipParamWeapon,1556,9,menu_SrcBehaviorId2_StrongMelee,s16,1526,0,0
+LockCamParam,376,7,camDistTarget,f32,0,0,0
+LockCamParam,376,7,camFovY,f32,20,0,0
 MovementAcTypeParam,964,2,disableParam_NT,u8,0,1,0
 MovementAcTypeParam,964,2,disableParam_Product,u8,0,1,1
 MovementAcTypeParam,964,2,jumpHorizontalMaxSpeedKMPH,f32,12,0,0
