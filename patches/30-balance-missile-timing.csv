@@ -1,0 +1,15 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+BehaviorParam_PC,130210000,1,chargeDelayTimeSec,3.9,set,2.1,MISSILE LAUNCHER - BML-G1/P20MLT-04 (Right)
+BehaviorParam_PC,130215000,1,chargeDelayTimeSec,3.9,set,2.1,MISSILE LAUNCHER - BML-G1/P20MLT-04 (Left)
+BehaviorParam_PC,130220000,1,chargeDelayTimeSec,6.5,set,6.1,MISSILE LAUNCHER - BML-G2/P05MLT-10 (Right)
+BehaviorParam_PC,130225000,1,chargeDelayTimeSec,6.5,set,6.1,MISSILE LAUNCHER - BML-G2/P05MLT-10 (Left)
+BehaviorParam_PC,130800000,1,chargeDelayTimeSec,4.4,set,3.1,DUAL MISSILE LAUNCHER - BML-G1/P32DUO-03
+BehaviorParam_PC,130820000,1,chargeDelayTimeSec,3.6,set,2.1,DUAL MISSILE LAUNCHER - BML-G1/P31DUO-02
+EquipParamWeapon,30020100,1,magazineReloadTimeSec,3.8,set,2,MISSILE LAUNCHER - BML-G1/P20MLT-04 (Right)
+EquipParamWeapon,35020100,1,magazineReloadTimeSec,3.8,set,2,MISSILE LAUNCHER - BML-G1/P20MLT-04 (Left)
+EquipParamWeapon,30020200,1,magazineReloadTimeSec,6.4,set,6,MISSILE LAUNCHER - BML-G2/P05MLT-10 (Right)
+EquipParamWeapon,35020200,1,magazineReloadTimeSec,6.4,set,6,MISSILE LAUNCHER - BML-G2/P05MLT-10 (Left)
+EquipParamWeapon,30080000,1,magazineReloadTimeSec,3.5,set,3,DUAL MISSILE LAUNCHER - BML-G1/P32DUO-03 (Right)
+EquipParamWeapon,35080000,1,magazineReloadTimeSec,3.5,set,3,DUAL MISSILE LAUNCHER - BML-G1/P32DUO-03 (Left)
+EquipParamWeapon,30080200,1,magazineReloadTimeSec,3.1,set,2,DUAL MISSILE LAUNCHER - BML-G1/P31DUO-02 (Right)
+EquipParamWeapon,35080200,1,magazineReloadTimeSec,3.1,set,2,DUAL MISSILE LAUNCHER - BML-G1/P31DUO-02 (Left)

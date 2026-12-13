@@ -1,0 +1,49 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+AtkParam_Pc,10200000,1,atkPhysCorrection,54,scale-vanilla,1.125,BURST MACHINE GUN - MA-E-210 ETSUJIN
+AtkParam_Pc,10200000,1,staggerCriticalRate_Phys,28,scale-vanilla,0.30,BURST MACHINE GUN - MA-E-210 ETSUJIN
+AtkParam_Pc,11120000,1,atkObjDamage_Hp,132,scale-vanilla,0.929577464788732,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,atkPa,96,scale-vanilla,0.905660377358491,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,atkThunCorrection,436,scale-vanilla,1.30,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,impactPower,80,scale-vanilla,0.909090909090909,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,PulseSpAtkBonusImpact_Guard,16,scale-vanilla,0.888888888888889,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,PulseSpAtkBonusImpact_JustGuard,16,scale-vanilla,0.888888888888889,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120000,1,residualImpactPower,80,scale-vanilla,0.909090909090909,CORAL RIFLE - IB-C03W1: WLT 011
+AtkParam_Pc,11120005,1,atkObjDamage_Hp,80,scale-vanilla,0.952380952380952,CORAL RIFLE - IB-C03W1: WLT 011 (Blast)
+AtkParam_Pc,11120005,1,atkPa,44,scale-vanilla,0.9166666666666666666666666666,CORAL RIFLE - IB-C03W1: WLT 011 (Blast)
+AtkParam_Pc,11120005,1,atkThunCorrection,46,scale-vanilla,1.30,CORAL RIFLE - IB-C03W1: WLT 011 (Blast)
+AtkParam_Pc,11120005,1,impactPower,36,scale-vanilla,0.9,CORAL RIFLE - IB-C03W1: WLT 011 (Blast)
+AtkParam_Pc,11120005,1,residualImpactPower,36,scale-vanilla,0.9,CORAL RIFLE - IB-C03W1: WLT 011 (Blast)
+AtkParam_Pc,32700000,1,atkPhysCorrection,1088,scale-vanilla,0.864864864864865,STUN NEEDLE LAUNCHER - VE-60SNA
+AtkParam_Pc,32700500,1,atkPhysCorrection,1088,scale-vanilla,0.864864864864865,STUN NEEDLE LAUNCHER - VE-60SNA (Alt)
+EquipParamBooster,60030000,1,assaultBoost_EndSpeedKMH,750,scale-vanilla,1.442307692307692,FLUEGEL/21Z
+EquipParamBooster,60030000,1,assaultBoost_InitSpeedKMH,758,scale-vanilla,1.325174825174825,FLUEGEL/21Z
+EquipParamBooster,60030000,1,assaultBoostSideAvoid_EndSpeedKMH,884,scale-vanilla,2,FLUEGEL/21Z
+EquipParamBooster,60030000,1,assaultBoostSideAvoid_InitSpeedKMH,972,scale-vanilla,2,FLUEGEL/21Z
+EquipParamBooster,60030000,1,dashBoost_EndSpeedKMH,549,scale-vanilla,1.464,FLUEGEL/21Z
+EquipParamBooster,60030000,1,flyBoost_EndSpeedKMH,549,scale-vanilla,1.464,FLUEGEL/21Z
+EquipParamBooster,60070100,1,dashBoost_EndSpeedKMH,569,scale-vanilla,1.451530612244898,IA-C01B: GILLS
+EquipParamBooster,60070100,1,flyBoost_EndSpeedKMH,569,scale-vanilla,1.451530612244898,IA-C01B: GILLS
+EquipParamBooster,63360000,1,assaultBoost_EndSpeedKMH,765,scale-vanilla,1.471153846153846,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,assaultBoost_InitSpeedKMH,874.5,scale-vanilla,1.528846153846154,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,assaultBoostSideAvoid_EndSpeedKMH,902,scale-vanilla,2.040723981900452,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamBooster,63360000,1,assaultBoostSideAvoid_InitSpeedKMH,992,scale-vanilla,2.041152263374486,TANK BUILT-IN - EL-TL-11 FORTALEZA
+EquipParamProtector,50020000,1,weight,11600,scale-vanilla,5,HEAD - NACHTREIHER/44E
+EquipParamProtector,50060000,1,stability,438,scale-vanilla,1.040380047505938,HEAD - EL-TH-10 FIRMEZA
+EquipParamProtector,50080200,1,stability,455,scale-vanilla,1.10,HEAD - EL-PH-00 ALBA
+EquipParamProtector,53080000,1,weight,102950,scale-vanilla,5,LEGS - IB-C03L: HAL 826
+EquipParamProtector,53080100,1,weight,76000,scale-vanilla,5,LEGS - IA-C01L: EPHEMERA
+EquipParamProtector,53170400,1,computed_f03,1029,scale-vanilla,1.284644194756554,LEGS - RC-2000 SPRING CHICKEN
+EquipParamProtector,53170400,1,computed_f12,351800,scale-vanilla,5,LEGS - RC-2000 SPRING CHICKEN
+EquipParamProtector,53170400,1,legs_payload,351800,scale-vanilla,5,LEGS - RC-2000 SPRING CHICKEN
+EquipParamProtector,53170400,1,stability,1029,scale-vanilla,1.284644194756554,LEGS - RC-2000 SPRING CHICKEN
+EquipParamProtector,53360000,1,computed_f03,902,scale-vanilla,1.097323600973236,LEGS - EL-TL-11 FORTALEZA
+EquipParamProtector,53360000,1,stability,1082,scale-vanilla,1.316301703163017,LEGS - EL-TL-11 FORTALEZA
+EquipParamProtector,53360000,1,weight,123250,scale-vanilla,5,LEGS - EL-TL-11 FORTALEZA
+EquipParamWeapon,10020100,1,weight,12250,scale-vanilla,5,MACHINE GUN - MG-014 LUDLOW (Right)
+EquipParamWeapon,10060100,1,magazineReloadTimeSec,7.1,scale-vanilla,1.126984126984127,GRENADE LAUNCHER - DIZZY (Right)
+EquipParamWeapon,10170000,1,magazineReloadTimeSec,2.3,scale-vanilla,0.534883720930233,DETONATING BAZOOKA - 44-141 JVLN ALPHA (Right)
+EquipParamWeapon,15020100,1,weight,12250,scale-vanilla,5,MACHINE GUN - MG-014 LUDLOW (Left)
+EquipParamWeapon,15060100,1,magazineReloadTimeSec,7.1,scale-vanilla,1.126984126984127,GRENADE LAUNCHER - DIZZY (Left)
+EquipParamWeapon,15170000,1,magazineReloadTimeSec,2.3,scale-vanilla,0.534883720930233,DETONATING BAZOOKA - 44-141 JVLN ALPHA (Left)
+EquipParamWeapon,30020100,1,weight,10600,scale-vanilla,5,MISSILE LAUNCHER - BML-G1/P20MLT-04 (Right)
+EquipParamWeapon,35020100,1,weight,10600,scale-vanilla,5,MISSILE LAUNCHER - BML-G1/P20MLT-04 (Left)

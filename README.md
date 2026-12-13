@@ -1,47 +1,127 @@
 # AC6 Warped Coral
 
-A local, offline balance mod for **Armored Core VI on PC, regulation 1.09.1**. It carries [FuroCindras’s AC Rebalance 1.17](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/49) forward from 1.07.2. The goal is to make longer-range firefights effective while retaining newer game fixes.
+A local, offline balance mod for **Armored Core VI on PC, regulation 1.09.1**.
 
-## Build
+It carries [FuroCindras’s AC Rebalance 1.17](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/49) forward from 1.07.2, and makes extra changes on top.
 
-Install the .NET 10 SDK. From the repository root, run this in PowerShell.
+## Changes
 
-```powershell
-.\build.ps1 -GamePath 'E:\SteamLibrary\steamapps\common\ARMORED CORE VI FIRES OF RUBICON'
-```
+### Furo’s AC Rebalance 1.17
 
-`-GamePath` accepts the installation directory, its `Game` directory or the full path to a clean `regulation.bin`. The console entry point also works directly from the repository root.
+The comparisons in this section run from **vanilla 1.07.2 → Furo 1.17**. They describe Furo’s original edits.
 
-```powershell
-dotnet run --project src -c Release -- 'E:\SteamLibrary\steamapps\common\ARMORED CORE VI FIRES OF RUBICON\Game\regulation.bin'
-```
+#### Targeting and effective range
 
-The result is **[artifacts/mod/regulation.bin](artifacts/mod/regulation.bin)**. Each build starts from the supplied file, validates the decoded vanilla data, applies the CSV files in order, then reopens and verifies the entire output before publishing it. A failed patch leaves the previous successful output in place. Game files and saves remain untouched. The original mod, historical game files, Smithbox and third-party packages are unnecessary for a build.
+- **Finding a target.** Both normal lock entries rise from 450 to 1,500. Scan distance increases on 22 heads. MELANDER goes from 380 to 775 and ALBA from 500 to 1,250.
+- **Tracking a target.** Across ten [fire control systems](patches/10-furo-EquipParamFcs.csv), the prediction distance changes from 390 to 1,200. The two tracking transitions move from 120–140 and 250–270 to 390–410 and 790–810. Individual assist values still differ between parts.
+- **Landing a shot.** Initial speed increases on 88 of the 92 [player projectile entries](patches/10-furo-Bullet.csv) where Furo changed it. Faster shots give moving targets less time to dodge. Each projectile still has its own range and lifetime. A lock at 1,500 does not guarantee a hit at that distance.
 
-For offline testing, back up your save and copy the generated file into an isolated Mod Engine 2 profile as `mod/regulation.bin`. Start that profile with `launchmod_armoredcore6.bat`. Keep the Steam installation clean. The mod shares the usual AC6 save location. A second regulation mod needs a field-level merge.
+| Standard shot | Initial speed | Distance before performance falls off (`perfSustainDist`) |
+|---|---:|---:|
+| CURTIS | 620 → 2,750 | 190 → 1,940.75 |
+| HARRIS | 700 → 2,900 | 195 → 2,079 |
+| RANSETSU-RF | 530 → 2,130 | 180 → 945 |
+| TURNER | 550 → 1,900 | 171 → 770 |
+| SCUDDER | 550 → 1,900 | 173 → 857.5 |
+| LUDLOW | 520 → 1,450 | 127 → 507.5 |
+| ETSUJIN | 580 → 2,050 | 117 → 612.5 |
+| VP-66LR | 700 → 3,700 | 200 → 962.5 |
+| ZIMMERMAN | 550 → 1,410 | 102 → 385 |
 
-## What changes in play
+#### Weapon roles and ammunition
 
-Values below compare current vanilla with the default build. They are game parameters. Actual hit rates, tracking and damage depend on the rest of the build and the target.
+| Weapon | What changes | Trade-off |
+|---|---|---|
+| CURTIS | Standard fire uses the charged attack. Magazine reload falls from 2.2 to 1 s. | Magazine size drops from 12 to 5 and total rounds from 420 to 150. Charged attack impact drops from 850 to 425. |
+| HARRIS | Standard fire uses the charged attack. Magazine reload falls from 3 to 1.5 s. | Magazine size drops from 10 to 3 and total rounds from 360 to 90. Charged attack impact drops from 1,250 to 625. |
+| RANSETSU-RF | Default fire becomes a three-shot burst with 0.06 s between shots. | The firing interval field rises from 0.7 to 1 s. |
+| TURNER and SCUDDER | Magazines grow from 18 to 30 and 15 to 25 respectively. Total ammunition rises to 600 and 500. | Both fire faster, so sustained pressure also spends ammunition faster. |
+| LUDLOW and ETSUJIN | LUDLOW gets 50 rounds per magazine and 1,000 total. ETSUJIN gets 24 and 744. | LUDLOW impact drops from 41 to 30. ETSUJIN impact rises from 44 to 48, but its magazine shrinks from 28. |
+| HU-BEN | Total rounds rise from 1,300 to 2,500. The firing interval field drops from 0.05 to 0.01 s. | Recoil buildup doubles from 5 to 10. Cooling and overheat recovery also change. |
+| HALDEMAN and ZIMMERMAN | Single-shot magazines become six- and four-round magazines respectively. | Both get a 0.7 s firing interval. Their stagger bonuses fall from 90 to 27 and 80 to 24. |
 
-| Area | Changes inherited from Furo |
-|---|---|
-| Ranged targeting | Normal lock distance increases from 450 to 1,500. Ten FCS entries get new prediction distances and tracking bands. For example, P01 prediction starts at 1,200 instead of 390. |
-| Rifles and machine guns | Standard HARRIS and CURTIS shots use their charged attack entries. HARRIS has a three-shot magazine, 90 rounds and a 1.5 s reload. TURNER gets a 30-round magazine and 600 rounds. LUDLOW gets 50 and 1,000. |
-| Projectile behavior | Initial speed rises from 700 to 2,900 for HARRIS, 620 to 2,750 for CURTIS and 530 to 1,450 for LUDLOW. Changes also cover range, homing, explosive behavior, firing stances and arcing grenades. |
-| Stagger and armor | Many ranged direct-hit bonus fields drop to roughly 30% of their original values. Furo also changes frame stability, stagger thresholds, damage reactions, scan distance and resistance. |
-| Mobility and load | Faster boosts, revised acceleration, tank speeds and weight curves. LAMMERGEIER hover speed rises from 380 to 500. Most equipment weights scale together with load limits and performance curves. A fivefold raw weight does not mean a fivefold penalty. |
-| Enemies | NPC projectile speeds, attack timing, damage, perception, team attack behavior, HP and defeat scores change. For example, the basic BAWS Guard MT walker entry goes from 102 to 306 HP and its sight distance increases from 450 to 675. |
+The [equipment](patches/10-furo-EquipParamWeapon.csv), [firing behavior](patches/10-furo-BehaviorParam_PC.csv) and [attack action](patches/10-furo-AttackActionParam_PC.csv) tables control different parts of the firing cycle. Magazine reload time and the interval between shots are separate settings.
+
+**Explosives and missiles.** Furo changes the firing stance for LITTLE GEM, MAJESTIC, XUAN-GE, JVLN ALPHA and the three arm grenade launchers. DIZZY gains an arcing trajectory and a longer reload. TRUENO trades homing for a faster initial shot, from 200 to 800. P20MLT-04, P03MLT-06, P05MLT-10 and P31DUO-02 all gain lock range from 500 to 850. P20MLT-04 also cuts lock time from 0.3 to 0.2 s and spacing within a volley from 0.05 to 0.02 s.
+
+#### Stagger, armor and melee
+
+Furo reduces 166 [stagger bonus fields](patches/10-furo-AtkParam_Pc.csv) across four damage types. Of these, 162 land within half a point of 30% of their previous value. For example, TURNER’s physical bonus drops from 85 to 26. This reduces the **extra damage during stagger**. It does not cut ordinary shot damage by 70%.
+
+Stability rises on 58 frame entries and falls on eight. MELANDER legs go from 843 to 1,096, while LAMMERGEIER legs drop from 980 to 851. Melee remains useful for punishing stagger. The pulse blade keeps its stagger bonus, while the laser blade’s charged attack correction falls from 1,450 to 1,170. Furo also changes damage reactions, including 676 player attack entries that switch to the same reaction setting.
+
+#### Movement, load and energy
+
+- **Boosters.** Furo edits 23 booster entries. On ALULA/21E, the ground boost end speed rises from 400 to 600, quick boost from 368 to 736 and assault boost from 545 to 787.5. Actual speed depends on the assembled AC.
+- **Tanks and tetrapods.** BORNEMISSZA ground dash speed rises from 362 to 464 and VE-42B from 316 to 384. FORTALEZA gains speed from 430 to 575 but loses acceleration from 310 to 186. LAMMERGEIER hover speed rises from 380 to 500 and acceleration from 350 to 500.
+- **Weight and load.** Furo multiplies 393 of 410 changed equipment weights by five. Arm and leg load limits, booster weight ratings and [20 performance curves](patches/10-furo-CalcCorrectGraph.csv) change alongside those weights. These curves cover movement, attitude recovery, kick damage and quick boost costs. Compare the assembled build against its new limits before judging a part by its raw weight alone.
+- **Generators.** All 24 generator edits in Furo’s layer concern weight. The energy changes to YABA and VP-20D below come from the game update.
+
+#### Enemy pressure
+
+Furo increases HP on 658 NPC entries and changes 596 defeat scores. Sight distance rises on 607 AI entries, hearing distance on 730, and 616 team attack settings drop to zero. Enemies can engage earlier and attack together. Of 154 NPC projectile entries with edited initial speeds, 152 get faster.
+
+For example, the BAWS Guard MT walker with a kinetic gun goes from 102 to 306 HP. Its sight distance increases from 450 to 675 and its projectile speed from 300 to 1,300. The longer opening distance gives you more time to choose a target, but the return fire arrives sooner.
 
 ## Updating Furo’s balance for 1.09.1
 
-The [first layer](patches/) records every one of the 7,176 field edits measured between vanilla 1.07.2 and Furo 1.17. Original assignments are separated by table. Their `Expect` column checks the **current** vanilla value. The [second layer](patches/20-rebalance-1.09.1.csv) revises 13 of these edits using the current vanilla values. These 13 choices are Warped Coral’s interpretation of Furo’s patterns.
+Warped Coral starts with a clean **1.09.1** file. The [first layer](patches/) applies Furo’s 7,176 original field edits, grouped by table. Each `Expect` value checks the 1.09.1 starting value. The [second layer](patches/20-update-furo-1.09.1.csv) recalculates 48 fields covering attacks, impact, reloads, weight, load limits, booster speeds and frame stability. The [third layer](patches/30-balance-missile-timing.csv) aligns magazine reloads and charge delays with Furo’s firing intervals on four missile launchers.
+
+### How the versions fit together
+
+The comparison uses vanilla 1.07.2 as the common starting point. The intermediate 1.08.1 file shows when each official change first appeared.
+
+| Change since 1.07.2 | Fields | Result before the missile timing layer |
+|---|---:|---|
+| Only Furo changed it | 7,110 | Apply Furo’s value. |
+| Only FromSoftware changed it | 103 | Keep 41 changes from 1.08.1 and 62 from 1.09.1. |
+| Both arrived at the same value | 2 | Keep the P03MLT-06 firing interval at 4 s on both sides. |
+| Both changed it differently | 64 | Recalculate 48 fields and retain Furo’s other 16 values. All 64 conflicts arose in 1.09.1. |
+
+The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the final build retains all 55,911 current rows and changes 7,186 values in 3,316 rows across 18 tables.
+
+### Where Warped Coral reapplies Furo’s scaling
+
+**LUDLOW illustrates the three decisions.** Furo increased projectile speed from 520 to 1,450. Vanilla later raised it to 530. Warped Coral keeps 1,450, takes vanilla’s recoil reduction from 4 to 3, and scales the new weight of 2,350 by five to get 11,750 per hand.
+
+The tables below cover 20 weapon fields and ten weight and load fields. The default rule is **vanilla 1.09.1 × (Furo 1.17 ÷ vanilla 1.07.2)**. ETSUJIN’s stagger bonus and the two WLT 011 attack corrections use the fixed multipliers described below. Integer fields round ties to even. Reloads retain floating-point precision and are shown to two decimal places.
+
+#### Attack power, stagger and reloads
 
 | Target | Vanilla 1.07.2 | Vanilla 1.09.1 | Furo 1.17 | Warped Coral |
 |---|---:|---:|---:|---:|
+| ETSUJIN physical attack correction | 48 | 45 | 54 | 51 |
 | ETSUJIN physical stagger bonus | 95 | 80 | 28 | 24 |
+| VE-60SNA physical attack correction, both variants | 1,258 | 1,398 | 1,088 | 1,209 |
+| DIZZY magazine reload, both hands | 6.3 s | 5.6 s | 7.1 s | 6.31 s |
+| JVLN ALPHA magazine reload, both hands | 4.3 s | 4.1 s | 2.3 s | 2.19 s |
+
+ETSUJIN keeps Furo’s 12.5% boost to ordinary attack power correction and applies a 0.30 multiplier to the newer stagger bonus. VE-60SNA keeps Furo’s 13.5% reduction relative to vanilla. DIZZY still reloads more slowly than current vanilla, and JVLN ALPHA still reloads faster.
+
+#### WLT 011 regular fire
+
+Vanilla shifted damage and impact from the blast to the projectile. Warped Coral keeps the 1.30 attack correction multiplier for each component and scales the other fields individually. Charged shots keep Furo’s tuning.
+
+| Target | Vanilla 1.07.2 | Vanilla 1.09.1 | Furo 1.17 | Warped Coral |
+|---|---:|---:|---:|---:|
 | WLT 011 regular projectile attack correction | 335 | 355 | 436 | 462 |
+| Projectile impact and accumulative impact | 88 | 98 | 80 | 89 |
+| Projectile pulse armor damage | 106 | 118 | 96 | 107 |
+| Projectile bonus impact against guard and initial guard | 18 | 20 | 16 | 18 |
+| Projectile object damage | 142 | 154 | 132 | 143 |
 | WLT 011 regular blast attack correction | 35 | 25 | 46 | 32 |
+| Blast impact and accumulative impact | 40 | 35 | 36 | 32 |
+| Blast pulse armor damage | 48 | 42 | 44 | 38 |
+| Blast object damage | 84 | 78 | 80 | 74 |
+
+For example, blast pulse armor damage scales to 42 × 44 ÷ 48 = 38.5, which rounds to 38. The two blast guard bonuses stay at vanilla’s updated value of 7.
+
+#### Weight and load
+
+Both hands or shoulders count separately, and SPRING CHICKEN has two matching load fields.
+
+| Target | Vanilla 1.07.2 | Vanilla 1.09.1 | Furo 1.17 | Warped Coral |
+|---|---:|---:|---:|---:|
 | NACHTREIHER/44E weight | 2,320 | 2,120 | 11,600 | 10,600 |
 | HAL 826 leg weight | 20,590 | 20,190 | 102,950 | 100,950 |
 | EPHEMERA leg weight | 15,200 | 14,560 | 76,000 | 72,800 |
@@ -50,19 +130,80 @@ The [first layer](patches/) records every one of the 7,176 field edits measured 
 | LUDLOW weight, both hands | 2,450 | 2,350 | 12,250 | 11,750 |
 | P20MLT-04 weight, both sides | 2,120 | 1,770 | 10,600 | 8,850 |
 
-The scale factors are 0.30 for the ETSUJIN bonus, 1.30 for the two WLT 011 corrections and 5 for eight weights and two load fields. Integer scaling rounds ties to even. The two WLT values therefore round from 461.5 to 462 and 32.5 to 32.
+All eight weight fields and both SPRING CHICKEN load fields follow the original fivefold scale. Applying it to the new values preserves the official weight reductions and the increase in carrying capacity.
 
-The three-way comparison identified 7,110 Furo-only fields, 103 official-only fields, two identical changes and 64 divergent changes. The default build keeps Furo’s values for the other 51 conflicts, including projectile speeds, booster speeds, DIZZY and JVLN ALPHA reloads and missile behavior timings. The two shared P03MLT-06 reload edits are harmless assignments of the existing value.
+### Booster speed and frame stability
 
-Current vanilla supplies all 103 official-only changes and the added effect row `SpEffectParam 5355`. Examples include LUDLOW recoil of 3, VERRILL hover speed of 340, FIRMEZA head AP of 750 and VP-20D capacity of 3,840. The default build preserves all 55,911 rows in all 257 tables. It changes 7,174 distinct values in 3,316 rows across 18 tables.
+For each speed and stability field except ALBA, Warped Coral takes **vanilla 1.09.1 × (Furo 1.17 ÷ vanilla 1.07.2)**. The CSV stores each ratio as a `scale-vanilla` factor. The tables round fractional results to three decimal places for display. The build retains floating-point precision for speeds and computed fields and rounds integer stability to the nearest whole point.
 
-### What still needs playtesting
+| Booster and speed | Vanilla 1.07.2 | Vanilla 1.09.1 | Furo 1.17 | Warped Coral |
+|---|---:|---:|---:|---:|
+| FLUEGEL ground and air end speed | 375 | 386 | 549 | 565.104 |
+| FLUEGEL assault boost start | 572 | 581 | 758 | 769.927 |
+| FLUEGEL assault boost end | 520 | 528 | 750 | 761.538 |
+| FLUEGEL assault boost side dodge start | 486 | 494 | 972 | 988 |
+| FLUEGEL assault boost side dodge end | 442 | 449 | 884 | 898 |
+| GILLS ground and air end speed | 392 | 396 | 569 | 574.806 |
+| FORTALEZA assault boost start | 572 | 594 | 874.5 | 908.135 |
+| FORTALEZA assault boost end | 520 | 540 | 765 | 794.423 |
+| FORTALEZA assault boost side dodge start | 486 | 505 | 992 | 1,030.782 |
+| FORTALEZA assault boost side dodge end | 442 | 459 | 902 | 936.692 |
 
-The file comparison verifies data, not live combat. In AC Test, check sustained fire and lock behavior at multiple distances. Compare P20MLT-04 and P31DUO-02 reload cycles against their displayed timings because the behavior and equipment fields changed separately. Check WLT 011 direct and blast damage together, and test stagger recovery in an AC duel. The runtime purpose of effect 5355 remains unverified.
+| Frame and field | Vanilla 1.07.2 | Vanilla 1.09.1 | Furo 1.17 | Warped Coral |
+|---|---:|---:|---:|---:|
+| FIRMEZA head stability | 421 | 431 | 438 | 448 |
+| ALBA head stability | 465 | 485 | 455 | 534 |
+| SPRING CHICKEN leg stability | 801 | 841 | 1,029 | 1,080 |
+| SPRING CHICKEN `computed_f03` | 801 | 841 | 1,029 | 1,080.386 |
+| FORTALEZA leg stability | 822 | 842 | 1,082 | 1,108 |
+| FORTALEZA `computed_f03` | 822 | 842 | 902 | 923.946 |
 
-## Add a patch
+**ALBA** follows the 10% head stability increase. Furo’s 455 is consistent with applying 1.10 to the earlier 1.01 value of 414. Using 455 ÷ 465 would carry a reduction forward. Warped Coral instead applies 1.10 to 485, which rounds to 534.
 
-Create a UTF-8 CSV such as `patches/30-personal.csv`. The builder reads only direct children of `patches/`, in ordinal filename order. Use zero-padded prefixes. For example, this optional layer brings both normal lock entries down to 1,200.
+**FORTALEZA** has different ratios for stability and `computed_f03`. Each retains its own ratio. Ground and air speeds on FLUEGEL and GILLS also occupy separate fields, giving 12 booster edits and six frame edits in total.
+
+### Official changes carried forward unchanged
+
+**[1.08.1](https://en.bandainamcoent.eu/armored-core/news/armored-core-vi-fires-of-rubicon-patch-notes-1081)** raised BASHO core booster efficiency from 119 to 121, NACHTREIHER/42E AP from 3,360 to 3,460 and VE-42A AP from 5,700 to 5,900. The other 38 fields contain newer data in 36 frame entries and two player settings. Their purpose is unconfirmed, so the build preserves the bytes.
+
+**[1.09.1](https://en.bandainamcoent.eu/armored-core/news/armored-core-vi-fires-of-rubicon-patch-notes-109)** contributes the following changes among its 62 fields that Furo left untouched. Each arrow goes from the old value to the value in both current vanilla and Warped Coral.
+
+| System | Retained changes |
+|---|---|
+| Ranged fire and cooling | LUDLOW recoil 4 → 3. VE-66LRA heat per shot 205 → 190. WLT 011 cooling per second 180 → 190. APERITIF magazine reload 6.5 → 6 s. |
+| Generators | YABA energy recovery per second 3,000 → 3,160 and recovery delay 0.92 → 0.78 s. VP-20D capacity 3,720 → 3,840 and recovery delay 1.4 → 1.21 s. |
+| Frame durability | FIRMEZA head AP 620 → 750, HAL 826 leg AP 4,120 → 4,320 and VERRILL AP 5,250 → 5,650. WRECKER, VERRILL and LAMMERGEIER also retain revised defense values. |
+| Movement and energy | VERRILL hover speed 320 → 340 and acceleration 250 → 270. ALULA upward boost consumption 760 → 700. FORTALEZA quick boost cost 720 → 680. HAL 826 leg EN load 385 → 345. |
+| Shields | VP-61PS initial guard damage reduction 78 → 72 across four damage types. SU-R8 EN load 323 → 258 and initial guard duration 0.2 → 0.3 s, with longer heat delays. |
+
+### Where Furo’s tuning takes precedence
+
+After the first two layers, 16 conflicts retain Furo’s values. These cover four missile behavior fields and 12 projectile speeds. The missile layer then revises P31DUO-02’s charge delay. The other three behavior fields and all 12 projectile speeds keep Furo’s values.
+
+| Setting | Vanilla 1.07.2 | Vanilla 1.09.1 | Furo 1.17 and Warped Coral |
+|---|---:|---:|---:|
+| WLT 011 regular projectile speed | 650 | 700 | 3,400 |
+| JVLN ALPHA projectile speed | 360 | 385 | 750 |
+| VE-60SNA projectile speed | 500 | 550 | 1,500 |
+
+### Missile timing corrections
+
+[Layer 30](patches/30-balance-missile-timing.csv) keeps each launcher’s firing interval, sets magazine reload to the same duration and sets charge delay 0.1 s higher. The arrows show the change from the first two layers to the final build. Both shoulders use these values.
+
+| Launcher | Firing interval | Magazine reload | Charge delay |
+|---|---:|---:|---:|
+| P20MLT-04 | 2 s | 3.8 → 2 s | 3.9 → 2.1 s |
+| P31DUO-02 | 2 s | 3.1 → 2 s | 3.6 → 2.1 s |
+| P05MLT-10 | 6 s | 6.4 → 6 s | 6.5 → 6.1 s |
+| P32DUO-03 | 3 s | 3.5 → 3 s | 4.4 → 3.1 s |
+| P03MLT-06 (unchanged) | 4 s | 4 s | 4.1 s |
+| Vvc-703PM (unchanged) | 4.2 s | 4.2 s | 4.3 s |
+
+The four launchers have eight magazine entries in `EquipParamWeapon` and six charge-delay entries in `BehaviorParam_PC`. Each DUO model shares one behavior between shoulders. The 14 edits leave lock time, spacing within a volley and damage untouched. Charge delay controls when charging can begin. Actual time between volleys still needs an in-game test.
+
+## Patches
+
+The builder reads direct children of `patches/`, in ordinal filename order. Use zero-padded prefixes. For example, this optional layer brings both normal lock entries down to 1,200.
 
 ```csv
 Table,Id,Occurrence,Field,Expect,Operation,Value,Label
@@ -75,16 +216,6 @@ TentativePlayerParam,1,1,normalLock_MaxDist,1500,set,1200,Normal lock
 - `Expect` is the value immediately before this layer. A mismatch stops the build. A field can appear once per file. Later files may override it explicitly.
 - `set` assigns a value. `scale` multiplies the current value. `scale-vanilla` multiplies the clean input value, even after earlier layers. Use decimal points. Integer assignments must be whole numbers within the field range.
 - `Label` is descriptive and may be empty. Quote any CSV value containing commas. The example is optional and is not included in the default build.
-
-## Verify and maintain
-
-```powershell
-.\build.ps1 -GamePath 'E:\SteamLibrary\steamapps\common\ARMORED CORE VI FIRES OF RUBICON' -Test
-```
-
-The tests rebuild the shipped 10 and 20 layers in isolation, compare the full decoded SHA-256 twice, exercise ordered overrides and check ten failure cases. Extra personal layers are included in your normal build and excluded from the reference test. Encrypted files use a fresh IV, so compare the printed decoded hash across builds. If you deliberately change the shipped balance, review the field differences before updating the reference digest in [the tests](tests/Test-Build.ps1).
-
-The builder supports the checked PC regulation only. It verifies the decoded 1.09.1 binder against the audited digest before using its row layout. For a future patch, compare old vanilla, new vanilla and the mod at field level, review row structure and duplicate IDs, update the field catalog and expected values, then refresh the version and hashes. Avoid bypassing the input check.
 
 ## Credits and provenance
 

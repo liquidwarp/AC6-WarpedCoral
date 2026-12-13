@@ -10,7 +10,7 @@ $dir = Join-Path $parent $folder
 $null = New-Item -ItemType Directory -Path $dir
 $null = New-Item -ItemType Directory -Path "$dir/patches"
 Copy-Item -LiteralPath "$root/layouts" -Destination $dir -Recurse
-Get-ChildItem -Path "$root/patches/10-furo-*.csv","$root/patches/20-rebalance-1.09.1.csv" |
+Get-ChildItem -Path "$root/patches/10-furo-*.csv","$root/patches/20-update-furo-1.09.1.csv" |
     Copy-Item -Destination "$dir/patches"
 
 function Invoke-CheckedBuild([string]$Source, [string]$Expected, [switch]$ShouldFail) {
@@ -23,7 +23,12 @@ function Invoke-CheckedBuild([string]$Source, [string]$Expected, [switch]$Should
 Push-Location -LiteralPath $dir
 try {
     $outFile = 'artifacts/mod/regulation.bin'
-    $digest = 'ED381DDE21DE67AF4CAB0D6873384AC74E2EFCB9AA629C99F99DEC1E4652A8DA'
+    $beforeMissiles = 'D54F6775050610A303714CEB15C7A5254D646A3177789910B5ABBB54031CA41D'
+    Invoke-CheckedBuild $GamePath $beforeMissiles
+    Write-Output 'PASS  Original balance layers match the pre-missile baseline.'
+
+    Copy-Item -LiteralPath "$root/patches/30-balance-missile-timing.csv" -Destination 'patches'
+    $digest = '740419234EE34B689B4FAE0D6077D80BD2268F009D50E3CF013BDF4EA8B45174'
     Invoke-CheckedBuild $GamePath $digest
     Invoke-CheckedBuild $GamePath $digest
     Write-Output 'PASS  Default layers reproduce the audited decoded binder twice.'
