@@ -8,7 +8,16 @@ Warped Coral brings [FuroCindras’s AC Rebalance 1.17](https://www.nexusmods.co
 
 ### Camera
 
-[Layer 40](patches/40-camera.csv) widens vertical FoV (`camFovY`) from **45° to 63°** and moves the camera **7 metres closer** by reducing each `camDistTarget` from 24–27 m to 17–20 m. It changes eight standard `LockCamParam` rows and leaves the other 90 untouched.
+| Build command | Camera | Vertical FoV | Distance |
+|---|---|---:|---:|
+| `.\build.ps1` | Responsive third person (default) | 63° | 17–20 m |
+| `.\build.ps1 -FirstPerson` | First person | 89° | 0.1 m |
+
+Both commands write to `artifacts/mod` for [WarpedCoral.me3](WarpedCoral.me3). Run `.\build.ps1` again to return to third person. Add `-Test` to either command to verify both modes in a separate folder.
+
+**Responsive third person.** [Layer 40](patches/40-camera.csv) widens vertical FoV from 45° and moves the camera 7 m closer. [Layer 70](patches/70-responsive-camera.csv) tightens lateral, forward and backward tracking during normal movement, boosts and quick boosts. Each follow rate moves one third of the way from vanilla toward 0.95, rounded to two decimal places. For example, forward quick boost goes from 0.11 to 0.39 and lateral quick boost from 0.22 to 0.46. These layers cover eight standard `LockCamParam` rows and leave the other 90 untouched.
+
+**First person.** The [optional layer](patches/first-person/first-person.csv) overrides all 98 original camera profiles. It sets the camera target 14 m above the AC origin, disables shoulder framing and sets lateral, forward and backward follow rates to 0.95. The 89° vertical FoV gives about 120° horizontally at 16:9. This layer also disables camera fading across all 62 `ChrModelParam` entries, including NPCs. Movement, balance and graphics are identical in both modes.
 
 ### Chromatic aberration and vignette
 
@@ -128,7 +137,7 @@ The comparison uses vanilla 1.07.2 as the common starting point. The intermediat
 | Both arrived at the same value | 2 | Keep the P03MLT-06 firing interval at 4 s on both sides. |
 | Both changed it differently | 64 | Recalculate 48 fields and retain Furo’s other 16 values. All 64 conflicts arose in 1.09.1. |
 
-The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the final build retains all 55,911 current rows. Including the camera, movement and energy layers, it changes 7,547 values in 3,340 rows across 20 tables.
+The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the default build retains all 55,911 current rows. Including the camera, movement and energy layers, it changes 7,619 values in 3,340 rows across 20 tables.
 
 ### Where Warped Coral reapplies Furo’s scaling
 
@@ -253,7 +262,9 @@ The four launchers have eight magazine entries in `EquipParamWeapon` and six cha
 
 ## Patches
 
-The builder reads direct children of `patches/`, in ordinal filename order. Use zero-padded prefixes. For example, this optional layer brings both normal lock entries down to 1,200.
+The builder reads CSV files directly under `patches/`. With `-FirstPerson` (or `--first-person` after the input path in the .NET CLI), it also loads the [first-person field edits](patches/first-person/first-person.csv). Both modes edit existing rows only.
+
+Field edits run in ordinal filename order. Use zero-padded prefixes for the numbered layers. The optional first-person layer sorts after them. For example, this optional layer brings both normal lock entries down to 1,200.
 
 ```csv
 Table,Id,Occurrence,Field,Expect,Operation,Value,Label
@@ -261,7 +272,7 @@ TentativePlayerParam,0,1,normalLock_MaxDist,1500,set,1200,Normal lock
 TentativePlayerParam,1,1,normalLock_MaxDist,1500,set,1200,Normal lock
 ```
 
-- Find row IDs and examples in the [patch files](patches/). [The field catalog](layouts/10910042.csv) lists supported numeric fields across the 20 edited tables. Use the exact spellings, including `initVellocity`.
+- Find row IDs and examples in the [patch files](patches/). [The field catalog](layouts/10910042.csv) lists supported numeric fields across 21 tables, including the optional model fade setting. Use the exact spellings, including `initVellocity`.
 - `Occurrence` starts at 1. Some row IDs occur more than once. For example, the ALLMIND projectile edit at `Bullet_Npc` ID 42010701 targets occurrence 2.
 - `Expect` is the value immediately before this layer. A mismatch stops the build. A field can appear once per file. Later files may override it explicitly.
 - `set` assigns a value. `scale` multiplies the current value. `scale-vanilla` multiplies the clean input value, even after earlier layers. Use decimal points. Integer assignments must be whole numbers within the field range.
@@ -269,6 +280,7 @@ TentativePlayerParam,1,1,normalLock_MaxDist,1500,set,1200,Normal lock
 
 ## Credits and provenance
 
+- [120 FOV (RECOMMENDED) 1.0.1](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/305) supplied the reference camera and character fade settings for first person. The build uses the local CSV layers and needs no separate mod download.
 - [ACVI Raw Graphics 1.0.1](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/121) supplied the reference `CA + Vignette` preset. Smithbox 3.0.0 supplied the AC6 file dictionary and Data0 public key. Neither download is needed to build.
 - [NEXT Movement Regulation 1.4.9](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/34) supplied the 82 changes in layer 60, compared against vanilla 1.06.1 and adapted to 1.09.1.
 - [Struggle Inc. 1.0](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/310) supplied the movement changes in layer 50, compared against vanilla 1.09.1.

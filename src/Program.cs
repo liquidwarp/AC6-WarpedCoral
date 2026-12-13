@@ -2,9 +2,10 @@ using System.Globalization;
 using System.Security.Cryptography;
 
 CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
-if (args.Length != 1)
+bool firstPerson = args is [_, "--first-person"];
+if (args.Length != 1 && !firstPerson)
 {
-    Console.Error.WriteLine("Usage from repository root: dotnet run --project src -- <game folder or regulation.bin>");
+    Console.Error.WriteLine("Usage from repository root: dotnet run --project src -- <game folder or regulation.bin> [--first-person]");
     return 2;
 }
 
@@ -17,10 +18,11 @@ try
         throw new InvalidDataException("The input cannot also be the output.");
 
     var (header, binder) = Regulation.Read(input, requireVanilla: true);
-    var patcher = new Patching(binder, $"layouts/{Regulation.Version}.csv");
-    var files = Directory.GetFiles("patches", "*.csv").Order(StringComparer.Ordinal).ToArray();
+    var files = Directory.GetFiles("patches", "*.csv");
     if (files.Length == 0) throw new InvalidDataException("No CSV files in patches.");
-    foreach (var path in files) patcher.Apply(path);
+    if (firstPerson) files = [.. files, "patches/first-person/first-person.csv"];
+    var patcher = new Patching(binder, $"layouts/{Regulation.Version}.csv");
+    foreach (var path in files.OrderBy(Path.GetFileName, StringComparer.Ordinal)) patcher.Apply(path);
 
     string mod = Directory.CreateDirectory(Path.GetDirectoryName(output)!).FullName;
     Graphics.Publish(Path.GetDirectoryName(input)!, Path.Combine(mod, "param", "drawparam"));

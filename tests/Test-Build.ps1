@@ -13,8 +13,9 @@ Copy-Item -LiteralPath "$root/layouts" -Destination $dir -Recurse
 Get-ChildItem -Path "$root/patches/10-furo-*.csv","$root/patches/20-update-furo-1.09.1.csv" |
     Copy-Item -Destination "$dir/patches"
 
-function Invoke-CheckedBuild([string]$Source, [string]$Expected, [switch]$ShouldFail, [switch]$CheckGraphics) {
-    $result = (& dotnet $Builder $Source 2>&1 | Out-String)
+function Invoke-CheckedBuild([string]$Source, [string]$Expected, [switch]$ShouldFail, [switch]$CheckGraphics,
+                             [string[]]$Options = @()) {
+    $result = (& dotnet $Builder $Source @Options 2>&1 | Out-String)
     if (($LASTEXITCODE -ne 0) -ne $ShouldFail.IsPresent -or !$result.Contains($Expected)) {
         throw "Expected '$Expected'. Builder returned $LASTEXITCODE. $result"
     }
@@ -64,10 +65,26 @@ try {
     Copy-Item -LiteralPath "$root/patches/60-next-movement.csv" -Destination 'patches'
     # Independently verified against the previous binder with NEXT's 82 selected
     # changes scaled from its 1.06.1 baseline to our 1.09.1 values.
-    $digest = '6AF252A025A7E7322DF3A4A1F6B02F362A627C92FAC08FDF82DEEB41A938BBC0'
+    $beforeResponsive = '6AF252A025A7E7322DF3A4A1F6B02F362A627C92FAC08FDF82DEEB41A938BBC0'
+    Invoke-CheckedBuild 'stock.bin' $beforeResponsive
+    Write-Output 'PASS  NEXT changes match the pre-responsive baseline.'
+
+    Copy-Item -LiteralPath "$root/patches/70-responsive-camera.csv" -Destination 'patches'
+    # Nine follow rates per standard row, one third toward 0.95, rounded to hundredths.
+    $digest = '37CBDD7B8A5B48B0FBF689B0931ADDAB51DD6DB698DBC976CCB2C92439A3B865'
     Invoke-CheckedBuild $GamePath $digest -CheckGraphics:$hasGraphics
+    $previous = (Get-FileHash -LiteralPath $outFile).Hash
+    Invoke-CheckedBuild 'stock.bin' 'first-person.csv' -Options '--first-person' -ShouldFail
+    Invoke-CheckedBuild 'stock.bin' 'Usage' -Options '--first-persn' -ShouldFail
+    if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid camera build replaced output.' }
+    Copy-Item -LiteralPath "$root/patches/first-person" -Destination 'patches' -Recurse
+    # Independently computed by copying the 98 stock camera IDs and 62 model
+    # payloads from the 120 FOV download into the default binder without resizing.
+    $firstPerson = 'B8F5FB58AF47070E80FB0A654BC6317855D6130C3A8A52C0AF3A62D64EF4B99E'
+    Invoke-CheckedBuild 'stock.bin' $firstPerson -Options '--first-person'
+    Write-Output 'PASS  First person matches the reference camera and model settings.'
     Invoke-CheckedBuild $GamePath $digest -CheckGraphics:$hasGraphics
-    Write-Output 'PASS  Default layers reproduce the audited decoded binder twice.'
+    Write-Output 'PASS  Default responsive camera reproduced before and after first person.'
     if ($hasGraphics) {
         Write-Output 'PASS  Both builds match all 222 decoded CA and vignette overrides.'
         $layout = 'layouts/drawparam.csv'
