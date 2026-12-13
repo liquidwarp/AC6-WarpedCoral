@@ -11,6 +11,28 @@ It carries [FuroCindras’s AC Rebalance 1.17](https://www.nexusmods.com/armored
 [Layer 40](patches/40-camera.csv) widens vertical FoV (`camFovY`) from **45° to 63°** and moves the camera **7 metres closer** by reducing each `camDistTarget` from 24–27 m to 17–20 m. It changes eight standard `LockCamParam` rows and leaves the other 90 untouched.
 
 
+### Momentum, braking and landings
+
+[Layer 50](patches/50-struggle-movement.csv) applies all 263 changes from Struggle Inc. 1.0’s `MovementAcTypeParam` across 19 profiles. It preserves Furo’s six tank and tetrapod edits and leaves Warped Coral’s booster speeds and energy costs intact.
+
+| Setting | Before layer 50 | With layer 50 |
+|---|---:|---:|
+| Horizontal airborne braking | 20 or 60 | 10 or 30 |
+| Upward airborne braking | 15 | 3.75 |
+| High-speed landing braking | 125 or 60 | 62.5 or 30 |
+| Slow / fast landing brake thresholds | 55 / 56–60 | 27.5 / 112–120 |
+| Airborne direction reversal braking | 0 | 5 |
+| Secondary ground boost acceleration | 100 | 50 |
+| Velocity feedback rate | 0.1 | 0.01 |
+| Maximum upward jump speed | 100–220 | 200–440 |
+| Maximum upward quick boost speed | 100 | 50 |
+| Upward quick boost acceleration | 200 or 300 | 100 or 150 |
+| Minimum landing stiffness | 0.05 or 0.15 s | 0.15 or 0.45 s |
+| Maximum landing stiffness | 0.5 s | 4 s |
+| Speed threshold for maximum stiffness | 350 or 500 | 1,000 |
+
+Values vary by profile. The 4-second setting is the upper limit for hard landings.
+
 ### Furo’s AC Rebalance 1.17
 
 The comparisons in this section run from **vanilla 1.07.2 → Furo 1.17**. They describe Furo’s original edits.
@@ -83,7 +105,7 @@ The comparison uses vanilla 1.07.2 as the common starting point. The intermediat
 | Both arrived at the same value | 2 | Keep the P03MLT-06 firing interval at 4 s on both sides. |
 | Both changed it differently | 64 | Recalculate 48 fields and retain Furo’s other 16 values. All 64 conflicts arose in 1.09.1. |
 
-The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the final build retains all 55,911 current rows. Including the camera layer, it changes 7,202 values in 3,324 rows across 19 tables.
+The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the final build retains all 55,911 current rows. Including the camera and movement layers, it changes 7,465 values in 3,339 rows across 19 tables.
 
 ### Where Warped Coral reapplies Furo’s scaling
 
@@ -224,6 +246,7 @@ TentativePlayerParam,1,1,normalLock_MaxDist,1500,set,1200,Normal lock
 
 ## Credits and provenance
 
+- [Struggle Inc. 1.0](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/310) supplied the movement changes in layer 50, compared against vanilla 1.09.1.
 - [FuroCindras, Furo’s AC Rebalance 1.17](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/49?tab=files) supplied the original balance changes. This is an independent local adaptation.
 - [ACVI Regulation Archive](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/103) supplied the historical 1.07.2 and 1.08.1 comparison files. Archived 1.09.1 matched Steam build 21034069.
 - [Paramdex AC6 definitions](https://github.com/soulsmods/Paramdex/tree/ff7245e524329bc3eab00036723d2bd53384cedf/AC6) supplied field names, types and layout information. [SoulsFormatsNEXT](https://github.com/soulsmods/SoulsFormatsNEXT/blob/master/SoulsFormats/Utilities/Cryptography/RegulationDecryptor.cs) documents AC6 regulation handling.

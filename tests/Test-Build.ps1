@@ -33,7 +33,14 @@ try {
     Write-Output 'PASS  Missile timing matches the pre-camera baseline.'
 
     Copy-Item -LiteralPath "$root/patches/40-camera.csv" -Destination 'patches'
-    $digest = '97220E27C0674CD61CCDF0A8AA7A835F641FC1EB5B9AB53C7C6C58BD68D3E521'
+    $beforeMovement = '97220E27C0674CD61CCDF0A8AA7A835F641FC1EB5B9AB53C7C6C58BD68D3E521'
+    Invoke-CheckedBuild $GamePath $beforeMovement
+    Write-Output 'PASS  Camera layer matches the pre-movement baseline.'
+
+    Copy-Item -LiteralPath "$root/patches/50-struggle-movement.csv" -Destination 'patches'
+    # Independently derived by copying the 263 changed MovementAcTypeParam values
+    # from Struggle Inc. 1.0 FULL into the pre-movement baseline.
+    $digest = 'E43AF915C635E55B0B45A4570BCBA24267604EBF52EF7018B0F027D3505A1CB8'
     Invoke-CheckedBuild $GamePath $digest
     Invoke-CheckedBuild $GamePath $digest
     Write-Output 'PASS  Default layers reproduce the audited decoded binder twice.'

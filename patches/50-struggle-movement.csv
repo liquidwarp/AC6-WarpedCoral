@@ -1,0 +1,264 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+MovementAcTypeParam,0,1,jumpUpperMaxSpeedKMPH,100,set,200,Default
+MovementAcTypeParam,0,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,Default
+MovementAcTypeParam,0,1,landingHorizontalBrakeUseFastKMH,56,set,112,Default
+MovementAcTypeParam,0,1,landingHorizontalFastBrakeMPSS,125,set,62.5,Default
+MovementAcTypeParam,0,1,flyHorizontalBrakeMPSS,20,set,10,Default
+MovementAcTypeParam,0,1,flyUpBrakeMPSS,15,set,3.75,Default
+MovementAcTypeParam,0,1,quickBoostUpperMaxSpeedKMPH,100,set,50,Default
+MovementAcTypeParam,0,1,quickBoostUpperAccelMPSS,200,set,100,Default
+MovementAcTypeParam,0,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,Default
+MovementAcTypeParam,0,1,boostMoveSubGroundAccelMPSS,100,set,50,Default
+MovementAcTypeParam,0,1,minStiffTimeSec,0.05,set,0.15,Default
+MovementAcTypeParam,0,1,maxStiffSpeedKMPH,500,set,1000,Default
+MovementAcTypeParam,0,1,maxStiffTimeSec,0.5,set,4,Default
+MovementAcTypeParam,0,1,realVelocityFeedBackRate,0.1,set,0.01,Default
+MovementAcTypeParam,2,1,jumpUpperMaxSpeedKMPH,215,set,430,Default boost move_after
+MovementAcTypeParam,2,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,Default boost move_after
+MovementAcTypeParam,2,1,landingHorizontalBrakeUseFastKMH,60,set,120,Default boost move_after
+MovementAcTypeParam,2,1,landingHorizontalFastBrakeMPSS,60,set,30,Default boost move_after
+MovementAcTypeParam,2,1,flyHorizontalBrakeMPSS,20,set,10,Default boost move_after
+MovementAcTypeParam,2,1,flyUpBrakeMPSS,15,set,3.75,Default boost move_after
+MovementAcTypeParam,2,1,quickBoostUpperMaxSpeedKMPH,100,set,50,Default boost move_after
+MovementAcTypeParam,2,1,quickBoostUpperAccelMPSS,200,set,100,Default boost move_after
+MovementAcTypeParam,2,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,Default boost move_after
+MovementAcTypeParam,2,1,boostMoveSubGroundAccelMPSS,100,set,50,Default boost move_after
+MovementAcTypeParam,2,1,minStiffTimeSec,0.05,set,0.15,Default boost move_after
+MovementAcTypeParam,2,1,maxStiffSpeedKMPH,500,set,1000,Default boost move_after
+MovementAcTypeParam,2,1,maxStiffTimeSec,0.5,set,4,Default boost move_after
+MovementAcTypeParam,2,1,realVelocityFeedBackRate,0.1,set,0.01,Default boost move_after
+MovementAcTypeParam,3,1,jumpUpperMaxSpeedKMPH,215,set,430,Default boost movement_guarding
+MovementAcTypeParam,3,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,Default boost movement_guarding
+MovementAcTypeParam,3,1,landingHorizontalBrakeUseFastKMH,60,set,120,Default boost movement_guarding
+MovementAcTypeParam,3,1,landingHorizontalFastBrakeMPSS,60,set,30,Default boost movement_guarding
+MovementAcTypeParam,3,1,flyHorizontalBrakeMPSS,20,set,10,Default boost movement_guarding
+MovementAcTypeParam,3,1,flyUpBrakeMPSS,15,set,3.75,Default boost movement_guarding
+MovementAcTypeParam,3,1,quickBoostUpperMaxSpeedKMPH,100,set,50,Default boost movement_guarding
+MovementAcTypeParam,3,1,quickBoostUpperAccelMPSS,200,set,100,Default boost movement_guarding
+MovementAcTypeParam,3,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,Default boost movement_guarding
+MovementAcTypeParam,3,1,boostMoveSubGroundAccelMPSS,100,set,50,Default boost movement_guarding
+MovementAcTypeParam,3,1,minStiffTimeSec,0.05,set,0.15,Default boost movement_guarding
+MovementAcTypeParam,3,1,maxStiffSpeedKMPH,500,set,1000,Default boost movement_guarding
+MovementAcTypeParam,3,1,maxStiffTimeSec,0.5,set,4,Default boost movement_guarding
+MovementAcTypeParam,3,1,realVelocityFeedBackRate,0.1,set,0.01,Default boost movement_guarding
+MovementAcTypeParam,4,1,jumpUpperMaxSpeedKMPH,100,set,200,Default (rise boost)
+MovementAcTypeParam,4,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,Default (rise boost)
+MovementAcTypeParam,4,1,landingHorizontalBrakeUseFastKMH,60,set,120,Default (rise boost)
+MovementAcTypeParam,4,1,landingHorizontalFastBrakeMPSS,60,set,30,Default (rise boost)
+MovementAcTypeParam,4,1,flyHorizontalBrakeMPSS,20,set,10,Default (rise boost)
+MovementAcTypeParam,4,1,flyUpBrakeMPSS,15,set,3.75,Default (rise boost)
+MovementAcTypeParam,4,1,quickBoostUpperMaxSpeedKMPH,100,set,50,Default (rise boost)
+MovementAcTypeParam,4,1,quickBoostUpperAccelMPSS,200,set,100,Default (rise boost)
+MovementAcTypeParam,4,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,Default (rise boost)
+MovementAcTypeParam,4,1,boostMoveSubGroundAccelMPSS,100,set,50,Default (rise boost)
+MovementAcTypeParam,4,1,minStiffTimeSec,0.05,set,0.15,Default (rise boost)
+MovementAcTypeParam,4,1,maxStiffSpeedKMPH,500,set,1000,Default (rise boost)
+MovementAcTypeParam,4,1,maxStiffTimeSec,0.5,set,4,Default (rise boost)
+MovementAcTypeParam,4,1,realVelocityFeedBackRate,0.1,set,0.01,Default (rise boost)
+MovementAcTypeParam,10,1,jumpUpperMaxSpeedKMPH,215,set,430,Default machine_water movement test
+MovementAcTypeParam,10,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,Default machine_water movement test
+MovementAcTypeParam,10,1,landingHorizontalBrakeUseFastKMH,60,set,120,Default machine_water movement test
+MovementAcTypeParam,10,1,landingHorizontalFastBrakeMPSS,60,set,30,Default machine_water movement test
+MovementAcTypeParam,10,1,flyHorizontalBrakeMPSS,20,set,10,Default machine_water movement test
+MovementAcTypeParam,10,1,flyUpBrakeMPSS,15,set,3.75,Default machine_water movement test
+MovementAcTypeParam,10,1,quickBoostUpperMaxSpeedKMPH,100,set,50,Default machine_water movement test
+MovementAcTypeParam,10,1,quickBoostUpperAccelMPSS,200,set,100,Default machine_water movement test
+MovementAcTypeParam,10,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,Default machine_water movement test
+MovementAcTypeParam,10,1,boostMoveSubGroundAccelMPSS,100,set,50,Default machine_water movement test
+MovementAcTypeParam,10,1,minStiffTimeSec,0.05,set,0.15,Default machine_water movement test
+MovementAcTypeParam,10,1,maxStiffSpeedKMPH,500,set,1000,Default machine_water movement test
+MovementAcTypeParam,10,1,maxStiffTimeSec,0.5,set,4,Default machine_water movement test
+MovementAcTypeParam,10,1,realVelocityFeedBackRate,0.1,set,0.01,Default machine_water movement test
+MovementAcTypeParam,100,1,jumpUpperMaxSpeedKMPH,215,set,430,Propeller plane (proto) test
+MovementAcTypeParam,100,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,Propeller plane (proto) test
+MovementAcTypeParam,100,1,landingHorizontalBrakeUseFastKMH,60,set,120,Propeller plane (proto) test
+MovementAcTypeParam,100,1,landingHorizontalFastBrakeMPSS,60,set,30,Propeller plane (proto) test
+MovementAcTypeParam,100,1,flyHorizontalBrakeMPSS,60,set,30,Propeller plane (proto) test
+MovementAcTypeParam,100,1,flyUpBrakeMPSS,15,set,3.75,Propeller plane (proto) test
+MovementAcTypeParam,100,1,quickBoostUpperMaxSpeedKMPH,100,set,50,Propeller plane (proto) test
+MovementAcTypeParam,100,1,quickBoostUpperAccelMPSS,300,set,150,Propeller plane (proto) test
+MovementAcTypeParam,100,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,Propeller plane (proto) test
+MovementAcTypeParam,100,1,boostMoveSubGroundAccelMPSS,100,set,50,Propeller plane (proto) test
+MovementAcTypeParam,100,1,minStiffTimeSec,0.05,set,0.15,Propeller plane (proto) test
+MovementAcTypeParam,100,1,maxStiffSpeedKMPH,500,set,1000,Propeller plane (proto) test
+MovementAcTypeParam,100,1,maxStiffTimeSec,0.5,set,4,Propeller plane (proto) test
+MovementAcTypeParam,100,1,realVelocityFeedBackRate,0.1,set,0.01,Propeller plane (proto) test
+MovementAcTypeParam,200,1,jumpUpperMaxSpeedKMPH,100,set,200,Heaviest boost speed test
+MovementAcTypeParam,200,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,Heaviest boost speed test
+MovementAcTypeParam,200,1,landingHorizontalBrakeUseFastKMH,60,set,120,Heaviest boost speed test
+MovementAcTypeParam,200,1,landingHorizontalFastBrakeMPSS,60,set,30,Heaviest boost speed test
+MovementAcTypeParam,200,1,flyHorizontalBrakeMPSS,20,set,10,Heaviest boost speed test
+MovementAcTypeParam,200,1,flyUpBrakeMPSS,15,set,3.75,Heaviest boost speed test
+MovementAcTypeParam,200,1,quickBoostUpperMaxSpeedKMPH,100,set,50,Heaviest boost speed test
+MovementAcTypeParam,200,1,quickBoostUpperAccelMPSS,200,set,100,Heaviest boost speed test
+MovementAcTypeParam,200,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,Heaviest boost speed test
+MovementAcTypeParam,200,1,boostMoveSubGroundAccelMPSS,100,set,50,Heaviest boost speed test
+MovementAcTypeParam,200,1,minStiffTimeSec,0.05,set,0.15,Heaviest boost speed test
+MovementAcTypeParam,200,1,maxStiffSpeedKMPH,500,set,1000,Heaviest boost speed test
+MovementAcTypeParam,200,1,maxStiffTimeSec,0.5,set,4,Heaviest boost speed test
+MovementAcTypeParam,200,1,realVelocityFeedBackRate,0.1,set,0.01,Heaviest boost speed test
+MovementAcTypeParam,210,1,jumpUpperMaxSpeedKMPH,100,set,200,Lightest boost speed test
+MovementAcTypeParam,210,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,Lightest boost speed test
+MovementAcTypeParam,210,1,landingHorizontalBrakeUseFastKMH,60,set,120,Lightest boost speed test
+MovementAcTypeParam,210,1,landingHorizontalFastBrakeMPSS,60,set,30,Lightest boost speed test
+MovementAcTypeParam,210,1,flyHorizontalBrakeMPSS,20,set,10,Lightest boost speed test
+MovementAcTypeParam,210,1,flyUpBrakeMPSS,15,set,3.75,Lightest boost speed test
+MovementAcTypeParam,210,1,quickBoostUpperMaxSpeedKMPH,100,set,50,Lightest boost speed test
+MovementAcTypeParam,210,1,quickBoostUpperAccelMPSS,200,set,100,Lightest boost speed test
+MovementAcTypeParam,210,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,Lightest boost speed test
+MovementAcTypeParam,210,1,boostMoveSubGroundAccelMPSS,100,set,50,Lightest boost speed test
+MovementAcTypeParam,210,1,minStiffTimeSec,0.05,set,0.15,Lightest boost speed test
+MovementAcTypeParam,210,1,maxStiffSpeedKMPH,500,set,1000,Lightest boost speed test
+MovementAcTypeParam,210,1,maxStiffTimeSec,0.5,set,4,Lightest boost speed test
+MovementAcTypeParam,210,1,realVelocityFeedBackRate,0.1,set,0.01,Lightest boost speed test
+MovementAcTypeParam,300,1,jumpUpperMaxSpeedKMPH,215,set,430,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,300,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,300,1,landingHorizontalBrakeUseFastKMH,60,set,120,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,300,1,landingHorizontalFastBrakeMPSS,60,set,30,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,300,1,flyHorizontalBrakeMPSS,20,set,10,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,300,1,flyUpBrakeMPSS,15,set,3.75,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,300,1,quickBoostUpperMaxSpeedKMPH,100,set,50,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,300,1,quickBoostUpperAccelMPSS,200,set,100,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,300,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,300,1,boostMoveSubGroundAccelMPSS,100,set,50,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,300,1,minStiffTimeSec,0.05,set,0.15,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,300,1,maxStiffSpeedKMPH,500,set,1000,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,300,1,maxStiffTimeSec,0.5,set,4,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,300,1,realVelocityFeedBackRate,0.1,set,0.01,TANK - LG-022T BORNEMISSZA
+MovementAcTypeParam,310,1,jumpUpperMaxSpeedKMPH,215,set,430,TANK - VE-42B
+MovementAcTypeParam,310,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,TANK - VE-42B
+MovementAcTypeParam,310,1,landingHorizontalBrakeUseFastKMH,60,set,120,TANK - VE-42B
+MovementAcTypeParam,310,1,landingHorizontalFastBrakeMPSS,60,set,30,TANK - VE-42B
+MovementAcTypeParam,310,1,flyHorizontalBrakeMPSS,20,set,10,TANK - VE-42B
+MovementAcTypeParam,310,1,flyUpBrakeMPSS,15,set,3.75,TANK - VE-42B
+MovementAcTypeParam,310,1,quickBoostUpperMaxSpeedKMPH,100,set,50,TANK - VE-42B
+MovementAcTypeParam,310,1,quickBoostUpperAccelMPSS,200,set,100,TANK - VE-42B
+MovementAcTypeParam,310,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,TANK - VE-42B
+MovementAcTypeParam,310,1,boostMoveSubGroundAccelMPSS,100,set,50,TANK - VE-42B
+MovementAcTypeParam,310,1,minStiffTimeSec,0.05,set,0.15,TANK - VE-42B
+MovementAcTypeParam,310,1,maxStiffSpeedKMPH,500,set,1000,TANK - VE-42B
+MovementAcTypeParam,310,1,maxStiffTimeSec,0.5,set,4,TANK - VE-42B
+MovementAcTypeParam,310,1,realVelocityFeedBackRate,0.1,set,0.01,TANK - VE-42B
+MovementAcTypeParam,320,1,jumpUpperMaxSpeedKMPH,215,set,430,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,landingHorizontalBrakeUseFastKMH,60,set,120,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,landingHorizontalFastBrakeMPSS,60,set,30,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,flyHorizontalBrakeMPSS,20,set,10,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,flyUpBrakeMPSS,15,set,3.75,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,quickBoostUpperMaxSpeedKMPH,100,set,50,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,quickBoostUpperAccelMPSS,200,set,100,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,boostMoveSubGroundAccelMPSS,100,set,50,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,minStiffTimeSec,0.05,set,0.15,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,maxStiffSpeedKMPH,500,set,1000,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,maxStiffTimeSec,0.5,set,4,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,320,1,realVelocityFeedBackRate,0.1,set,0.01,TANK - EL-TL-11 FORTALEZA
+MovementAcTypeParam,400,1,jumpUpperMaxSpeedKMPH,100,set,200,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,400,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,400,1,landingHorizontalBrakeUseFastKMH,56,set,112,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,400,1,landingHorizontalFastBrakeMPSS,125,set,62.5,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,400,1,flyHorizontalBrakeMPSS,20,set,10,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,400,1,flyUpBrakeMPSS,15,set,3.75,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,400,1,quickBoostUpperMaxSpeedKMPH,100,set,50,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,400,1,quickBoostUpperAccelMPSS,200,set,100,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,400,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,400,1,boostMoveSubGroundAccelMPSS,100,set,50,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,400,1,minStiffTimeSec,0.05,set,0.15,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,400,1,maxStiffSpeedKMPH,500,set,1000,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,400,1,maxStiffTimeSec,0.5,set,4,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,400,1,realVelocityFeedBackRate,0.1,set,0.01,TETRAPOD - LG-033M VERRILL
+MovementAcTypeParam,410,1,jumpUpperMaxSpeedKMPH,100,set,200,TETRAPOD - VP-424
+MovementAcTypeParam,410,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,TETRAPOD - VP-424
+MovementAcTypeParam,410,1,landingHorizontalBrakeUseFastKMH,56,set,112,TETRAPOD - VP-424
+MovementAcTypeParam,410,1,landingHorizontalFastBrakeMPSS,125,set,62.5,TETRAPOD - VP-424
+MovementAcTypeParam,410,1,flyHorizontalBrakeMPSS,20,set,10,TETRAPOD - VP-424
+MovementAcTypeParam,410,1,flyUpBrakeMPSS,15,set,3.75,TETRAPOD - VP-424
+MovementAcTypeParam,410,1,quickBoostUpperMaxSpeedKMPH,100,set,50,TETRAPOD - VP-424
+MovementAcTypeParam,410,1,quickBoostUpperAccelMPSS,200,set,100,TETRAPOD - VP-424
+MovementAcTypeParam,410,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,TETRAPOD - VP-424
+MovementAcTypeParam,410,1,boostMoveSubGroundAccelMPSS,100,set,50,TETRAPOD - VP-424
+MovementAcTypeParam,410,1,minStiffTimeSec,0.05,set,0.15,TETRAPOD - VP-424
+MovementAcTypeParam,410,1,maxStiffSpeedKMPH,500,set,1000,TETRAPOD - VP-424
+MovementAcTypeParam,410,1,maxStiffTimeSec,0.5,set,4,TETRAPOD - VP-424
+MovementAcTypeParam,410,1,realVelocityFeedBackRate,0.1,set,0.01,TETRAPOD - VP-424
+MovementAcTypeParam,420,1,jumpUpperMaxSpeedKMPH,100,set,200,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,landingHorizontalBrakeUseFastKMH,56,set,112,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,landingHorizontalFastBrakeMPSS,125,set,62.5,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,flyHorizontalBrakeMPSS,20,set,10,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,flyUpBrakeMPSS,15,set,3.75,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,quickBoostUpperMaxSpeedKMPH,100,set,50,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,quickBoostUpperAccelMPSS,200,set,100,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,boostMoveSubGroundAccelMPSS,100,set,50,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,minStiffTimeSec,0.05,set,0.15,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,maxStiffSpeedKMPH,500,set,1000,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,maxStiffTimeSec,0.5,set,4,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,420,1,realVelocityFeedBackRate,0.1,set,0.01,TETRAPOD - LAMMERGEIER/42F
+MovementAcTypeParam,500,1,jumpUpperMaxSpeedKMPH,220,set,440,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,500,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,500,1,landingHorizontalBrakeUseFastKMH,60,set,120,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,500,1,landingHorizontalFastBrakeMPSS,125,set,62.5,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,500,1,flyHorizontalBrakeMPSS,20,set,10,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,500,1,flyUpBrakeMPSS,15,set,3.75,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,500,1,quickBoostUpperMaxSpeedKMPH,100,set,50,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,500,1,quickBoostUpperAccelMPSS,200,set,100,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,500,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,500,1,boostMoveSubGroundAccelMPSS,100,set,50,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,500,1,minStiffTimeSec,0.15,set,0.45000002,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,500,1,maxStiffSpeedKMPH,350,set,1000,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,500,1,maxStiffTimeSec,0.5,set,4,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,500,1,realVelocityFeedBackRate,0.1,set,0.01,REVERSE JOINT - KASUAR/42Z / 06-042 MIND BETA / RC-2000 SPRING CHICKEN
+MovementAcTypeParam,501,1,jumpUpperMaxSpeedKMPH,220,set,440,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,501,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,501,1,landingHorizontalBrakeUseFastKMH,60,set,120,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,501,1,landingHorizontalFastBrakeMPSS,60,set,30,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,501,1,flyHorizontalBrakeMPSS,20,set,10,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,501,1,flyUpBrakeMPSS,15,set,3.75,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,501,1,quickBoostUpperMaxSpeedKMPH,100,set,50,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,501,1,quickBoostUpperAccelMPSS,200,set,100,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,501,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,501,1,boostMoveSubGroundAccelMPSS,100,set,50,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,501,1,minStiffTimeSec,0.15,set,0.45000002,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,501,1,maxStiffSpeedKMPH,350,set,1000,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,501,1,maxStiffTimeSec,0.5,set,4,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,501,1,realVelocityFeedBackRate,0.1,set,0.01,Reverse joint aircraft_QB derived jump
+MovementAcTypeParam,900,1,jumpUpperMaxSpeedKMPH,100,set,200,for c900
+MovementAcTypeParam,900,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,for c900
+MovementAcTypeParam,900,1,landingHorizontalBrakeUseFastKMH,60,set,120,for c900
+MovementAcTypeParam,900,1,landingHorizontalFastBrakeMPSS,60,set,30,for c900
+MovementAcTypeParam,900,1,flyHorizontalBrakeMPSS,20,set,10,for c900
+MovementAcTypeParam,900,1,flyUpBrakeMPSS,15,set,3.75,for c900
+MovementAcTypeParam,900,1,quickBoostUpperMaxSpeedKMPH,100,set,50,for c900
+MovementAcTypeParam,900,1,quickBoostUpperAccelMPSS,200,set,100,for c900
+MovementAcTypeParam,900,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,for c900
+MovementAcTypeParam,900,1,boostMoveSubGroundAccelMPSS,100,set,50,for c900
+MovementAcTypeParam,900,1,minStiffTimeSec,0.05,set,0.15,for c900
+MovementAcTypeParam,900,1,maxStiffSpeedKMPH,500,set,1000,for c900
+MovementAcTypeParam,900,1,maxStiffTimeSec,0.5,set,4,for c900
+MovementAcTypeParam,900,1,realVelocityFeedBackRate,0.1,set,0.01,for c900
+MovementAcTypeParam,901,1,jumpUpperMaxSpeedKMPH,100,set,200,Horizontal movement speed during jump for c900
+MovementAcTypeParam,901,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,Horizontal movement speed during jump for c900
+MovementAcTypeParam,901,1,landingHorizontalBrakeUseFastKMH,60,set,120,Horizontal movement speed during jump for c900
+MovementAcTypeParam,901,1,landingHorizontalFastBrakeMPSS,60,set,30,Horizontal movement speed during jump for c900
+MovementAcTypeParam,901,1,flyUpBrakeMPSS,15,set,3.75,Horizontal movement speed during jump for c900
+MovementAcTypeParam,901,1,quickBoostUpperMaxSpeedKMPH,100,set,50,Horizontal movement speed during jump for c900
+MovementAcTypeParam,901,1,quickBoostUpperAccelMPSS,200,set,100,Horizontal movement speed during jump for c900
+MovementAcTypeParam,901,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,Horizontal movement speed during jump for c900
+MovementAcTypeParam,901,1,boostMoveSubGroundAccelMPSS,100,set,50,Horizontal movement speed during jump for c900
+MovementAcTypeParam,901,1,minStiffTimeSec,0.05,set,0.15,Horizontal movement speed during jump for c900
+MovementAcTypeParam,901,1,maxStiffSpeedKMPH,500,set,1000,Horizontal movement speed during jump for c900
+MovementAcTypeParam,901,1,maxStiffTimeSec,0.5,set,4,Horizontal movement speed during jump for c900
+MovementAcTypeParam,901,1,realVelocityFeedBackRate,0.1,set,0.01,Horizontal movement speed during jump for c900
+MovementAcTypeParam,9999,1,jumpUpperMaxSpeedKMPH,100,set,200,Test AC: Brake ALL0
+MovementAcTypeParam,9999,1,landingHorizontalBrakeUseSlowKMH,55,set,27.5,Test AC: Brake ALL0
+MovementAcTypeParam,9999,1,landingHorizontalBrakeUseFastKMH,60,set,120,Test AC: Brake ALL0
+MovementAcTypeParam,9999,1,landingHorizontalFastBrakeMPSS,60,set,30,Test AC: Brake ALL0
+MovementAcTypeParam,9999,1,quickBoostUpperMaxSpeedKMPH,100,set,50,Test AC: Brake ALL0
+MovementAcTypeParam,9999,1,quickBoostUpperAccelMPSS,200,set,100,Test AC: Brake ALL0
+MovementAcTypeParam,9999,1,boostMoveSwitchBackFlyBrakeMPSS,0,set,5,Test AC: Brake ALL0
+MovementAcTypeParam,9999,1,boostMoveSubGroundAccelMPSS,100,set,50,Test AC: Brake ALL0
+MovementAcTypeParam,9999,1,minStiffTimeSec,0.05,set,0.15,Test AC: Brake ALL0
+MovementAcTypeParam,9999,1,maxStiffSpeedKMPH,500,set,1000,Test AC: Brake ALL0
+MovementAcTypeParam,9999,1,maxStiffTimeSec,0.5,set,4,Test AC: Brake ALL0
+MovementAcTypeParam,9999,1,realVelocityFeedBackRate,0.1,set,0.01,Test AC: Brake ALL0
