@@ -1,28 +1,50 @@
+using System.CommandLine;
 using System.Globalization;
 using System.Security.Cryptography;
 
 CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
+var inputPath = new Argument<string>("input") { Description = "Game folder or clean regulation.bin file." };
+var noFirstPerson = new Option<bool>("--no-first-person")
+{
+    Description = "Use the responsive third-person camera.",
+    Arity = ArgumentArity.Zero
+};
+noFirstPerson.Validators.Add(result =>
+{
+    if (result.IdentifierTokenCount > 1)
+        result.AddError($"{result.Option.Name} may only be specified once.");
+});
+
+var command = new RootCommand("Build Warped Coral from the repository root.") { inputPath, noFirstPerson };
+command.SetAction(result => Build(result.GetRequiredValue(inputPath), result.GetValue(noFirstPerson)));
+
 try
 {
-    if (args is not ([_] or [_, "--first-person"]))
-    {
-        Console.Error.WriteLine("Usage from repository root: dotnet run --project src -- <game folder or regulation.bin> [--first-person]");
-        return 2;
-    }
+    var result = command.Parse(args);
+    int exitCode = result.Invoke(new InvocationConfiguration { EnableDefaultExceptionHandler = false });
+    return result.Errors.Count > 0 ? 2 : exitCode;
+}
+catch (Exception ex)
+{
+    Console.Error.WriteLine($"Build failed: {ex.Message}");
+    return 1;
+}
 
+static void Build(string inputPath, bool noFirstPerson)
+{
     if (!BitConverter.IsLittleEndian) throw new PlatformNotSupportedException();
-    string input = Regulation.Find(args[0]);
+    string input = Regulation.Find(inputPath);
     string output = Path.GetFullPath("artifacts/mod/regulation.bin");
     if (string.Equals(input, output, StringComparison.OrdinalIgnoreCase))
         throw new InvalidDataException("The input cannot also be the output.");
 
     var (header, binder) = Regulation.Read(input, requireVanilla: true);
     var files = Directory.GetFiles("patches", "*.csv").ToList();
-    string firstPerson = Path.Combine("patches", "99-first-person.csv");
-    if (args.Length == 1)
-        files.RemoveAll(path => path.Equals(firstPerson, StringComparison.OrdinalIgnoreCase));
-    else if (!File.Exists(firstPerson))
-        throw new FileNotFoundException($"Missing layer file {firstPerson}.");
+    string firstPersonLayer = Path.Combine("patches", "99-first-person.csv");
+    if (noFirstPerson)
+        files.RemoveAll(path => path.Equals(firstPersonLayer, StringComparison.OrdinalIgnoreCase));
+    else if (!File.Exists(firstPersonLayer))
+        throw new FileNotFoundException($"Missing layer file {firstPersonLayer}.");
     if (files.Count == 0) throw new InvalidDataException("No CSV files in patches.");
     var patcher = Patching.Build(binder, $"layouts/{Regulation.Version}.csv", files);
 
@@ -32,10 +54,4 @@ try
     Console.WriteLine($"Verified {patcher.Operations} operations on {patcher.Targets} distinct fields.");
     Console.WriteLine($"Decoded SHA-256: {Convert.ToHexString(SHA256.HashData(patcher.Data))}");
     Console.WriteLine(output);
-    return 0;
-}
-catch (Exception ex)
-{
-    Console.Error.WriteLine($"Build failed: {ex.Message}");
-    return 1;
 }

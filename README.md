@@ -10,20 +10,20 @@ Customized partial merge of multiple existing tweak mods with extras on top.
 
 | Build command | Camera | Vertical FoV | Distance |
 |---|---|---:|---:|
-| `.\build.ps1` | Responsive third person (default) | 63° | 17–20 m |
-| `.\build.ps1 -FirstPerson` | First person | 63° | 0.1 m |
+| `.\build.ps1` | First person (default) | 63° | 0.1 m |
+| `.\build.ps1 -NoFirstPerson` | Responsive third person | 63° | 17–20 m |
 
-Both commands write to `artifacts/mod` for [WarpedCoral.me3](WarpedCoral.me3) and include increased ammo, infinite player repair kits and reduced boss health. Run `.\build.ps1` again to return to third person.
+Both commands write to `artifacts/mod` for [WarpedCoral.me3](WarpedCoral.me3) and include increased ammo, infinite player repair kits and reduced boss health. Run `.\build.ps1` again to return to first person.
 
 Add `-Test` to either command to test both camera modes in a separate folder before publishing the selected build.
 
 **Responsive third person.** [Layer 40](patches/40-camera.csv) widens vertical FoV from 45° and moves the camera 7 m closer. [Layer 70](patches/70-responsive-camera.csv) tightens lateral, forward and backward tracking during normal movement, boosts and quick boosts. Each follow rate moves one third of the way from vanilla toward 0.95, rounded to two decimal places. For example, forward quick boost goes from 0.11 to 0.39 and lateral quick boost from 0.22 to 0.46. These layers cover eight standard `LockCamParam` rows and leave the other 90 untouched.
 
-**First person.** [Layer 99](patches/99-first-person.csv) places the camera 0.1 m behind a target 13 m above the AC origin. All 98 profiles use the same target height, including the offsets for looking up and down. The 63° vertical FoV matches the third-person default and gives about 95° horizontally at 16:9. The layer disables shoulder framing and sets lateral, forward and backward follow rates to 0.95. It also disables camera fading across all 62 `ChrModelParam` entries, including NPCs. Movement, balance and graphics are identical in both modes.
+**First person.** [Layer 99](patches/99-first-person.csv) places the camera 0.1 m behind a target 13 m above the AC origin. All 98 profiles use the same target height, including the offsets for looking up and down. The 63° vertical FoV matches the third-person setting and gives about 95° horizontally at 16:9. The layer disables shoulder framing and sets lateral, forward and backward follow rates to 0.95. It also disables camera fading across all 62 `ChrModelParam` entries, including NPCs. Movement, balance and graphics are identical in both modes.
 
 ### Increased ammo
 
-Both camera modes give you **four times the ammo available after the balance patches (+300%)**. For example, TURNER goes from 600 to 2,400 rounds and keeps its 30-round magazine.
+Both camera modes give you **four times the ammo available after the balance patches (+300%)**. For example, TURNER goes from 600 to 2,400 rounds and keeps its 30-round magazine. HARRIS goes from 90 back to its vanilla 360 rounds per hand and keeps Furo’s three-round magazine.
 
 [Layer 90](patches/90-increased-ammo.csv) scales `EquipParamWeapon.totalBulletNum` on all 177 finite arm and back weapon rows, including both Escape mission weapons and the explosive thrower. Each side uses its own total after the balance patches. Magazine sizes, reload times, ammo costs, unlimited weapons and core expansions stay unchanged. NPC-only weapons are untouched, and all shared rows retain the NPC exemption from reserve ammo consumption.
 
@@ -176,7 +176,7 @@ The comparison uses vanilla 1.07.2 as the common starting point. The intermediat
 | Both arrived at the same value | 2 | Keep the P03MLT-06 firing interval at 4 s on both sides. |
 | Both changed it differently | 64 | Recalculate 48 fields and retain Furo’s other 16 values. All 64 conflicts arose in 1.09.1. |
 
-The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the default build retains all 55,911 current rows and adds six repair kit copies. It edits 7,886 distinct fields in 3,471 rows across 23 tables. Layer 80 restores 30 of those fields to vanilla.
+The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the default build retains all 55,911 current rows and adds six repair kit copies. It performs 11,793 field edits on 11,581 distinct fields in 3,619 rows across 24 tables. Of those fields, 41 finish at their vanilla values. Layer 80 restores 30 quick boost speeds and layer 90 restores both HARRIS ammo totals. Two P03MLT-06 firing intervals and seven first-person camera target heights already matched vanilla.
 
 ### Where Warped Coral reapplies Furo’s scaling
 
@@ -301,7 +301,7 @@ The four launchers have eight magazine entries in `EquipParamWeapon` and six cha
 
 ## Patches
 
-The builder reads CSV files directly under [patches/](patches/). All layers apply by default except `99-first-person.csv`. Enable it with `-FirstPerson` in PowerShell or `--first-person` after the input path in the .NET CLI.
+The builder applies all CSV layers directly under [patches/](patches/) by default. To skip `99-first-person.csv`, use `-NoFirstPerson` in PowerShell or `--no-first-person` in the .NET CLI. Run `dotnet run --project src -- --help` from the repository root for CLI usage.
 
 ### Copying rows
 
@@ -329,7 +329,7 @@ TentativePlayerParam,1,1,normalLock_MaxDist,1500,set,1200,Normal lock
 - Find row IDs and examples in the [patch files](patches/). [The field catalog](layouts/10910042.csv) lists supported numeric fields across 24 tables, including model fade, repair kit and maximum HP settings. Use the exact spellings, including `initVellocity`.
 - `Occurrence` starts at 1. Some row IDs occur more than once. For example, the ALLMIND projectile edit at `Bullet_Npc` ID 42010701 targets occurrence 2.
 - `Expect` is the value immediately before this layer. A mismatch stops the build. A field can appear once per file. Later files may override it explicitly.
-- `set` assigns a value. `scale` multiplies the current value. `scale-vanilla` multiplies the clean input value, even after earlier layers. Use decimal points. Integer assignments must be whole numbers within the field range.
+- `set` assigns a value. `scale` multiplies the current value. `scale-vanilla` multiplies the clean input value, even after earlier layers. Use decimal points. For integer fields, `set` requires a whole number. Both scaling operations round to the nearest integer with ties to even. The result must fit the field’s range.
 - `Label` is descriptive and may be empty. Quote any CSV value containing commas. The example is optional and is not included in the default build.
 
 ## Credits and provenance

@@ -10,8 +10,6 @@ $dir = Join-Path $parent $folder
 $null = New-Item -ItemType Directory -Path $dir
 $null = New-Item -ItemType Directory -Path "$dir/patches"
 Copy-Item -LiteralPath "$root/layouts" -Destination $dir -Recurse
-Get-ChildItem -Path "$root/patches/10-furo-*.csv","$root/patches/20-update-furo-1.09.1.csv" |
-    Copy-Item -Destination "$dir/patches"
 
 function Invoke-CheckedBuild([string]$Source, [string]$Expected, [switch]$ShouldFail, [switch]$CheckGraphics,
                              [string[]]$Options = @()) {
@@ -30,6 +28,15 @@ function Invoke-CheckedBuild([string]$Source, [string]$Expected, [switch]$Should
     }
 }
 
+# Leave each layer in place so every digest covers the full stack up to that point.
+function Test-Layer([string[]]$Files, [string]$Expected) {
+    foreach ($pattern in $Files) {
+        Copy-Item -Path "$root/patches/$pattern" -Destination 'patches'
+    }
+    Invoke-CheckedBuild 'stock.bin' $Expected -Options '--no-first-person'
+    Write-Output "PASS  Cumulative build through $($Files[-1])"
+}
+
 Push-Location -LiteralPath $dir
 try {
     $outFile = 'artifacts/mod/regulation.bin'
@@ -41,44 +48,24 @@ try {
     $hasGraphics = Test-Path -LiteralPath "$($stock.DirectoryName)/Data0.bhd"
     # Exercise standalone regulation builds without recompressing graphics for each layer.
     Copy-Item -LiteralPath $stock.FullName -Destination 'stock.bin'
-    $beforeMissiles = 'D54F6775050610A303714CEB15C7A5254D646A3177789910B5ABBB54031CA41D'
-    Invoke-CheckedBuild 'stock.bin' $beforeMissiles
-    Write-Output 'PASS  Original balance layers match the pre-missile baseline.'
+    Test-Layer '10-furo-*.csv','20-update-furo-1.09.1.csv' 'D54F6775050610A303714CEB15C7A5254D646A3177789910B5ABBB54031CA41D'
+    Test-Layer '30-balance-missile-timing.csv' '740419234EE34B689B4FAE0D6077D80BD2268F009D50E3CF013BDF4EA8B45174'
+    Test-Layer '40-camera.csv' '97220E27C0674CD61CCDF0A8AA7A835F641FC1EB5B9AB53C7C6C58BD68D3E521'
 
-    Copy-Item -LiteralPath "$root/patches/30-balance-missile-timing.csv" -Destination 'patches'
-    $beforeCamera = '740419234EE34B689B4FAE0D6077D80BD2268F009D50E3CF013BDF4EA8B45174'
-    Invoke-CheckedBuild 'stock.bin' $beforeCamera
-    Write-Output 'PASS  Missile timing matches the pre-camera baseline.'
-
-    Copy-Item -LiteralPath "$root/patches/40-camera.csv" -Destination 'patches'
-    $beforeMovement = '97220E27C0674CD61CCDF0A8AA7A835F641FC1EB5B9AB53C7C6C58BD68D3E521'
-    Invoke-CheckedBuild 'stock.bin' $beforeMovement
-    Write-Output 'PASS  Camera layer matches the pre-movement baseline.'
-
-    Copy-Item -LiteralPath "$root/patches/50-struggle-movement.csv" -Destination 'patches'
     # Independently derived by copying the 263 changed MovementAcTypeParam values
     # from Struggle Inc. 1.0 FULL into the pre-movement baseline.
-    $beforeNext = 'E43AF915C635E55B0B45A4570BCBA24267604EBF52EF7018B0F027D3505A1CB8'
-    Invoke-CheckedBuild 'stock.bin' $beforeNext
-    Write-Output 'PASS  Struggle movement matches the pre-NEXT baseline.'
+    Test-Layer '50-struggle-movement.csv' 'E43AF915C635E55B0B45A4570BCBA24267604EBF52EF7018B0F027D3505A1CB8'
 
-    Copy-Item -LiteralPath "$root/patches/60-next-movement.csv" -Destination 'patches'
     # Independently verified against the previous binder with NEXT's 82 selected
     # changes scaled from its 1.06.1 baseline to our 1.09.1 values.
-    $beforeResponsive = '6AF252A025A7E7322DF3A4A1F6B02F362A627C92FAC08FDF82DEEB41A938BBC0'
-    Invoke-CheckedBuild 'stock.bin' $beforeResponsive
-    Write-Output 'PASS  NEXT changes match the pre-responsive baseline.'
+    Test-Layer '60-next-movement.csv' '6AF252A025A7E7322DF3A4A1F6B02F362A627C92FAC08FDF82DEEB41A938BBC0'
 
-    Copy-Item -LiteralPath "$root/patches/70-responsive-camera.csv" -Destination 'patches'
     # Nine follow rates per standard row, one third toward 0.95, rounded to hundredths.
-    $beforeQuickBoost = '37CBDD7B8A5B48B0FBF689B0931ADDAB51DD6DB698DBC976CCB2C92439A3B865'
-    Invoke-CheckedBuild 'stock.bin' $beforeQuickBoost
+    Test-Layer '70-responsive-camera.csv' '37CBDD7B8A5B48B0FBF689B0931ADDAB51DD6DB698DBC976CCB2C92439A3B865'
 
-    Copy-Item -LiteralPath "$root/patches/80-vanilla-quick-boost.csv" -Destination 'patches'
     # Reference omits the 30 QB start/end speed edits from Furo's CSV and skips layer 80.
-    $digest = 'A13F488F3E64FE28DFB44D67422F894E8B04783977483A72E5D5414DDE28FA57'
-    Invoke-CheckedBuild 'stock.bin' $digest
-    Write-Output 'PASS  All 15 boosters use vanilla quick boost speeds with other settings preserved.'
+    $quickBoostDigest = 'A13F488F3E64FE28DFB44D67422F894E8B04783977483A72E5D5414DDE28FA57'
+    Test-Layer '80-vanilla-quick-boost.csv' $quickBoostDigest
 
     $header = 'Table,Id,Occurrence,Field,Expect,Operation,Value,Label'
     $custom = 'patches/81-test.csv'
@@ -88,7 +75,7 @@ try {
         $header,
         'TentativePlayerParam,0,1,normalLock_MaxDist,1200,set,1500,"test, restored"'
     )
-    Invoke-CheckedBuild 'stock.bin' $digest
+    Invoke-CheckedBuild 'stock.bin' $quickBoostDigest -Options '--no-first-person'
     Write-Output 'PASS  Later layers read earlier values and can restore them.'
 
     # Both source rows are edited by earlier numbered files. Copies must start from stock.
@@ -105,7 +92,7 @@ try {
         'TentativePlayerParam,2000000000,1,normalLock_MaxDist,450,scale-vanilla,2,Stock baseline'
     )
     $copyDigest = '3D9B8F907FA12362943A4D6D6C1DA01547817098C4CA8894E722924AF3DD768E'
-    Invoke-CheckedBuild 'stock.bin' $copyDigest
+    Invoke-CheckedBuild 'stock.bin' $copyDigest -Options '--no-first-person'
     Write-Output 'PASS  Copies preserve source occurrences and support field edits in multiple tables.'
 
     $previous = (Get-FileHash -LiteralPath $outFile).Hash
@@ -118,37 +105,36 @@ try {
         @{ Row = 'Unknown,1,1,123,table'; Message = 'Unknown table' }
     )) {
         Set-Content -LiteralPath $badCopy -Value @($copyHeader, $case.Row)
-        Invoke-CheckedBuild 'stock.bin' $case.Message -ShouldFail
+        Invoke-CheckedBuild 'stock.bin' $case.Message -Options '--no-first-person' -ShouldFail
     }
     if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid copy replaced output.' }
     Remove-Item -LiteralPath $copies, $badCopy, 'patches/83-copy-edits.csv'
-    Invoke-CheckedBuild 'stock.bin' $digest
+    Invoke-CheckedBuild 'stock.bin' $quickBoostDigest -Options '--no-first-person'
     Write-Output 'PASS  Invalid copies rejected and removing copy layers restores the baseline.'
 
     Remove-Item -LiteralPath $custom, 'patches/82-test.csv'
     $previous = (Get-FileHash -LiteralPath $outFile).Hash
-    foreach ($option in '--increased-ammo', '--infinite-repair-kits', '--reduced-boss-health', '--first-persn') {
+    Invoke-CheckedBuild '--help' '--no-first-person'
+    Invoke-CheckedBuild '--no-first-person' '<input>' -ShouldFail
+    foreach ($option in '--increased-ammo', '--infinite-repair-kits', '--reduced-boss-health', '--first-person', '--no-first-persn') {
         Invoke-CheckedBuild 'stock.bin' 'Usage' -Options $option -ShouldFail
     }
-    Invoke-CheckedBuild 'stock.bin' 'Usage' -Options @('--first-person', '--first-person') -ShouldFail
-    Invoke-CheckedBuild 'stock.bin' '99-first-person.csv' -Options '--first-person' -ShouldFail
+    Invoke-CheckedBuild 'stock.bin' 'may only be specified once' -Options @('--no-first-person', '--no-first-person') -ShouldFail
+    Invoke-CheckedBuild 'stock.bin' '99-first-person.csv' -ShouldFail
     if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid build replaced output.' }
     Write-Output 'PASS  Invalid options and missing first-person layer rejected. Previous output preserved.'
 
-    Copy-Item -LiteralPath "$root/patches/90-increased-ammo.csv" -Destination 'patches'
-    Invoke-CheckedBuild 'stock.bin' 'ACE528765FE30E7CB1689C222F2F1C1F2AD9E574C98BF8D92E85382EFDB0D7F1'
-    Copy-Item -Path "$root/patches/91-infinite-repair-kits*.csv" -Destination 'patches'
-    Invoke-CheckedBuild 'stock.bin' '7067054D46DADE76EA737430C1F042A10AD37ABEB20B9D1EB4C86660A18A0DC9'
-    Copy-Item -Path "$root/patches/92-reduced-boss-health-*.csv" -Destination 'patches'
+    Test-Layer '90-increased-ammo.csv' 'ACE528765FE30E7CB1689C222F2F1C1F2AD9E574C98BF8D92E85382EFDB0D7F1'
+    Test-Layer '91-infinite-repair-kits*.csv' '7067054D46DADE76EA737430C1F042A10AD37ABEB20B9D1EB4C86660A18A0DC9'
 
     # Reference builds with increased ammo, reusable player kits and reduced boss health enabled.
     $thirdPerson = 'CA31C6F033B7D9015E263B2ACAEF723304D1409F325E577FF87F21EDD87DA9C5'
-    # Only LockCamParam distance (offset 0) and heights (12, 308, 312) changed to 0.1 m and 13 m.
+    Test-Layer '92-reduced-boss-health-*.csv' $thirdPerson
+    # Layer 99 changes distance, height, follow rates, shoulder framing and character fading.
     $firstPerson = '1BB23BDE7E3C8F5C0563815DF0F312C8FC1AE0968108A8C8DC2BB64646081987'
-    Invoke-CheckedBuild 'stock.bin' $thirdPerson
     Copy-Item -LiteralPath "$root/patches/99-first-person.csv" -Destination 'patches'
-    Invoke-CheckedBuild $GamePath $firstPerson -Options '--first-person' -CheckGraphics:$hasGraphics
-    Invoke-CheckedBuild $GamePath $thirdPerson -CheckGraphics:$hasGraphics
+    Invoke-CheckedBuild $GamePath $firstPerson -CheckGraphics:$hasGraphics
+    Invoke-CheckedBuild $GamePath $thirdPerson -Options '--no-first-person' -CheckGraphics:$hasGraphics
     Write-Output 'PASS  Both cameras include increased ammo, reusable player kits and reduced boss health.'
     if ($hasGraphics) {
         Write-Output 'PASS  Both builds match all 222 decoded CA and vignette overrides.'

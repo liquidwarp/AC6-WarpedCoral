@@ -3,7 +3,8 @@ using System.Globalization;
 
 internal sealed class Patching
 {
-    private readonly byte[] vanilla;
+    // Unedited rows, including copies. Scale-vanilla uses this even after earlier edits.
+    private readonly byte[] baseline;
     private readonly Dictionary<string, Regulation.Table> tables;
     private readonly Dictionary<(string, string), Field> fields = new();
     private readonly HashSet<(string, int, int, string)> touched = new();
@@ -18,8 +19,23 @@ internal sealed class Patching
 
         // Resolve all sources against clean input, before any field edits or other copies.
         var tables = Regulation.Index(binder);
+        var copies = ReadCopies(paths.Where(IsCopy), tables);
+        if (copies.Count > 0)
+        {
+            binder = Regulation.CopyRows(binder, tables.Values, copies);
+            tables = Regulation.Index(binder);
+        }
+
+        var patcher = new Patching(binder, tables, layout);
+        foreach (var path in paths.Where(path => !IsCopy(path))) patcher.Apply(path);
+        return patcher;
+    }
+
+    private static Dictionary<Regulation.Table, Dictionary<int, int>> ReadCopies(
+        IEnumerable<string> paths, Dictionary<string, Regulation.Table> tables)
+    {
         var copies = new Dictionary<Regulation.Table, Dictionary<int, int>>();
-        foreach (var path in paths.Where(IsCopy))
+        foreach (var path in paths)
         {
             int count = 0;
             ReadCsv(path, "Table,SourceId,Occurrence,NewId,Label", c =>
@@ -30,28 +46,22 @@ internal sealed class Patching
                     throw new InvalidDataException($"Unknown table {name}.");
                 if (!table.Rows.TryGetValue((id, occurrence), out int source))
                     throw new InvalidDataException($"Missing source row {name} {id} occurrence {occurrence}.");
-                if (!copies.TryGetValue(table, out var rows)) copies.Add(table, rows = new());
-                if (table.Rows.ContainsKey((target, 1)) || !rows.TryAdd(target, source))
+                if (!copies.TryGetValue(table, out var sourceOffsetByNewId))
+                    copies.Add(table, sourceOffsetByNewId = new());
+                if (table.Rows.ContainsKey((target, 1)) || !sourceOffsetByNewId.TryAdd(target, source))
                     throw new InvalidDataException($"Copy destination {name} {target} already exists.");
-                if (table.Count + rows.Count > ushort.MaxValue)
+                if (table.Count + sourceOffsetByNewId.Count > ushort.MaxValue)
                     throw new InvalidDataException($"Too many rows in {name}.");
                 count++;
             });
             Console.WriteLine($"{Path.GetFileName(path)}  {count} row copies");
         }
-        if (copies.Count > 0)
-        {
-            binder = Regulation.CopyRows(binder, tables.Values, copies);
-            tables = Regulation.Index(binder);
-        }
-        var patcher = new Patching(binder, tables, layout);
-        foreach (var path in paths.Where(path => !IsCopy(path))) patcher.Apply(path);
-        return patcher;
+        return copies;
     }
 
     private Patching(byte[] binder, Dictionary<string, Regulation.Table> tables, string layout)
     {
-        vanilla = binder;
+        baseline = binder;
         Data = (byte[])binder.Clone();
         this.tables = tables;
         ReadCsv(layout, "Table,Width,Version,Field,Type,Offset,Bits,Shift", c =>
@@ -88,7 +98,7 @@ internal sealed class Patching
             {
                 "set" => argument,
                 "scale" => current * argument,
-                "scale-vanilla" => field.Read(vanilla, start) * argument,
+                "scale-vanilla" => field.Read(baseline, start) * argument,
                 _ => throw new InvalidDataException($"Unknown operation '{c[5]}'.")
             };
             if (field.Type != "f32" && c[5] != "set")

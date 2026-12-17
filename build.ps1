@@ -2,7 +2,7 @@
 param(
     [Parameter(Position=0)]
     [string]$GamePath = 'E:\SteamLibrary\steamapps\common\ARMORED CORE VI FIRES OF RUBICON\Game',
-    [switch]$FirstPerson,
+    [switch]$NoFirstPerson,
     [switch]$Test
 )
 $ErrorActionPreference = 'Stop'
@@ -18,7 +18,7 @@ try {
     }
 
     $options = @()
-    if ($FirstPerson) { $options += '--first-person' }
+    if ($NoFirstPerson) { $options += '--no-first-person' }
     dotnet $builder $inputPath @options
     if ($LASTEXITCODE) { throw 'Warped Coral build failed.' }
 } finally {
