@@ -41,7 +41,7 @@ static void Build(string inputPath, string? outputPath, bool firstPerson, bool t
         throw new ArgumentException("Use --output with --test to verify a staged package.");
     var files = SelectLayers(firstPerson);
     var result = Game.Builder.Build(inputPath, outputPath ?? "artifacts/mod", files);
-    if (test) Verify.Build(result.Stock, result.Output, result.Graphics, firstPerson, files);
+    if (test) Verify.Build(result, firstPerson, files);
     if (outputPath == null) Console.WriteLine(Path.Combine(result.Output, Game.Regulation.FileName));
 }
 

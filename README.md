@@ -35,6 +35,7 @@ Campaign bosses, selected elites and scripted targets retain **33% of their HP a
 | HALDEMAN | 1 → 6 | 66 → 180 → 720 |
 | ZIMMERMAN | 1 → 4 | 53 → 120 → 480 |
 
+- **[Arm consistency](patches/85-arm-consistency.csv).** Either hand carries 160 rounds for LITTLE GEM, 1,000 for DUCKETT and 360 for KYORAI after scaling. Both HARRIS entries use 250% overheat recovery scaling and retain the stock `unk54c_3` flag. RANSETSU-RF's normal shot uses variation ID 10000 to match both weapon entries.
 - **[Firing behavior](patches/10-furo-BehaviorParam_PC.csv).** CURTIS and HARRIS fire charged shots by default, with half the original charged impact. Reloads drop from 2.2 to 1 s and 3 to 1.5 s, respectively. RANSETSU-RF fires three-round bursts at 0.06 s intervals. HALDEMAN and ZIMMERMAN fire every 0.7 s.
 - **[Missile timing](patches/30-balance-missile-timing.csv).** Magazine reloads match the firing interval on both shoulders. P20MLT-04 and P31DUO-02 reload in 2 s, P32DUO-03 in 3 s and P05MLT-10 in 6 s. Charge delays exceed those intervals by 0.1 s.
 - **[Regulation 1.09.1 adjustments](patches/20-update-furo-1.09.1.csv).** 48 fields reapply Furo's scaling to updated attack, impact, reload, weight, load, speed and stability values. WLT 011's regular shot and blast both use 1.3× the stock `atkThunCorrection`.

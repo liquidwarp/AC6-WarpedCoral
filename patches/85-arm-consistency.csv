@@ -1,0 +1,7 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+BehaviorParam_PC,110000000,1,variationId,100001,set,10000,RANSETSU-RF normal shot
+EquipParamWeapon,10000200,1,heat_OverHeatSubValueScalePercent,9,set,250,HARRIS (Right)
+EquipParamWeapon,10000200,1,unk54c_3,0,set,1,HARRIS (Right)
+EquipParamWeapon,15040000,1,totalBulletNum,48,set,40,LITTLE GEM (Left)
+EquipParamWeapon,15070300,1,totalBulletNum,273,set,250,DUCKETT (Left)
+EquipParamWeapon,15080100,1,totalBulletNum,63,set,90,KYORAI (Left)
