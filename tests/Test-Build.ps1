@@ -1,5 +1,5 @@
 # Integration tests use a private output directory and the caller's clean input.
-param([string]$Builder, [string]$GamePath)
+param([string]$Builder, [string]$GamePath, [switch]$FirstPerson)
 $ErrorActionPreference = 'Stop'
 $PSNativeCommandUseErrorActionPreference = $false
 
@@ -8,37 +8,19 @@ $parent = [IO.Directory]::CreateDirectory((Join-Path $root 'artifacts')).FullNam
 $folder = 'test-' + [guid]::NewGuid().ToString('N')
 $dir = Join-Path $parent $folder
 $null = New-Item -ItemType Directory -Path $dir
-$null = New-Item -ItemType Directory -Path "$dir/patches"
-Copy-Item -LiteralPath "$root/layouts" -Destination $dir -Recurse
 
-function Invoke-CheckedBuild([string]$Source, [string]$Expected, [switch]$ShouldFail, [switch]$CheckGraphics,
+function Invoke-CheckedBuild([string]$Source, [string]$Expected, [switch]$ShouldFail,
                              [string[]]$Options = @()) {
     $result = (& dotnet $Builder $Source @Options 2>&1 | Out-String)
     if (($LASTEXITCODE -ne 0) -ne $ShouldFail.IsPresent -or !$result.Contains($Expected)) {
         throw "Expected '$Expected'. Builder returned $LASTEXITCODE. $result"
     }
-    if ($CheckGraphics) {
-        # SHA-256 of each UTF-8 filename followed by its decoded GPARAM in layout order.
-        # Derived from Raw Graphics CA + Vignette and the remaining stock fields.
-        $graphics = 'DBB8917BD8CF8BF9DA230AEC48C61A91814A7282713C6114BBD043AA2FD6A2A8'
-        $draw = 'artifacts/mod/param/drawparam'
-        if (!$result.Contains($graphics) -or @(Get-ChildItem $draw -File).Count -ne 222) {
-            throw "Unexpected CA and vignette output. $result"
-        }
-    }
-}
-
-# Leave each layer in place so every digest covers the full stack up to that point.
-function Test-Layer([string[]]$Files, [string]$Expected) {
-    foreach ($pattern in $Files) {
-        Copy-Item -Path "$root/patches/$pattern" -Destination 'patches'
-    }
-    Invoke-CheckedBuild 'stock.bin' $Expected
-    Write-Output "PASS  Cumulative build through $($Files[-1])"
 }
 
 Push-Location -LiteralPath $dir
 try {
+    $null = New-Item -ItemType Directory -Path "$dir/patches"
+    Copy-Item -LiteralPath "$root/layouts" -Destination $dir -Recurse
     $outFile = 'artifacts/mod/regulation.bin'
     $stock = Get-Item -LiteralPath $GamePath
     if ($stock.PSIsContainer) {
@@ -46,26 +28,14 @@ try {
             Select-Object -First 1
     }
     $hasGraphics = Test-Path -LiteralPath "$($stock.DirectoryName)/Data0.bhd"
-    # Exercise standalone regulation builds without recompressing graphics for each layer.
+    # Exercise standalone regulation builds without recompressing graphics for each case.
     Copy-Item -LiteralPath $stock.FullName -Destination 'stock.bin'
-    Test-Layer '10-furo-*.csv','20-update-furo-1.09.1.csv' 'D54F6775050610A303714CEB15C7A5254D646A3177789910B5ABBB54031CA41D'
-    Test-Layer '30-balance-missile-timing.csv' '740419234EE34B689B4FAE0D6077D80BD2268F009D50E3CF013BDF4EA8B45174'
-    Test-Layer '40-camera.csv' '97220E27C0674CD61CCDF0A8AA7A835F641FC1EB5B9AB53C7C6C58BD68D3E521'
-
-    # Independently derived by copying the 263 changed MovementAcTypeParam values
-    # from Struggle Inc. 1.0 FULL into the pre-movement baseline.
-    Test-Layer '50-struggle-movement.csv' 'E43AF915C635E55B0B45A4570BCBA24267604EBF52EF7018B0F027D3505A1CB8'
-
-    # Independently verified against the previous binder with NEXT's 82 selected
-    # changes scaled from its 1.06.1 baseline to our 1.09.1 values.
-    Test-Layer '60-next-movement.csv' '6AF252A025A7E7322DF3A4A1F6B02F362A627C92FAC08FDF82DEEB41A938BBC0'
-
-    # Nine follow rates per standard row, one third toward 0.95, rounded to hundredths.
-    Test-Layer '70-responsive-camera.csv' '37CBDD7B8A5B48B0FBF689B0931ADDAB51DD6DB698DBC976CCB2C92439A3B865'
-
-    # Reference omits the 30 QB start/end speed edits from Furo's CSV and skips layer 80.
+    # Isolate the negative cases from layers that change the reference digest after layer 80.
+    Get-ChildItem -LiteralPath "$root/patches" -Filter '*.csv' -File |
+        Where-Object { $_.Name -match '^([0-7][0-9]|80)-' } |
+        Copy-Item -Destination 'patches'
     $quickBoostDigest = 'A13F488F3E64FE28DFB44D67422F894E8B04783977483A72E5D5414DDE28FA57'
-    Test-Layer '80-vanilla-quick-boost.csv' $quickBoostDigest
+    Invoke-CheckedBuild 'stock.bin' $quickBoostDigest
 
     $header = 'Table,Id,Occurrence,Field,Expect,Operation,Value,Label'
     $custom = 'patches/81-test.csv'
@@ -124,28 +94,40 @@ try {
     if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid build replaced output.' }
     Write-Output 'PASS  Invalid options and missing first-person layer rejected. Previous output preserved.'
 
-    Test-Layer '90-increased-ammo.csv' 'ACE528765FE30E7CB1689C222F2F1C1F2AD9E574C98BF8D92E85382EFDB0D7F1'
-    Test-Layer '91-infinite-repair-kits*.csv' '7067054D46DADE76EA737430C1F042A10AD37ABEB20B9D1EB4C86660A18A0DC9'
+    foreach ($layer in '40-camera.csv', '70-responsive-camera.csv') {
+        Remove-Item -LiteralPath "patches/$layer"
+        Invoke-CheckedBuild 'stock.bin' $layer -ShouldFail
+        Copy-Item -LiteralPath "$root/patches/$layer" -Destination 'patches'
+    }
 
-    # Reference builds set the 35 HP values to round(HP * 33 / 100) and both AC rates to 0.33.
-    $thirdPerson = '2E0B7DEEDBD1BB38985F19BF50FD24A807F3D2C5CEB2A5896000402EE58E7686'
-    Test-Layer '92-reduced-boss-health-*.csv' $thirdPerson
-    # Layer 99 changes distance, height, follow rates, shoulder framing and character fading.
-    $firstPerson = '5C453DA00C4B3B3F875D3CB1F6DCED0C87C6A096649C51BB8A83070A685D1DB1'
-    Copy-Item -LiteralPath "$root/patches/99-first-person.csv" -Destination 'patches'
-    Invoke-CheckedBuild $GamePath $firstPerson -Options '--first-person' -CheckGraphics:$hasGraphics
-    Invoke-CheckedBuild $GamePath $thirdPerson -CheckGraphics:$hasGraphics
-    Write-Output 'PASS  Both cameras include increased ammo, reusable player kits and reduced boss health.'
+    # Both final builds use the complete patch set. The selected preset is checked in build.ps1.
+    Copy-Item -Path "$root/patches/*.csv" -Destination 'patches' -Force
+    $other = @('--test', '--output', 'alternate')
+    if (!$FirstPerson) { $other += '--first-person' }
+    Invoke-CheckedBuild $GamePath 'Regression tests passed.' -Options $other
+    Write-Output 'PASS  Alternate camera with the full patch set.'
+
+    # Extra layers must participate in regression checks even when their names are new.
+    Set-Content -LiteralPath $custom -Value @($header, $lock)
+    Invoke-CheckedBuild 'stock.bin' 'Decoded regulation digest mismatch' -Options @('--test', '--output', 'custom') -ShouldFail
+    Remove-Item -LiteralPath $custom
+    Write-Output 'PASS  An unrecognized tuning change fails the output check.'
+
     if ($hasGraphics) {
-        Write-Output 'PASS  Both builds match all 222 decoded CA and vignette overrides.'
         $layout = 'layouts/drawparam.csv'
-        $original = Get-Content -LiteralPath $layout -Raw
+        $original = Get-Content -LiteralPath $layout
         $previous = (Get-FileHash -LiteralPath $outFile).Hash
-        Set-Content -LiteralPath $layout -Value ($original.Replace('default.gparam.dcx,65453,', 'default.gparam.dcx,65453,0'))
+        # default.gparam.dcx is audited even though it needs no edits.
+        $default = $original | Where-Object { $_.StartsWith('default.gparam.dcx,') }
+        Set-Content -LiteralPath $layout -Value ($original | Where-Object { $_ -ne $default })
+        Invoke-CheckedBuild $GamePath 'Expected 284 draw parameters, found 283' -ShouldFail
+        Set-Content -LiteralPath $layout -Value ($original + $default)
+        Invoke-CheckedBuild $GamePath 'Duplicate draw parameter' -ShouldFail
+        Set-Content -LiteralPath $layout -Value ($original -replace '^default\.gparam\.dcx,65453,', 'default.gparam.dcx,65453,0')
         Invoke-CheckedBuild $GamePath 'default.gparam.dcx differs from vanilla' -ShouldFail
         if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Graphics failure replaced regulation.' }
-        Set-Content -LiteralPath $layout -Value $original -NoNewline
-        Write-Output 'PASS  A mismatched graphics input stops publication.'
+        Set-Content -LiteralPath $layout -Value $original
+        Write-Output 'PASS  Missing, duplicate and modified graphics inputs rejected.'
     }
 
     $previous = (Get-FileHash -LiteralPath $outFile).Hash

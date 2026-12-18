@@ -1,0 +1,3 @@
+[submodule "lib/FS-WarpedSoft"]
+	path = lib/FS-WarpedSoft
+	url = https://github.com/liquidwarp/FS-WarpedSoft.git

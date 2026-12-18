@@ -15,7 +15,7 @@ Customized partial merge of multiple existing tweak mods with extras on top.
 
 Both commands write to `artifacts/mod` for [WarpedCoral.me3](WarpedCoral.me3) and include increased ammo, infinite player repair kits and reduced boss health. Run `.\build.ps1` again to return to responsive third person.
 
-Add `-Test` to either command to test both camera modes in a separate folder before publishing the selected build.
+Run the script with PowerShell 7 and the .NET 10 SDK. Add `-Test` to either command to check both camera modes against their reference hashes. The script publishes the selected package only after it passes. Custom tuning can change the hashes. Review the [reference values](tests/Verify.cs) when adopting a new preset.
 
 **Responsive third person.** [Layer 40](patches/40-camera.csv) widens vertical FoV from 45° and moves the camera 7 m closer. [Layer 70](patches/70-responsive-camera.csv) tightens lateral, forward and backward tracking during normal movement, boosts and quick boosts. Each follow rate moves one third of the way from vanilla toward 0.95, rounded to two decimal places. For example, forward quick boost goes from 0.11 to 0.39 and lateral quick boost from 0.22 to 0.46. These layers cover eight standard `LockCamParam` rows and leave the other 90 untouched.
 
@@ -60,7 +60,7 @@ The STRIDER eye row is shared with the escort mission. The health reduction leav
 
 Warped Coral removes color fringing and darkening at the edges of the screen. Bloom, fog and lighting keep their original settings. The [Mod Engine profile](WarpedCoral.me3) loads the graphics overrides alongside the gameplay changes.
 
-Run `.\build.ps1` with the installed PC game to rebuild both. The [graphics builder](src/Graphics.cs) reads `Data0.bhd` and `Data0.bdt` with the game's `oo2core_8_win64.dll`. It checks [284 stock files](layouts/drawparam.csv) and writes only the 222 that need changes to `artifacts/mod/param/drawparam`. A standalone `regulation.bin` without the archives rebuilds only gameplay and leaves any existing graphics files untouched.
+Run `.\build.ps1` with the installed PC game to rebuild both. The [graphics builder](https://github.com/liquidwarp/FS-WarpedSoft/blob/364e0a1c9d289fac1aeeec7ea14d0e8b78a613db/Graphics.cs) reads `Data0.bhd` and `Data0.bdt` with the game's `oo2core_8_win64.dll`. It checks [284 stock files](layouts/drawparam.csv) and writes only the 222 that need changes to `artifacts/mod/param/drawparam`. With a standalone `regulation.bin` and no archives, `build.ps1` produces a gameplay-only release and removes any previous graphics overrides.
 
 Across those 222 files, the builder turns off 744 chromatic aberration switches and sets 586 vignette power values to zero. This covers 59 files absent from Raw Graphics 1.0.1 and one additional switch in `m22_00_0000`.
 
@@ -308,7 +308,11 @@ The four launchers have eight magazine entries in `EquipParamWeapon` and six cha
 
 ## Patches
 
-The builder applies all CSV layers directly under [patches/](patches/) except `99-first-person.csv` by default. To include that layer, use `-FirstPerson` in PowerShell or `--first-person` in the .NET CLI. Run `dotnet run --project src -- --help` from the repository root for CLI usage.
+The shared [WarpedSoft builder](https://github.com/liquidwarp/FS-WarpedSoft) is pinned in `lib/FS-WarpedSoft`. Clone with `git clone --recurse-submodules` or let `build.ps1` initialize the submodule on the first build. After pulling a new pin, run `git submodule update --init`. [Game.cs](src/Game.cs) defines the game version, archive format and graphics settings.
+
+The builder applies all CSV files directly under [patches/](patches/) with one camera preset. Third person requires `40-camera.csv` and `70-responsive-camera.csv`. First person requires `99-first-person.csv` and skips both third-person layers. All other files, including custom layers, run in both modes. Camera edits in a custom layer must match the active preset’s values at that point in filename order.
+
+After the build and any requested tests pass, `build.ps1` deletes the entire `artifacts/mod` directory and replaces it with the new package. Keep custom files outside that directory. For direct CLI usage, run `dotnet run --project src -- --help` from the repository root. Use `--first-person` to select that camera. The CLI checks a single preset with `--test --output <directory>`. Use a separate output directory for this check.
 
 ### Copying rows
 

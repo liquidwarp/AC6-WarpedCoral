@@ -1,6 +1,5 @@
 using System.CommandLine;
 using System.Globalization;
-using System.Security.Cryptography;
 
 CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
 var inputPath = new Argument<string>("input") { Description = "Game folder or clean regulation.bin file." };
@@ -15,8 +14,14 @@ firstPerson.Validators.Add(result =>
         result.AddError($"{result.Option.Name} may only be specified once.");
 });
 
-var command = new RootCommand("Build Warped Coral from the repository root.") { inputPath, firstPerson };
-command.SetAction(result => Build(result.GetRequiredValue(inputPath), result.GetValue(firstPerson)));
+var outputPath = new Option<string>("--output")
+{
+    Description = "Destination for the package (default: artifacts/mod)."
+};
+var test = new Option<bool>("--test") { Description = "Verify the selected preset against its reference hashes." };
+var command = new RootCommand("Build Warped Coral from the repository root.") { inputPath, firstPerson, outputPath, test };
+command.SetAction(result => Build(result.GetRequiredValue(inputPath), result.GetValue(outputPath),
+                                  result.GetValue(firstPerson), result.GetValue(test)));
 
 try
 {
@@ -30,28 +35,26 @@ catch (Exception ex)
     return 1;
 }
 
-static void Build(string inputPath, bool firstPerson)
+static void Build(string inputPath, string? outputPath, bool firstPerson, bool test)
 {
-    if (!BitConverter.IsLittleEndian) throw new PlatformNotSupportedException();
-    string input = Regulation.Find(inputPath);
-    string output = Path.GetFullPath("artifacts/mod/regulation.bin");
-    if (string.Equals(input, output, StringComparison.OrdinalIgnoreCase))
-        throw new InvalidDataException("The input cannot also be the output.");
+    if (test && outputPath == null)
+        throw new ArgumentException("Use --output with --test to verify a staged package.");
+    var files = SelectLayers(firstPerson);
+    var result = Game.Builder.Build(inputPath, outputPath ?? "artifacts/mod", files);
+    if (test) Verify.Build(result.Stock, result.Output, result.Graphics, firstPerson, files);
+    if (outputPath == null) Console.WriteLine(Path.Combine(result.Output, Game.Regulation.FileName));
+}
 
-    var (header, binder) = Regulation.Read(input, requireVanilla: true);
-    var files = Directory.GetFiles("patches", "*.csv").ToList();
-    string firstPersonLayer = Path.Combine("patches", "99-first-person.csv");
-    if (!firstPerson)
-        files.RemoveAll(path => path.Equals(firstPersonLayer, StringComparison.OrdinalIgnoreCase));
-    else if (!File.Exists(firstPersonLayer))
-        throw new FileNotFoundException($"Missing layer file {firstPersonLayer}.");
-    if (files.Count == 0) throw new InvalidDataException("No CSV files in patches.");
-    var patcher = Patching.Build(binder, $"layouts/{Regulation.Version}.csv", files);
+static string[] SelectLayers(bool firstPerson)
+{
+    string[] third = ["40-camera.csv", "70-responsive-camera.csv"];
+    string[] first = ["99-first-person.csv"];
+    var required = firstPerson ? first : third;
+    var excluded = firstPerson ? third : first;
+    var files = Directory.GetFiles("patches", "*.csv");
+    foreach (string name in required)
+        if (!File.Exists(Path.Combine("patches", name)))
+            throw new FileNotFoundException($"Missing layer file {name}.");
 
-    string mod = Directory.CreateDirectory(Path.GetDirectoryName(output)!).FullName;
-    Graphics.Publish(Path.GetDirectoryName(input)!, Path.Combine(mod, "param", "drawparam"));
-    Regulation.Publish(output, header, patcher.Data);
-    Console.WriteLine($"Verified {patcher.Operations} operations on {patcher.Targets} distinct fields.");
-    Console.WriteLine($"Decoded SHA-256: {Convert.ToHexString(SHA256.HashData(patcher.Data))}");
-    Console.WriteLine(output);
+    return files.Where(path => !excluded.Contains(Path.GetFileName(path), StringComparer.OrdinalIgnoreCase)).ToArray();
 }
