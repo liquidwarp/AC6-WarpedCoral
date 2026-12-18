@@ -33,7 +33,7 @@ function Test-Layer([string[]]$Files, [string]$Expected) {
     foreach ($pattern in $Files) {
         Copy-Item -Path "$root/patches/$pattern" -Destination 'patches'
     }
-    Invoke-CheckedBuild 'stock.bin' $Expected -Options '--no-first-person'
+    Invoke-CheckedBuild 'stock.bin' $Expected
     Write-Output "PASS  Cumulative build through $($Files[-1])"
 }
 
@@ -75,7 +75,7 @@ try {
         $header,
         'TentativePlayerParam,0,1,normalLock_MaxDist,1200,set,1500,"test, restored"'
     )
-    Invoke-CheckedBuild 'stock.bin' $quickBoostDigest -Options '--no-first-person'
+    Invoke-CheckedBuild 'stock.bin' $quickBoostDigest
     Write-Output 'PASS  Later layers read earlier values and can restore them.'
 
     # Both source rows are edited by earlier numbered files. Copies must start from stock.
@@ -92,7 +92,7 @@ try {
         'TentativePlayerParam,2000000000,1,normalLock_MaxDist,450,scale-vanilla,2,Stock baseline'
     )
     $copyDigest = '3D9B8F907FA12362943A4D6D6C1DA01547817098C4CA8894E722924AF3DD768E'
-    Invoke-CheckedBuild 'stock.bin' $copyDigest -Options '--no-first-person'
+    Invoke-CheckedBuild 'stock.bin' $copyDigest
     Write-Output 'PASS  Copies preserve source occurrences and support field edits in multiple tables.'
 
     $previous = (Get-FileHash -LiteralPath $outFile).Hash
@@ -105,22 +105,22 @@ try {
         @{ Row = 'Unknown,1,1,123,table'; Message = 'Unknown table' }
     )) {
         Set-Content -LiteralPath $badCopy -Value @($copyHeader, $case.Row)
-        Invoke-CheckedBuild 'stock.bin' $case.Message -Options '--no-first-person' -ShouldFail
+        Invoke-CheckedBuild 'stock.bin' $case.Message -ShouldFail
     }
     if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid copy replaced output.' }
     Remove-Item -LiteralPath $copies, $badCopy, 'patches/83-copy-edits.csv'
-    Invoke-CheckedBuild 'stock.bin' $quickBoostDigest -Options '--no-first-person'
+    Invoke-CheckedBuild 'stock.bin' $quickBoostDigest
     Write-Output 'PASS  Invalid copies rejected and removing copy layers restores the baseline.'
 
     Remove-Item -LiteralPath $custom, 'patches/82-test.csv'
     $previous = (Get-FileHash -LiteralPath $outFile).Hash
-    Invoke-CheckedBuild '--help' '--no-first-person'
-    Invoke-CheckedBuild '--no-first-person' '<input>' -ShouldFail
-    foreach ($option in '--increased-ammo', '--infinite-repair-kits', '--reduced-boss-health', '--first-person', '--no-first-persn') {
+    Invoke-CheckedBuild '--help' '--first-person'
+    Invoke-CheckedBuild '--first-person' '<input>' -ShouldFail
+    foreach ($option in '--increased-ammo', '--infinite-repair-kits', '--reduced-boss-health', '--no-first-person', '--first-persn') {
         Invoke-CheckedBuild 'stock.bin' 'Usage' -Options $option -ShouldFail
     }
-    Invoke-CheckedBuild 'stock.bin' 'may only be specified once' -Options @('--no-first-person', '--no-first-person') -ShouldFail
-    Invoke-CheckedBuild 'stock.bin' '99-first-person.csv' -ShouldFail
+    Invoke-CheckedBuild 'stock.bin' 'may only be specified once' -Options @('--first-person', '--first-person') -ShouldFail
+    Invoke-CheckedBuild 'stock.bin' '99-first-person.csv' -Options '--first-person' -ShouldFail
     if ((Get-FileHash -LiteralPath $outFile).Hash -cne $previous) { throw 'Invalid build replaced output.' }
     Write-Output 'PASS  Invalid options and missing first-person layer rejected. Previous output preserved.'
 
@@ -133,8 +133,8 @@ try {
     # Layer 99 changes distance, height, follow rates, shoulder framing and character fading.
     $firstPerson = '5C453DA00C4B3B3F875D3CB1F6DCED0C87C6A096649C51BB8A83070A685D1DB1'
     Copy-Item -LiteralPath "$root/patches/99-first-person.csv" -Destination 'patches'
-    Invoke-CheckedBuild $GamePath $firstPerson -CheckGraphics:$hasGraphics
-    Invoke-CheckedBuild $GamePath $thirdPerson -Options '--no-first-person' -CheckGraphics:$hasGraphics
+    Invoke-CheckedBuild $GamePath $firstPerson -Options '--first-person' -CheckGraphics:$hasGraphics
+    Invoke-CheckedBuild $GamePath $thirdPerson -CheckGraphics:$hasGraphics
     Write-Output 'PASS  Both cameras include increased ammo, reusable player kits and reduced boss health.'
     if ($hasGraphics) {
         Write-Output 'PASS  Both builds match all 222 decoded CA and vignette overrides.'

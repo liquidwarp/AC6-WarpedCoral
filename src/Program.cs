@@ -4,19 +4,19 @@ using System.Security.Cryptography;
 
 CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
 var inputPath = new Argument<string>("input") { Description = "Game folder or clean regulation.bin file." };
-var noFirstPerson = new Option<bool>("--no-first-person")
+var firstPerson = new Option<bool>("--first-person")
 {
-    Description = "Use the responsive third-person camera.",
+    Description = "Use the first-person camera. The default is responsive third person.",
     Arity = ArgumentArity.Zero
 };
-noFirstPerson.Validators.Add(result =>
+firstPerson.Validators.Add(result =>
 {
     if (result.IdentifierTokenCount > 1)
         result.AddError($"{result.Option.Name} may only be specified once.");
 });
 
-var command = new RootCommand("Build Warped Coral from the repository root.") { inputPath, noFirstPerson };
-command.SetAction(result => Build(result.GetRequiredValue(inputPath), result.GetValue(noFirstPerson)));
+var command = new RootCommand("Build Warped Coral from the repository root.") { inputPath, firstPerson };
+command.SetAction(result => Build(result.GetRequiredValue(inputPath), result.GetValue(firstPerson)));
 
 try
 {
@@ -30,7 +30,7 @@ catch (Exception ex)
     return 1;
 }
 
-static void Build(string inputPath, bool noFirstPerson)
+static void Build(string inputPath, bool firstPerson)
 {
     if (!BitConverter.IsLittleEndian) throw new PlatformNotSupportedException();
     string input = Regulation.Find(inputPath);
@@ -41,7 +41,7 @@ static void Build(string inputPath, bool noFirstPerson)
     var (header, binder) = Regulation.Read(input, requireVanilla: true);
     var files = Directory.GetFiles("patches", "*.csv").ToList();
     string firstPersonLayer = Path.Combine("patches", "99-first-person.csv");
-    if (noFirstPerson)
+    if (!firstPerson)
         files.RemoveAll(path => path.Equals(firstPersonLayer, StringComparison.OrdinalIgnoreCase));
     else if (!File.Exists(firstPersonLayer))
         throw new FileNotFoundException($"Missing layer file {firstPersonLayer}.");

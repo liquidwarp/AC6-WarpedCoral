@@ -10,10 +10,10 @@ Customized partial merge of multiple existing tweak mods with extras on top.
 
 | Build command | Camera | Vertical FoV | Distance |
 |---|---|---:|---:|
-| `.\build.ps1` | First person (default) | 63° | 0.1 m |
-| `.\build.ps1 -NoFirstPerson` | Responsive third person | 63° | 17–20 m |
+| `.\build.ps1` | Responsive third person (default) | 63° | 17–20 m |
+| `.\build.ps1 -FirstPerson` | First person | 63° | 0.1 m |
 
-Both commands write to `artifacts/mod` for [WarpedCoral.me3](WarpedCoral.me3) and include increased ammo, infinite player repair kits and reduced boss health. Run `.\build.ps1` again to return to first person.
+Both commands write to `artifacts/mod` for [WarpedCoral.me3](WarpedCoral.me3) and include increased ammo, infinite player repair kits and reduced boss health. Run `.\build.ps1` again to return to responsive third person.
 
 Add `-Test` to either command to test both camera modes in a separate folder before publishing the selected build.
 
@@ -176,7 +176,14 @@ The comparison uses vanilla 1.07.2 as the common starting point. The intermediat
 | Both arrived at the same value | 2 | Keep the P03MLT-06 firing interval at 4 s on both sides. |
 | Both changed it differently | 64 | Recalculate 48 fields and retain Furo’s other 16 values. All 64 conflicts arose in 1.09.1. |
 
-The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, the default build retains all 55,911 current rows and adds six repair kit copies. It performs 11,793 field edits on 11,581 distinct fields in 3,619 rows across 24 tables. Of those fields, 41 finish at their vanilla values. Layer 80 restores 30 quick boost speeds and layer 90 restores both HARRIS ammo totals. Two P03MLT-06 firing intervals and seven first-person camera target heights already matched vanilla.
+The game also added one row in 1.08.1, `SpEffectParam 5355`. Warped Coral keeps it unchanged. Across all 257 tables, both builds retain all 55,911 current rows and add six repair kit copies.
+
+| Camera | Field edits | Distinct fields | Rows edited | Tables edited | Fields ending at vanilla values |
+|---|---:|---:|---:|---:|---:|
+| Responsive third person (default) | 8,010 | 7,886 | 3,471 | 23 | 34 |
+| First person | 11,793 | 11,581 | 3,619 | 24 | 41 |
+
+Layer 80 restores 30 quick boost speeds and layer 90 restores both HARRIS ammo totals. Two P03MLT-06 firing intervals and seven first-person camera target heights already matched vanilla.
 
 ### Where Warped Coral reapplies Furo’s scaling
 
@@ -301,7 +308,7 @@ The four launchers have eight magazine entries in `EquipParamWeapon` and six cha
 
 ## Patches
 
-The builder applies all CSV layers directly under [patches/](patches/) by default. To skip `99-first-person.csv`, use `-NoFirstPerson` in PowerShell or `--no-first-person` in the .NET CLI. Run `dotnet run --project src -- --help` from the repository root for CLI usage.
+The builder applies all CSV layers directly under [patches/](patches/) except `99-first-person.csv` by default. To include that layer, use `-FirstPerson` in PowerShell or `--first-person` in the .NET CLI. Run `dotnet run --project src -- --help` from the repository root for CLI usage.
 
 ### Copying rows
 
