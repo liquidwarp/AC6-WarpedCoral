@@ -1,6 +1,6 @@
 Table,Id,Occurrence,Field,Expect,Operation,Value,Label
-SpEffectParam,9981,1,maxHpRate,0.7,set,0.2,Permanent AP multiplier for mission AC opponents
-SpEffectParam,2020018,1,maxHpRate,1,set,0.2,Attack the Dam Complex - G5 Iguazu and G4 Volta after betrayal
+SpEffectParam,9981,1,maxHpRate,0.7,set,0.33,Permanent AP multiplier for mission AC opponents
+SpEffectParam,2020018,1,maxHpRate,1,set,0.33,Attack the Dam Complex - G5 Iguazu and G4 Volta after betrayal
 NpcParam,10001000,1,spEffectID5,-1,set,9981,NIGHTFALL / Raven - Defend the Old Spaceport
 NpcParam,10001010,1,spEffectID5,-1,set,9981,NIGHTFALL / Raven - Defend the Dam Complex
 NpcParam,10101000,1,spEffectID5,-1,set,9981,DEADSLED / Coldcall - Underground Exploration - Depth 2 (Alt)

@@ -35,24 +35,24 @@ Both camera modes give you **four times the ammo available after the balance pat
 
 ### Reduced boss health
 
-Campaign bosses have **one fifth of their health after the balance patches**.
+Campaign bosses retain **33% of their health after the balance patches** (a 67% reduction).
 
 | Encounter | HP before reduction | In-game HP |
 |---|---:|---:|
-| HC Helicopter in Illegal Entry | 23,875 | 4,775 |
-| STRIDER eye | 17,960 | 3,592 |
-| JUGGERNAUT | 63,985 | 12,797 |
-| BALTEUS and ARQUEBUS BALTEUS | 40,110 | 8,022 |
-| SEA SPIDER in Ocean Crossing | 76,400 | 15,280 |
-| ICE WORM | 210,000 | 42,000 |
-| CEL 240 | 21,010 | 4,202 |
-| ALLMIND (SOL 644) | 58,255 | 11,651 |
+| HC Helicopter in Illegal Entry | 23,875 | 7,879 |
+| STRIDER eye | 17,960 | 5,927 |
+| JUGGERNAUT | 63,985 | 21,115 |
+| BALTEUS and ARQUEBUS BALTEUS | 40,110 | 13,236 |
+| SEA SPIDER in Ocean Crossing | 76,400 | 25,212 |
+| ICE WORM | 210,000 | 69,300 |
+| CEL 240 | 21,010 | 6,933 |
+| ALLMIND (SOL 644) | 58,255 | 19,224 |
 
-Layer 92 scales 35 mission `NpcParam.hp` values by 0.2 for [boss and elite encounters](patches/92-reduced-boss-health-bosses.csv) and [scripted objectives](patches/92-reduced-boss-health-scripted.csv), rounding to the nearest whole point. This includes alternate fights and ALLMIND's two SEA SPIDERs. The STRIDER eye starts from Furo's doubled HP.
+Layer 92 scales 35 mission `NpcParam.hp` values by 0.33 for [boss and elite encounters](patches/92-reduced-boss-health-bosses.csv) and [scripted objectives](patches/92-reduced-boss-health-scripted.csv), rounding to the nearest whole point. This includes alternate fights and ALLMIND's two SEA SPIDERs. The STRIDER eye starts from Furo's doubled HP.
 
-The [AC layer](patches/92-reduced-boss-health-acs.csv) assigns permanent effect 9981 to the empty `NpcParam.spEffectID5` slot on 38 mission AC rows. Its `SpEffectParam.maxHpRate` is set to 0.2 so the reduction applies to both assembled AP and explicit AP overrides. This leaves player parts, Arena loadouts and separate ally rows unchanged.
+The [AC layer](patches/92-reduced-boss-health-acs.csv) assigns permanent effect 9981 to the empty `NpcParam.spEffectID5` slot on 38 mission AC rows. Its `SpEffectParam.maxHpRate` is set to 0.33 so the reduction applies to both assembled AP and explicit AP overrides. This leaves player parts, Arena loadouts and separate ally rows unchanged.
 
-In **Attack the Dam Complex**, Iguazu and Volta keep normal maximum AP while friendly. If you accept the RLF offer, mission event 2201 applies hostile marker 2020018 to the pair. The AC layer sets that marker's `maxHpRate` to 0.2, leaving their permanent effects and the friendly marker unchanged.
+In **Attack the Dam Complex**, Iguazu and Volta keep normal maximum AP while friendly. If you accept the RLF offer, mission event 2201 applies hostile marker 2020018 to the pair. The AC layer sets that marker's `maxHpRate` to 0.33, leaving their permanent effects and the friendly marker unchanged.
 
 The STRIDER eye row is shared with the escort mission. The health reduction leaves shields, repair kits and scripted phase transitions unchanged. Build tests verify regulation data.
 

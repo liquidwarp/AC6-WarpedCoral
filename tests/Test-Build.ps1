@@ -127,11 +127,11 @@ try {
     Test-Layer '90-increased-ammo.csv' 'ACE528765FE30E7CB1689C222F2F1C1F2AD9E574C98BF8D92E85382EFDB0D7F1'
     Test-Layer '91-infinite-repair-kits*.csv' '7067054D46DADE76EA737430C1F042A10AD37ABEB20B9D1EB4C86660A18A0DC9'
 
-    # Reference builds with increased ammo, reusable player kits and reduced boss health enabled.
-    $thirdPerson = 'CA31C6F033B7D9015E263B2ACAEF723304D1409F325E577FF87F21EDD87DA9C5'
+    # Reference builds set the 35 HP values to round(HP * 33 / 100) and both AC rates to 0.33.
+    $thirdPerson = '2E0B7DEEDBD1BB38985F19BF50FD24A807F3D2C5CEB2A5896000402EE58E7686'
     Test-Layer '92-reduced-boss-health-*.csv' $thirdPerson
     # Layer 99 changes distance, height, follow rates, shoulder framing and character fading.
-    $firstPerson = '1BB23BDE7E3C8F5C0563815DF0F312C8FC1AE0968108A8C8DC2BB64646081987'
+    $firstPerson = '5C453DA00C4B3B3F875D3CB1F6DCED0C87C6A096649C51BB8A83070A685D1DB1'
     Copy-Item -LiteralPath "$root/patches/99-first-person.csv" -Destination 'patches'
     Invoke-CheckedBuild $GamePath $firstPerson -CheckGraphics:$hasGraphics
     Invoke-CheckedBuild $GamePath $thirdPerson -Options '--no-first-person' -CheckGraphics:$hasGraphics
