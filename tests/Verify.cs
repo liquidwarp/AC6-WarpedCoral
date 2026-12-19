@@ -21,7 +21,7 @@ internal static class Verify
         if (graphics != null)
         {
             var folder = Path.Combine(output, "param", "drawparam");
-            if (graphics.Digest != GraphicsDigest || Directory.GetFiles(folder).Length != 222)
+            if (graphics.Digest != GraphicsDigest || Directory.GetFiles(folder, "*.gparam.dcx").Length != graphics.Changed)
                 throw new InvalidDataException("Unexpected decoded graphics output.");
         }
 

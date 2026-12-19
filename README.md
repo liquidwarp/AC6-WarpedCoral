@@ -68,3 +68,14 @@ Campaign bosses, selected elites and scripted targets retain **33% of their HP a
 - **[Third person](patches/40-camera.csv).** Eight standard profiles widen vertical FoV from 45° to 63° and move 7 m closer, to 17–20 m. [Follow rates](patches/70-responsive-camera.csv) move one third of the way toward 0.95. Forward quick boost tracking rises from 0.11 to 0.39 and lateral tracking from 0.22 to 0.46.
 - **[First person](patches/99-first-person.csv).** All 98 profiles use 63° vertical FoV, a 0.1 m camera distance and a target 13 m above the AC origin. Lateral, forward and backward follow rates are set to 0.95. Shoulder framing and character fading are disabled.
 - **Graphics.** Across 222 draw parameter files, 744 chromatic aberration switches turn off and 586 vignette power values drop to zero.
+
+## Credits
+
+- [Furo’s AC Rebalance 1.17](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/49) by FuroCindras provided the base rebalance, including KJ8888’s changes to non-AC projectile speed and AI vision.
+- [Struggle Inc. 1.0](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/310) by abyssalichor provided the movement settings for 19 AC profiles.
+- [NEXT Movement Regulation 1.4.9](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/34) by ooyuusaku provided the booster and energy settings adapted for regulation 1.09.1.
+- [Enhanced First Person Camera 1.0.1](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/305) by Liquidation provided the 120 FOV preset used as a reference for camera placement and character fading. Liquidation credits neburas for the original First Person Camera.
+- [ACVI Raw Graphics 1.0.1](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/121) by TKGP provided the CA + Vignette reference preset.
+- [ACVI Regulation Archive](https://www.nexusmods.com/armoredcore6firesofrubicon/mods/103) by TKGP provided the historical regulations used to compare balance changes across game updates.
+- [Smithbox](https://github.com/vawser/Smithbox) supplied the AC6 file dictionary and Data0 public key. [Paramdex](https://github.com/soulsmods/Paramdex/tree/ff7245e524329bc3eab00036723d2bd53384cedf/AC6) supplied field definitions and layouts. [SoulsFormatsNEXT](https://github.com/soulsmods/SoulsFormatsNEXT) documented the regulation format.
+- [Mod Engine 3](https://github.com/garyttierney/me3) loads the gameplay and graphics overrides.

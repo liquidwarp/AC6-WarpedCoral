@@ -1,5 +1,5 @@
 # Integration tests use a private output directory and the caller's clean input.
-param([string]$Builder, [string]$GamePath, [switch]$FirstPerson)
+param([string]$Builder, [string]$GamePath, [switch]$FirstPerson, [switch]$SkipAlternateCamera)
 $ErrorActionPreference = 'Stop'
 $PSNativeCommandUseErrorActionPreference = $false
 
@@ -100,12 +100,14 @@ try {
         Copy-Item -LiteralPath "$root/patches/$layer" -Destination 'patches'
     }
 
-    # Both final builds use the complete patch set. The selected preset is checked in build.ps1.
     Copy-Item -Path "$root/patches/*.csv" -Destination 'patches' -Force
-    $other = @('--test', '--output', 'alternate')
-    if (!$FirstPerson) { $other += '--first-person' }
-    Invoke-CheckedBuild $GamePath 'Regression tests passed.' -Options $other
-    Write-Output 'PASS  Alternate camera with the full patch set.'
+    # Packaging already verifies both presets. A local build verifies only the selected one.
+    if (!$SkipAlternateCamera) {
+        $other = @('--test', '--output', 'alternate')
+        if (!$FirstPerson) { $other += '--first-person' }
+        Invoke-CheckedBuild $GamePath 'Regression tests passed.' -Options $other
+        Write-Output 'PASS  Alternate camera with the full patch set.'
+    }
 
     # Extra layers must participate in regression checks even when their names are new.
     Set-Content -LiteralPath $custom -Value @($header, $lock)
