@@ -3,8 +3,8 @@ using System.Security.Cryptography;
 
 internal static class Verify
 {
-    private const string ThirdPerson = "5F643A4C2864F9CDBC5173901F214A5376375165B6EAABFD1E5C3A36AE675E4C";
-    private const string FirstPerson = "FE41C42262E78B9A9C2BC3B334B0209C539BC307B23876C247DB050085A6001A";
+    private const string ThirdPerson = "B5DA7A094E9C7EDAE87773BA575C4B9FD66A22E684D926333078DFFB628574A0";
+    private const string FirstPerson = "F7508A594B59F568922FDD0313CFB92A4BF1A72E079E2F424A9A85AB8671370C";
     private const string GraphicsDigest = "DBB8917BD8CF8BF9DA230AEC48C61A91814A7282713C6114BBD043AA2FD6A2A8";
 
     public static void Build(BuildResult result, bool firstPerson, string[] files)
@@ -12,7 +12,7 @@ internal static class Verify
         var (stock, patch, graphics, output) = result;
         // Verify the actual package assembled from all selected files, including custom layers.
         var (_, mod) = Game.Regulation.Read(Path.Combine(output, "regulation.bin"), requireVanilla: false);
-        CheckArmWeapons(mod, patch);
+        CheckGameplay(mod, patch);
         string expected = firstPerson ? FirstPerson : ThirdPerson;
         string actual = Convert.ToHexString(SHA256.HashData(mod));
         if (actual != expected)
@@ -29,7 +29,7 @@ internal static class Verify
         Console.WriteLine("Regression tests passed.");
     }
 
-    private static void CheckArmWeapons(byte[] mod, Patching patch)
+    private static void CheckGameplay(byte[] mod, Patching patch)
     {
         var tables = Binder.Index(mod);
         void Expect(string table, int id, string name, decimal expected)
@@ -38,6 +38,12 @@ internal static class Verify
             if (actual != expected)
                 throw new InvalidDataException($"{table} {id} {name} expected {expected}, found {actual}.");
         }
+
+        Expect("NpcParam", 41000100, "hp", 40110); // BALTEUS
+        Expect("NpcParam", 64200000, "hp", 17960); // STRIDER eye
+        Expect("NpcParam", 10201000, "spEffectID5", -1); // Sulla
+        Expect("SpEffectParam", 9981, "maxHpRate", 0.7m);
+        Expect("SpEffectParam", 2020018, "maxHpRate", 1); // Hostile Iguazu and Volta
 
         foreach (int hand in new[] { 10000000, 15000000 })
         {
@@ -66,7 +72,7 @@ internal static class Verify
             ("70", "37CBDD7B8A5B48B0FBF689B0931ADDAB51DD6DB698DBC976CCB2C92439A3B865"),
             ("80", "A13F488F3E64FE28DFB44D67422F894E8B04783977483A72E5D5414DDE28FA57"),
             ("90", "F25BBE57389A8683AC60705A98918C6E65D48336CB61F56D81181C44294BD258"),
-            ("91", "B5DA7A094E9C7EDAE87773BA575C4B9FD66A22E684D926333078DFFB628574A0")
+            ("91", ThirdPerson)
         ];
         foreach (var (layer, expected) in checkpoints)
         {

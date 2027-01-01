@@ -2,18 +2,7 @@
 
 ## Mission health and repair kits
 
-Campaign bosses, selected elites and scripted targets retain **33% of their HP after rebalancing**. The reduction scales `NpcParam.hp` on [32 boss and elite entries](patches/92-reduced-boss-health-bosses.csv) and [three scripted targets](patches/92-reduced-boss-health-scripted.csv), rounded to the nearest point.
-
-| Encounter | Rebalanced HP | Final HP |
-|---|---:|---:|
-| STRIDER eye | 17,960 | 5,927 |
-| JUGGERNAUT | 63,985 | 21,115 |
-| BALTEUS and ARQUEBUS BALTEUS | 40,110 | 13,236 |
-| SEA SPIDER in Ocean Crossing | 76,400 | 25,212 |
-| ICE WORM | 210,000 | 69,300 |
-| CEL 240 | 21,010 | 6,933 |
-
-- **[Mission ACs](patches/92-reduced-boss-health-acs.csv).** 38 opponents receive effect 9981 in `NpcParam.spEffectID5`. Its `maxHpRate` of 0.33 scales both assembled AP and explicit overrides. In Attack the Dam Complex, Iguazu and Volta receive the reduction only through hostile effect 2020018. Arena loadouts and allied presets keep their normal AP.
+- **Boss health.** Campaign bosses, elites and scripted targets use [Furo’s rebalanced HP](patches/10-furo-NpcParam.csv). The STRIDER eye has 17,960 HP, twice its vanilla value.
 - **[Player repair kits](patches/91-infinite-repair-kits.csv).** `EquipParamGoods.isConsume` drops to 0 on IDs 89–94. Kit 89 covers LOADER 4, JAILBREAK and seven training presets. Healing, OS upgrades and cooldowns remain intact. The 42 NPC loadouts use [consumable copies](patches/91-infinite-repair-kits.copies.csv) 95–99.
 
 ## Targeting and projectiles

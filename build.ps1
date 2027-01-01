@@ -8,7 +8,7 @@ param(
     [switch]$PackageRelease,
     [Parameter(ParameterSetName='Release')]
     [ValidatePattern('\A[0-9]+\.[0-9]+\.[0-9]+(?:-[0-9A-Za-z]+(?:[.-][0-9A-Za-z]+)*)?\z')]
-    [string]$Version = '1.0.0',
+    [string]$Version = '1.1.0',
     [switch]$Test
 )
 $ErrorActionPreference = 'Stop'
